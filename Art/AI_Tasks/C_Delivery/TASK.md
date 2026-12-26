@@ -1,6 +1,6 @@
 # C　包装复用和远景版本 · v02 待接收
 
-[分工总览](../README.md) · [当前状态](STATUS.md) · [首轮资产库](C_Delivery_v01/CDL_v01_Assets.blend) · [首轮材质表](C_Delivery_v01/CDL_v01_materials.csv)
+[1207 纸袋和双杯托试放](../../Rooms_02/README.md) · [分工总览](../README.md) · [当前状态](STATUS.md) · [首轮资产库](C_Delivery_v01/CDL_v01_Assets.blend) · [首轮材质表](C_Delivery_v01/CDL_v01_materials.csv)
 
 **当前任务为 v02。** 首轮模型已在 1207 会议桌上分别试放。请先在 STATUS.md 报已读，沿用 v01 原点和尺寸，在 C_Delivery_v02/ 单独交回。B 仍可用 v01 完成店内验收。
 

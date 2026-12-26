@@ -1,6 +1,6 @@
 # D　12 层办公室标识扩展 · v02 待接收
 
-[分工总览](../README.md) · [状态与回执](STATUS.md) · [交付模板](RETURN.md) · [v01 源稿](D_Signs_v01/Source/)
+[门牌试贴对照](../../Rooms_02/README.md) · [分工总览](../README.md) · [状态与回执](STATUS.md) · [交付模板](RETURN.md) · [v01 源稿](D_Signs_v01/Source/)
 
 **当前任务为 v02。** 由 D 组接续，首轮平面文件已通过检查。请先在 STATUS.md 记录已接收。无需等待 A、B 的试贴。主场景组在做 1205 单人办公室和 1207 六人会议室，你负责提供可直接替换的平面文件。
 
