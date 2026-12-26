@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200mm" height="1450mm" viewBox="0 0 1200 1450">
+<title>Floor_Directory 120 x 145 cm</title>
+<g id="Base"><rect width="1200" height="1450" fill="#f7f6ef"/></g>
+<g id="Artwork"></g>
+<g id="Editable_text"></g>
+<g id="Guides_hide_before_export" fill="none" stroke-width="5.8">
+<rect width="1200" height="1450" stroke="#164342"/>
+<rect x="60.0" y="72.5" width="1080.0" height="1305.0" stroke="#b9502f" stroke-dasharray="36.25 20.3"/>
+<path d="M 600.0 0 V 1450 M 0 725.0 H 1200" stroke="#7cb9bc" stroke-dasharray="21.75 26.099999999999998"/>
+</g></svg>

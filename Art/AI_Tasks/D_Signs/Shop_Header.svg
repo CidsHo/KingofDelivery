@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800mm" height="420mm" viewBox="0 0 1800 420">
+<title>Shop_Header 180 x 42 cm</title>
+<g id="Base"><rect width="1800" height="420" fill="#f7f6ef"/></g>
+<g id="Artwork"></g>
+<g id="Editable_text"></g>
+<g id="Guides_hide_before_export" fill="none" stroke-width="1.68">
+<rect width="1800" height="420" stroke="#164342"/>
+<rect x="90.0" y="21.0" width="1620.0" height="378.0" stroke="#b9502f" stroke-dasharray="10.5 5.88"/>
+<path d="M 900.0 0 V 420 M 0 210.0 H 1800" stroke="#7cb9bc" stroke-dasharray="6.3 7.56"/>
+</g></svg>

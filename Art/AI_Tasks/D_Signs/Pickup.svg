@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300mm" height="120mm" viewBox="0 0 300 120">
+<title>Pickup 30 x 12 cm</title>
+<g id="Base"><rect width="300" height="120" fill="#f7f6ef"/></g>
+<g id="Artwork"></g>
+<g id="Editable_text"></g>
+<g id="Guides_hide_before_export" fill="none" stroke-width="0.48">
+<rect width="300" height="120" stroke="#164342"/>
+<rect x="15.0" y="6.0" width="270.0" height="108.0" stroke="#b9502f" stroke-dasharray="3.0 1.68"/>
+<path d="M 150.0 0 V 120 M 0 60.0 H 300" stroke="#7cb9bc" stroke-dasharray="1.7999999999999998 2.1599999999999997"/>
+</g></svg>

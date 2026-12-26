@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330mm" height="150mm" viewBox="0 0 330 150">
+<title>Door_Number 33 x 15 cm</title>
+<g id="Base"><rect width="330" height="150" fill="#f7f6ef"/></g>
+<g id="Artwork"></g>
+<g id="Editable_text"></g>
+<g id="Guides_hide_before_export" fill="none" stroke-width="0.6">
+<rect width="330" height="150" stroke="#164342"/>
+<rect x="16.5" y="7.5" width="297.0" height="135.0" stroke="#b9502f" stroke-dasharray="3.75 2.1"/>
+<path d="M 165.0 0 V 150 M 0 75.0 H 330" stroke="#7cb9bc" stroke-dasharray="2.25 2.6999999999999997"/>
+</g></svg>
