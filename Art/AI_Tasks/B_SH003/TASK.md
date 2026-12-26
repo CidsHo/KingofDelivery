@@ -6,6 +6,8 @@
 
 **D 首轮图案已到。** 优先试贴 [半日茶间横牌](../D_Signs/D_Signs_v01/Textures/T_KOD_DSG_Shop_Header_v01.png) 和 [取餐牌](../D_Signs/D_Signs_v01/Textures/T_KOD_DSG_Pickup_v01.png)。在原定门口和取餐机位检查可读性，保留 C 的交接区，在回执中说明遮挡情况。两张图均按 sRGB 正面使用。
 
+**C 首轮包装已到。** 从[已打包的四件资产库](../C_Delivery/C_Delivery_v01/CDL_v01_Assets.blend) 追加模型，按[摆放表](../C_Delivery/C_Delivery_v01/CDL_v01_layout.csv) 中 02 并排布局复拍取餐位。保留 036／1206 原单和空台面图。用 v01 即可，不必等 v02。
+
 ## 第一轮
 
 1. 从 Reference.blend 副本开始。房间净宽 400、进深 600、净高 360 厘米。入口中心 (300,0,0)，玻璃双门洞 180×220。后门中心 (100,600,0)，左侧等候座保留。白盒 55 条摆放记录，前门与顶板已显示。
