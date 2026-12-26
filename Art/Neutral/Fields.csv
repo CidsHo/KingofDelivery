@@ -1,0 +1,10 @@
+Field,Source,Type,Default,Use
+Room.DisplayId,Room,identifier,off,Door and task panel
+Floor.Label,Floor,identifier,off,Lift and directory
+Order.DisplayId,Order,identifier,off,Ticket and pickup screen
+Order.DestinationRoomId,Order,room_reference,off,Resolve Room.DisplayId from one room record
+Store.DisplayName,Store,string_table_key,off,Optional storefront label
+Action.Pickup,Interaction,string_table_key,off,Optional pickup prompt
+Room.Kind,Room,enum,icon,Office or meeting
+Meeting.State,Meeting,enum,icon,Occupied or free
+Route.Direction,Route,vector,icon,Physical direction
