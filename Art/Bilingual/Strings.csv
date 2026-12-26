@@ -1,0 +1,30 @@
+Key,zh-CN,en,Context,Status
+Store.DisplayName,半日茶间,BANRI TEA,门头和袋杯共用店名,draft
+Action.Pickup,取餐,Order Pickup,取餐桌牌和交互标题,draft
+Order.Ready,待取餐,Ready for pickup,取餐屏,draft
+Order.Number,订单,Order,票面短标题,draft
+Order.Destination,送至,Deliver to,票面目的地前缀,draft
+Item.Oolong,桂花乌龙鲜奶茶,Osmanthus oolong milk tea,订单明细,draft
+Item.BrownSugar,黑糖珍珠鲜奶,Brown sugar boba milk,订单明细,draft
+Order.Options,少冰 · 三分糖,Less ice · 30% sugar,订单备注,draft
+Room.Office,办公室,Office,独立办公室功能牌,draft
+Room.Studio,设计工作室,Design Studio,工作室门牌与导向牌,draft
+Room.Meeting,会议室,Meeting Room,会议室功能牌,draft
+Meeting.Free,空闲,Available,可替换状态,draft
+Meeting.Busy,使用中,In use,可替换状态,draft
+Floor.Directory,楼层导览,Floor directory,候梯厅目录,draft
+Studio.Name,北岸设计,Northbank Design,工作室标识与评审屏,draft
+Project.Title,滨河路小店,Riverside Shop,图纸主标题与评审屏,draft
+Project.Review,平面方案评审,Layout review,会议屏副标题,draft
+Project.Plan,平面布置图,Floor plan,图纸与设计屏,draft
+Project.Materials,材料选样,Material selection,材料屏与评审议程,draft
+Project.Timeline,现场进度,Site progress,进度白板与跟踪屏,draft
+Project.Survey,现场复尺,Site measurements,进度白板,draft
+Project.Revise,方案调整,Revisions,进度白板与评审议程,draft
+Project.Docs,图纸校对,Drawing review,进度白板,draft
+Project.Approve,确认定稿,Final approval,进度白板,draft
+Project.Checklist,现场核对表,Site checklist,打印清单,draft
+Calendar.Month,六月,June,办公室挂历样例,draft
+Art.River,江岸,Riverbank,挂画题名,draft
+Interaction.Pickup,请核对袋上小票的订单号和送达房号。,Check the order number and room on the receipt.,只在交互阅读面板显示,draft
+Interaction.Review,会议正在讨论店铺平面布置和材料选样。,The team is reviewing the shop layout and material samples.,只在交互阅读面板显示,draft

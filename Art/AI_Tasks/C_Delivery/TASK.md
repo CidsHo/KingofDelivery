@@ -1,6 +1,8 @@
-# C　第二轮 · 无字包装、通用票底和轻量分件
+# C　第二轮 · 双语包装、通用票底和轻量分件
 
-**当前统一标准 [N01 · 去文字化](../../Neutral/README.md)**　默认交付不含任何可读文字或固定数字。旧版含字文件仅作几何与光照参考。接收时在本组 STATUS.md 回报 N01。
+**当前交付 [B01 · 双语物料](../../Bilingual/README.md)**　接收时在 STATUS.md 回报 B01。默认呈现中英双语，保留 N01 无字底板。以下无字要求只针对底板。文案来自 [Strings.csv](../../Bilingual/Strings.csv)，编号来自 [Data.json](../../Bilingual/Data.json)。
+
+袋、杯、封膜用 Store.DisplayName，与 D 统一 BANRI TEA。票底 700×1100 不含字。叠加双语店名、订单、送至、商品和备注。036 和 037 是两次绑定预览，订单引用房号。数据层与固定文案可分开替换。 可读内容另交透明文字层和绑定记录。
 
 [状态](STATUS.md) · [首轮资产](C_Delivery_v01/) · [试放位置](../../Rooms_02/README.md)
 
