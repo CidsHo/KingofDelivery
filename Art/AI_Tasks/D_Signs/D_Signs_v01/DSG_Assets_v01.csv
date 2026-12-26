@@ -1,0 +1,6 @@
+﻿资产,可编辑,轮廓,sRGB PNG,厘米,像素,朝向,替换项
+Door_1206,Source/DSG_Door_1206_v01.svg,Outline/DSG_Door_1206_v01_Outline.svg,Textures/T_KOD_DSG_Door_1206_v01.png,33×15,1056×480,−X,Room_number
+Door_1205,Source/DSG_Door_1205_v01.svg,Outline/DSG_Door_1205_v01_Outline.svg,Textures/T_KOD_DSG_Door_1205_v01.png,33×15,1056×480,−X,Room_number
+Floor_12F,Source/DSG_Floor_12F_v01.svg,Outline/DSG_Floor_12F_v01_Outline.svg,Textures/T_KOD_DSG_Floor_12F_v01.png,120×145,1440×1740,+X,Destination 与路径联动
+Shop_Header,Source/DSG_Shop_Header_v01.svg,Outline/DSG_Shop_Header_v01_Outline.svg,Textures/T_KOD_DSG_Shop_Header_v01.png,180×42,2160×504,−Y,Shop_name / Shop_subtitle
+Pickup,Source/DSG_Pickup_v01.svg,Outline/DSG_Pickup_v01_Outline.svg,Textures/T_KOD_DSG_Pickup_v01.png,30×12,1200×480,−Y,Pickup / English

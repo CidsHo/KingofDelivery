@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800mm" height="420mm" viewBox="0 0 1800 420">
+<title>DSG_Shop_Header_v01</title>
+<g id="Base"><rect width="1800" height="420" fill="#174A3C"/></g>
+<g id="Artwork">
+<g id="Tea_emblem" transform="translate(252 207) scale(1.36)">
+<path d="M-90 -9 A90 90 0 0 1 90 -9Z" fill="#EF995C"/>
+<path d="M-62 -9 Q-41 -44 -5 -9 M-20 -9 Q15 -74 66 -9" fill="#174A3C"/>
+<path d="M-108 4H108Q99 71 32 83H-32Q-99 71 -108 4M-43 94H43V107H-43Z" fill="#FFF3D9"/>
+<path d="M-79 25 Q-46 48 0 26 T79 25" fill="none" stroke="#174A3C" stroke-width="9"/>
+</g>
+<rect x="464" y="78" width="3" height="264" rx="0" fill="#90AB92"/></g>
+<g id="Editable_text">
+<text id="Shop_name" x="1160" y="235" font-family="Noto Serif CJK SC" font-weight="700" font-size="180" letter-spacing="55" text-anchor="middle" fill="#FFF3D9">半日茶间</text>
+<text id="Shop_subtitle" x="1140" y="337" font-family="Noto Sans CJK SC" font-weight="400" font-size="48" letter-spacing="15" text-anchor="middle" fill="#FFF3D9">BANRI TEA</text></g>
+</svg>
