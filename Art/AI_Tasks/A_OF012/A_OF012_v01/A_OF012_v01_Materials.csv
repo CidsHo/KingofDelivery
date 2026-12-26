@@ -1,0 +1,33 @@
+﻿Material,Texture,Space,Usage
+M_A12_Brush,Textures/T_KOD_A12_Steel_BC_v01.png,sRGB,Base Color
+M_A12_Brush,Textures/T_KOD_A12_Steel_R_v01.png,Non-Color,Roughness
+M_A12_Brush,Textures/T_KOD_A12_Steel_N_v01.png,Non-Color,Normal +Y
+M_A12_Ceil,Textures/T_KOD_A12_Acoustic_BC_v01.png,sRGB,Base Color
+M_A12_Ceil,Textures/T_KOD_A12_Acoustic_R_v01.png,Non-Color,Roughness
+M_A12_Ceil,Textures/T_KOD_A12_Acoustic_N_v01.png,Non-Color,Normal +Y
+M_A12_Cloth,Textures/T_KOD_A12_Weave_BC_v01.png,sRGB,Base Color
+M_A12_Cloth,Textures/T_KOD_A12_Weave_R_v01.png,Non-Color,Roughness
+M_A12_Cloth,Textures/T_KOD_A12_Weave_N_v01.png,Non-Color,Normal +Y
+M_A12_Cross,Textures/T_KOD_A12_Steel_BC_v01.png,sRGB,Base Color
+M_A12_Cross,Textures/T_KOD_A12_Steel_R_v01.png,Non-Color,Roughness
+M_A12_Cross,Textures/T_KOD_A12_Steel_N_v01.png,Non-Color,Normal +Y
+M_A12_Directory,Textures/T_KOD_A12_Directory_v01.png,sRGB,Base Color
+M_A12_LED,Textures/T_KOD_A12_LED_v01.png,sRGB,Base Color + Emission
+M_A12_Level,Textures/T_KOD_A12_Level_v01.png,sRGB,Base Color
+M_A12_Plaster,Textures/T_KOD_A12_Paint_BC_v01.png,sRGB,Base Color
+M_A12_Plaster,Textures/T_KOD_A12_Paint_R_v01.png,Non-Color,Roughness
+M_A12_Plaster,Textures/T_KOD_A12_Paint_N_v01.png,Non-Color,Normal +Y
+M_A12_Room1203,Textures/T_KOD_A12_Room1203_v01.png,sRGB,Base Color
+M_A12_Room1204,Textures/T_KOD_A12_Room1204_v01.png,sRGB,Base Color
+M_A12_Room1205,Textures/T_KOD_A12_Room1205_v01.png,sRGB,Base Color
+M_A12_Room1206,Textures/T_KOD_A12_Room1206_v01.png,sRGB,Base Color
+M_A12_Route,Textures/T_KOD_A12_Route_v01.png,sRGB,Base Color
+M_A12_Tile,Textures/T_KOD_A12_Stone_BC_v01.png,sRGB,Base Color
+M_A12_Tile,Textures/T_KOD_A12_Stone_R_v01.png,Non-Color,Roughness
+M_A12_Tile,Textures/T_KOD_A12_Stone_N_v01.png,Non-Color,Normal +Y
+M_A12_Traffic,Textures/T_KOD_A12_Stone_BC_v01.png,sRGB,Base Color
+M_A12_Traffic,Textures/T_KOD_A12_Wear_R_v01.png,Non-Color,Roughness
+M_A12_Traffic,Textures/T_KOD_A12_Stone_N_v01.png,Non-Color,Normal +Y
+M_A12_Wood,Textures/T_KOD_A12_Oak_BC_v01.png,sRGB,Base Color
+M_A12_Wood,Textures/T_KOD_A12_Oak_R_v01.png,Non-Color,Roughness
+M_A12_Wood,Textures/T_KOD_A12_Oak_N_v01.png,Non-Color,Normal +Y

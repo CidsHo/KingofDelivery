@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1100" viewBox="0 0 980 1100">
+<defs><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#e1e3df" stroke-width="2"/></pattern></defs>
+<rect width="980" height="1100" fill="#f6f6f2"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#203338">
+<text x="54" y="58" font-size="16" letter-spacing="3">KING OF DELIVERY   /   OF_012     +     V01</text>
+<text x="54" y="116" font-size="44" font-weight="bold">12F   /   LIFT A → 1206</text>
+<text x="925" y="111" text-anchor="end" font-size="18">600 × 800 × 300 cm</text>
+<g transform="translate(125,200)">
+<rect width="600" height="800" fill="white"/><rect width="600" height="800" fill="url(#grid)"/>
+<path d="M0 50V0H600V50M0 150V650M600 150V650M0 750V800H210M390 800H600V750" fill="none" stroke="#334349" stroke-width="10"/>
+<path d="M0 50V150M600 50V150M0 650V750" stroke="#997353" stroke-width="5"/>
+<path d="M600 650V750" stroke="#e48032" stroke-width="10"/>
+<path d="M5 442V562" stroke="#227976" stroke-width="7"/>
+<g font-size="17">
+<text x="24" y="511">DIRECTORY</text><text x="300" y="832" text-anchor="middle">SOUTH PASSAGE</text>
+<text x="650" y="40" font-size="26">↑ +Y</text>
+<text x="635" y="699" font-size="32" font-weight="bold" fill="#b7581c">1206</text><text x="635" y="726">(600, 100)</text>
+<text x="635" y="753">FACE −X</text>
+<text x="-22" y="830" text-anchor="end">0, 0</text><rect x="64.0" y="-4" width="180" height="12" fill="#859598"/><text x="154.0" y="-19" text-anchor="middle">LIFT A  /  180</text><rect x="356.0" y="-4" width="180" height="12" fill="#859598"/><text x="446.0" y="-19" text-anchor="middle">LIFT B  /  180</text><rect x="2.0" y="220.0" width="58.0" height="160.0" rx="4" fill="#83a5a4"/><text transform="translate(31.0 300.0) rotate(-90)" text-anchor="middle" dy="6">SEAT</text><rect x="542.0" y="220.0" width="58.0" height="160.0" rx="4" fill="#83a5a4"/><text transform="translate(571.0 300.0) rotate(-90)" text-anchor="middle" dy="6">SEAT</text><rect x="4.0" y="392.0" width="42.0" height="42.0" rx="4" fill="#83a5a4"/><text transform="translate(25.0 413.0) rotate(-90)" text-anchor="middle" dy="6">BIN</text><polyline points="154,60 154,165 305,362 387,578 486,700 565,700" fill="none" stroke="#d9ede9" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/><polyline points="154,60 154,165 305,362 387,578 486,700 565,700" fill="none" stroke="#146762" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M553 690L567 700L553 710" stroke="#146762" stroke-width="4" fill="none"/>
+<circle cx="154" cy="60" r="9" fill="#146762"/><text x="200" y="66">EYE 02</text>
+<circle cx="300" cy="740" r="8" fill="#203338"/><text x="320" y="746">EYE 01</text>
+<text x="634" y="380" font-size="15">ROUTE TEST</text><text x="634" y="405">Ø 60 cm</text>
+</g></g><text x="54" y="1072" font-size="14">PLAN   /   100 cm GRID      •      CHECK PATH ONLY      •      BLENDER LOCAL XYZ</text></g></svg>

@@ -1,0 +1,28 @@
+﻿Material,BaseColor_linear,Metallic,Roughness,EmissionStrength
+M_A12_Amber,1.0 0.39 0.06,0.0,0.5,2.0
+M_A12_Black,0.015 0.015 0.015,0.0,0.36,0.0
+M_A12_Brush,Map,0.91,Map,0.0
+M_A12_Ceil,Map,0.0,Map,0.0
+M_A12_Chrome,0.6 0.6 0.6,0.94,0.2,0.0
+M_A12_Cloth,Map,0.0,Map,0.0
+M_A12_Cross,Map,0.91,Map,0.0
+M_A12_Directory,Map,0.0,0.5,0.0
+M_A12_Glass,0.04 0.055 0.067,0.24,0.21,0.0
+M_A12_Grey,0.29 0.29 0.29,0.0,0.5,0.0
+M_A12_Joint,0.11 0.11 0.11,0.0,0.5,0.0
+M_A12_Key,0.43 0.43 0.43,0.83,0.27,0.0
+M_A12_LED,Map,0.0,0.5,2.0
+M_A12_Level,Map,0.0,0.5,0.0
+M_A12_Light,0.96 0.97 1.0,0.0,0.5,6.0
+M_A12_Linear,0.32 0.32 0.32,0.76,0.39,0.0
+M_A12_Plaster,Map,0.0,Map,0.0
+M_A12_Room1203,Map,0.0,0.5,0.0
+M_A12_Room1204,Map,0.0,0.5,0.0
+M_A12_Room1205,Map,0.0,0.5,0.0
+M_A12_Room1206,Map,0.0,0.5,0.0
+M_A12_Route,Map,0.0,0.5,0.0
+M_A12_Tile,Map,0.0,Map,0.0
+M_A12_Traffic,Map,0.0,Map,0.0
+M_A12_Trim,0.055 0.073 0.08,0.55,0.35,0.0
+M_A12_White,0.76 0.76 0.76,0.0,0.5,0.0
+M_A12_Wood,Map,0.0,Map,0.0
