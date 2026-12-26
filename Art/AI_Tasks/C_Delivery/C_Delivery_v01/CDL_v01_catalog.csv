@@ -1,0 +1,5 @@
+﻿Asset,File,X_cm,Y_cm,Z_cm,Tris,Slots,Materials
+SM_KOD_CDL_Bag_v01,FBX/SM_KOD_CDL_Bag_v01.fbx,27.119,16.197,38.97,17310,4,M_CDL_Bag_v01|M_CDL_Kraft_v01|M_CDL_Cord_v01|M_CDL_Hole_v01
+SM_KOD_CDL_Ticket_v01,FBX/SM_KOD_CDL_Ticket_v01.fbx,7.0,0.976,11.001,812,1,M_CDL_Ticket_v01
+SM_KOD_CDL_Cup_v01,FBX/SM_KOD_CDL_Cup_v01.fbx,9.5,9.5,15.995,9700,4,M_CDL_Tea_v01|M_CDL_Edge_v01|M_CDL_Film_v01|M_CDL_Dew_v01
+SM_KOD_CDL_Tray_v01,FBX/SM_KOD_CDL_Tray_v01.fbx,24.0,12.0,6.0,5080,1,M_CDL_Pulp_v01

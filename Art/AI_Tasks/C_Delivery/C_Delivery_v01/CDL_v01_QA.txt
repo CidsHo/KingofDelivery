@@ -1,0 +1,29 @@
+//Textures/T_CDL_Bag_v01.png sRGB
+//Textures/T_CDL_Film_v01.png sRGB
+//Textures/T_CDL_Kraft_v01.png sRGB
+//Textures/T_CDL_Pulp_v01.png sRGB
+//Textures/T_CDL_Tea_v01.png sRGB
+//Textures/T_CDL_Ticket_v01.png sRGB
+02 • Pickup | both [222.9407, 394.0, 98.0] [277.0, 412.1246, 136.9702]
+SM_KOD_CDL_Bag_v01.001 cm [236.5, 404.0, 98.0] deg 0.0 bottom 98.0
+SM_KOD_CDL_Ticket_v01.001 cm [242.55, 395.9565, 110.3] deg 0.0 bottom 110.2991
+Receipt intersections 0
+SM_KOD_CDL_Tray_v01.001 cm [265.0, 400.0, 98.0] deg 0.0 bottom 98.0
+SM_KOD_CDL_Cup_v01.001 cm [259.0, 400.0, 98.55] deg -6.875 bottom 98.55
+Cup intersections above seat rim 0
+SM_KOD_CDL_Cup_v01.002 cm [271.0, 400.0, 98.55] deg 6.875 bottom 98.55
+Cup intersections above seat rim 0
+03 • Bag alone [236.4407, 395.8871, 98.0] [263.5593, 412.1246, 136.9702]
+SM_KOD_CDL_Bag_v01.002 cm [250.0, 404.0, 98.0] deg 0.0 bottom 98.0
+SM_KOD_CDL_Ticket_v01.002 cm [256.05, 395.9565, 110.3] deg 0.0 bottom 110.2991
+Receipt intersections 0
+04 • Tray alone [238.0, 398.0, 98.0] [262.0, 410.0, 114.545]
+SM_KOD_CDL_Tray_v01.002 cm [250.0, 404.0, 98.0] deg 0.0 bottom 98.0
+SM_KOD_CDL_Cup_v01.003 cm [244.0, 404.0, 98.55] deg -6.875 bottom 98.55
+Cup intersections above seat rim 0
+SM_KOD_CDL_Cup_v01.004 cm [256.0, 404.0, 98.55] deg 6.875 bottom 98.55
+Cup intersections above seat rim 0
+SM_KOD_CDL_Bag_v01 [-13.5593, -8.0727, 0.0] [13.5593, 8.1246, 38.9702] 17310 UV 1 slots 4 rotation [0.0, -0.0, 0.0]
+SM_KOD_CDL_Ticket_v01 [-3.5001, -0.0694, -0.0009] [3.5001, 0.9065, 11.0] 812 UV 1 slots 1 rotation [0.0, -0.0, 0.0]
+SM_KOD_CDL_Cup_v01 [-4.75, -4.75, 0.0] [4.75, 4.75, 15.995] 9700 UV 1 slots 4 rotation [0.0, -0.0, 0.0]
+SM_KOD_CDL_Tray_v01 [-12.0, -6.0, 0.0] [12.0, 6.0, 6.0] 5080 UV 1 slots 1 rotation [0.0, -0.0, 0.0]

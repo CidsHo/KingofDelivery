@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="1100" viewBox="0 0 700 1100" font-family="Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#202521">
+ <title>半日茶间 · 70 × 110 mm · 外送票签</title>
+ <g id="Paper">
+  <rect width="700" height="1100" fill="#fffef7"/>
+  <rect x="30" y="119" width="640" height="5"/>
+  <rect x="32" y="442" width="636" height="153"/>
+  <path d="M32 845H668" stroke="#202521" stroke-width="3" stroke-dasharray="10 11"/>
+ </g>
+ <g id="Header" font-weight="700"><text x="350" y="81" font-size="44">半 日 茶 间　 /　 外 送</text></g>
+ <g id="Order" font-weight="700"><text x="350" y="368" font-size="243">036</text></g>
+ <g id="Destination" font-weight="700" fill="#fff9e9">
+  <text x="145" y="534" font-size="52">送 至</text>
+  <text x="453" y="554" font-size="128">1206</text>
+ </g>
+ <g id="Items" font-size="38" text-anchor="start">
+  <text x="82" y="679">01　桂花乌龙鲜奶茶</text><text x="545" y="679">× 1</text>
+  <text x="82" y="742">02　黑糖珍珠鲜奶</text><text x="545" y="742">× 1</text>
+  <text x="175" y="805">少冰　/　三分糖</text>
+ </g>
+ <g id="DecorativeBars" stroke="#202521" stroke-width="96">
+  <path d="M65 944H635" stroke-dasharray="5 4 3 6 10 4 5 6 2 4 2 5 4 8 6 4 3 7 8 5 2 6"/>
+ </g>
+ <text id="Footer" x="350" y="1050" font-size="32" font-weight="700">B R　 /　 036　 •　 1206</text>
+</svg>

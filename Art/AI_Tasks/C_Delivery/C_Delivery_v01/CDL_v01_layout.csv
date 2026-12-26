@@ -1,0 +1,13 @@
+﻿Example,Asset,X_cm,Y_cm,Z_cm,Z_deg
+02 • Pickup | both,SM_KOD_CDL_Bag_v01,236.5,404.0,98.0,0.0
+02 • Pickup | both,SM_KOD_CDL_Ticket_v01,242.55,395.9565,110.3,0.0
+02 • Pickup | both,Grip_CDL_v01,236.5,404.0,136.75,0.0
+02 • Pickup | both,SM_KOD_CDL_Tray_v01,265.0,400.0,98.0,0.0
+02 • Pickup | both,SM_KOD_CDL_Cup_v01,259.0,400.0,98.55,-6.8755
+02 • Pickup | both,SM_KOD_CDL_Cup_v01,271.0,400.0,98.55,6.8755
+03 • Bag alone,SM_KOD_CDL_Bag_v01,250.0,404.0,98.0,0.0
+03 • Bag alone,SM_KOD_CDL_Ticket_v01,256.05,395.9565,110.3,0.0
+03 • Bag alone,Grip_CDL_v01,250.0,404.0,136.75,0.0
+04 • Tray alone,SM_KOD_CDL_Tray_v01,250.0,404.0,98.0,0.0
+04 • Tray alone,SM_KOD_CDL_Cup_v01,244.0,404.0,98.55,-6.8755
+04 • Tray alone,SM_KOD_CDL_Cup_v01,256.0,404.0,98.55,6.8755
