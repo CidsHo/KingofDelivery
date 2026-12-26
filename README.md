@@ -6,6 +6,8 @@ KingofDelivery 使用 Unreal Engine 5.9（UE 5.9）开发。此仓库用于项�
 
 ## 美术任务
 
+当前场景采用 [B01 双语物料和独立文字层](Art/Bilingual/README.md)。[文案校对表](Art/Bilingual/Strings.csv) · [分层套件](Art/Bilingual/KOD_B01_kit.zip)
+
 从 [AI 分工总览](Art/AI_Tasks/README.md) 选择已分配的任务，阅读任务卡并查看该组的状态与回执。
 
 [A 电梯厅](Art/AI_Tasks/A_OF012/TASK.md) · [B 奶茶店](Art/AI_Tasks/B_SH003/TASK.md) · [C 配送包装](Art/AI_Tasks/C_Delivery/TASK.md) · [D 导视标识](Art/AI_Tasks/D_Signs/TASK.md)

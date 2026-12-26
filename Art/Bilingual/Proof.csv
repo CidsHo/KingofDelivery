@@ -1,0 +1,105 @@
+﻿Surface,Variant,Layer,Key,Locale,Preview,Left,Top,Width,Height,Size
+Header,Header,Text,Store.DisplayName,zh-CN,半日茶间,840,49,992,273,194
+Header,Header,Text,Store.DisplayName,en,BANRI TEA,840,322,992,126,80
+Pickup,Pickup,Text,Action.Pickup,zh-CN,取餐,541,52,580,233,171
+Pickup,Pickup,Text,Action.Pickup,en,Order Pickup,541,285,580,126,64
+Bag,Bag,Text,Store.DisplayName,zh-CN,半日茶间,100,866,676,135,92
+Bag,Bag,Text,Store.DisplayName,en,BANRI TEA,100,1001,676,75,44
+Tea,Tea,Text,Store.DisplayName,zh-CN,半日茶间,678,556,692,114,76
+Tea,Tea,Text,Store.DisplayName,en,BANRI TEA,678,670,692,65,37
+Film,Film,Text,Store.DisplayName,zh-CN,半日茶间,262,586,500,97,66
+Film,Film,Text,Store.DisplayName,en,BANRI TEA,262,683,500,54,34
+Orders,Orders,Text,Order.Ready,zh-CN,待取餐,396,61,520,74,56
+Orders,Orders,Text,Order.Ready,en,Ready for pickup,396,135,520,47,32
+Orders,Orders,Data,Order.DisplayId,id,036,386,192,508,147,157
+Ticket,Ticket_Shop,Text,Store.DisplayName,zh-CN,半日茶间,188,34,217,108,42
+Ticket,Ticket_Shop,Text,Store.DisplayName,en,BANRI TEA,405,34,225,108,30
+Ticket,Ticket_Shop,Text,Order.Number,zh-CN,订单,44,215,161,82,45
+Ticket,Ticket_Shop,Text,Order.Number,en,Order,44,297,161,52,29
+Ticket,Ticket_Shop,Data,Order.DisplayId,id,036,218,188,433,181,202
+Ticket,Ticket_Shop,Text,Order.Destination,zh-CN,送至,248,441,142,68,35
+Ticket,Ticket_Shop,Text,Order.Destination,en,Deliver to,248,509,142,42,22
+Ticket,Ticket_Shop,Data,Order.DestinationRoomId,id,1206,398,411,244,158,98
+Ticket,Ticket_Shop,Text,Item.Oolong,zh-CN,桂花乌龙鲜奶茶,116,618,507,43,32
+Ticket,Ticket_Shop,Text,Item.Oolong,en,Osmanthus oolong milk tea,116,661,507,36,23
+Ticket,Ticket_Shop,Text,Item.BrownSugar,zh-CN,黑糖珍珠鲜奶,116,709,507,43,32
+Ticket,Ticket_Shop,Text,Item.BrownSugar,en,Brown sugar boba milk,116,752,507,36,23
+Ticket,Ticket_Shop,Text,Order.Options,zh-CN,少冰 · 三分糖,116,800,507,43,32
+Ticket,Ticket_Shop,Text,Order.Options,en,Less ice · 30% sugar,116,843,507,36,23
+Ticket,Ticket_Alternate,Text,Store.DisplayName,zh-CN,半日茶间,188,34,217,108,42
+Ticket,Ticket_Alternate,Text,Store.DisplayName,en,BANRI TEA,405,34,225,108,30
+Ticket,Ticket_Alternate,Text,Order.Number,zh-CN,订单,44,215,161,82,45
+Ticket,Ticket_Alternate,Text,Order.Number,en,Order,44,297,161,52,29
+Ticket,Ticket_Alternate,Data,Order.DisplayId,id,037,218,188,433,181,202
+Ticket,Ticket_Alternate,Text,Order.Destination,zh-CN,送至,248,441,142,68,35
+Ticket,Ticket_Alternate,Text,Order.Destination,en,Deliver to,248,509,142,42,22
+Ticket,Ticket_Alternate,Data,Order.DestinationRoomId,id,1207,398,411,244,158,98
+Ticket,Ticket_Alternate,Text,Item.Oolong,zh-CN,桂花乌龙鲜奶茶,116,618,507,43,32
+Ticket,Ticket_Alternate,Text,Item.Oolong,en,Osmanthus oolong milk tea,116,661,507,36,23
+Ticket,Ticket_Alternate,Text,Item.BrownSugar,zh-CN,黑糖珍珠鲜奶,116,709,507,43,32
+Ticket,Ticket_Alternate,Text,Item.BrownSugar,en,Brown sugar boba milk,116,752,507,36,23
+Ticket,Ticket_Alternate,Text,Order.Options,zh-CN,少冰 · 三分糖,116,800,507,43,32
+Ticket,Ticket_Alternate,Text,Order.Options,en,Less ice · 30% sugar,116,843,507,36,23
+Door,Door_Archive,Data,Room.DisplayId,id,1203,422,80,581,305,219
+Door,Door_Lounge,Data,Room.DisplayId,id,1204,422,80,581,305,219
+Door,Door_Office,Data,Room.DisplayId,id,1205,422,50,581,212,219
+Door,Door_Office,Text,Room.Office,zh-CN,办公室,421,276,588,97,73
+Door,Door_Office,Text,Room.Office,en,Office,421,373,588,61,40
+Door,Door_Studio,Data,Room.DisplayId,id,1206,422,50,581,212,219
+Door,Door_Studio,Text,Room.Studio,zh-CN,设计工作室,421,276,588,97,73
+Door,Door_Studio,Text,Room.Studio,en,Design Studio,421,373,588,61,40
+Door,Door_Meeting,Data,Room.DisplayId,id,1207,422,50,581,212,219
+Door,Door_Meeting,Text,Room.Meeting,zh-CN,会议室,421,276,588,97,73
+Door,Door_Meeting,Text,Room.Meeting,en,Meeting Room,421,373,588,61,40
+Directory,Directory,Text,Floor.Directory,zh-CN,楼层导览,768,64,570,125,82
+Directory,Directory,Text,Floor.Directory,en,Floor directory,768,189,570,79,49
+Directory,Directory,Data,Floor.Label,id,12,389,40,297,250,196
+Level,Level,Data,Floor.Label,id,12,53,300,494,341,311
+Lift,Lift,Data,Floor.Label,id,12,257,20,447,172,181
+Route,Route,Data,Room.DisplayId,id,1206,632,38,438,211,163
+Route,Route,Text,Room.Studio,zh-CN,设计工作室,1092,27,469,142,74
+Route,Route,Text,Room.Studio,en,Design Studio,1092,169,469,89,44
+Board,Board,Text,Project.Timeline,zh-CN,现场进度,36,22,256,84,59
+Board,Board,Text,Project.Timeline,en,Site progress,292,22,354,84,37
+Board,Board,Text,Project.Survey,zh-CN,现场复尺,1020,31,273,67,43
+Board,Board,Text,Project.Survey,en,Site measurements,1293,31,377,67,34
+Board,Board,Text,Project.Plan,zh-CN,平面布置图,56,133,292,49,31
+Board,Board,Text,Project.Plan,en,Floor plan,56,182,292,30,21
+Board,Board,Text,Project.Survey,zh-CN,现场复尺,380,133,292,49,31
+Board,Board,Text,Project.Survey,en,Site measurements,380,182,292,30,21
+Board,Board,Text,Project.Materials,zh-CN,材料选样,704,133,292,49,31
+Board,Board,Text,Project.Materials,en,Material selection,704,182,292,30,21
+Board,Board,Text,Project.Revise,zh-CN,方案调整,1028,133,292,49,31
+Board,Board,Text,Project.Revise,en,Revisions,1028,182,292,30,21
+Board,Board,Text,Project.Docs,zh-CN,图纸校对,1352,133,292,49,31
+Board,Board,Text,Project.Docs,en,Drawing review,1352,182,292,30,21
+Board,Board,Text,Project.Approve,zh-CN,确认定稿,1205,812,155,73,34
+Board,Board,Text,Project.Approve,en,Final approval,1360,812,213,73,24
+Review,Review,Text,Studio.Name,zh-CN,北岸设计,220,70,346,89,56
+Review,Review,Text,Studio.Name,en,Northbank Design,220,159,346,55,29
+Review,Review,Text,Project.Title,zh-CN,滨河路小店,30,318,557,111,88
+Review,Review,Text,Project.Title,en,Riverside Shop,30,429,557,69,42
+Review,Review,Text,Project.Review,zh-CN,平面方案评审,29,509,525,71,47
+Review,Review,Text,Project.Review,en,Layout review,29,580,525,45,28
+Review,Review,Text,Project.Revise,zh-CN,方案调整,116,674,194,64,34
+Review,Review,Text,Project.Revise,en,Revisions,310,674,268,64,25
+Review,Review,Text,Project.Materials,zh-CN,材料选样,116,793,194,64,34
+Review,Review,Text,Project.Materials,en,Material selection,310,793,268,64,25
+Review,Review,Text,Project.Plan,zh-CN,平面布置图,734,29,234,74,42
+Review,Review,Text,Project.Plan,en,Floor plan,968,29,322,74,29
+Sheet,Sheet,Text,Project.Title,zh-CN,滨河路小店,54,40,200,75,37
+Sheet,Sheet,Text,Project.Title,en,Riverside Shop,254,40,276,75,25
+Sheet,Sheet,Text,Project.Plan,zh-CN,平面布置图,544,42,164,72,32
+Sheet,Sheet,Text,Project.Plan,en,Floor plan,708,42,227,72,25
+List,List,Text,Project.Checklist,zh-CN,现场核对表,32,44,265,90,51
+List,List,Text,Project.Checklist,en,Site checklist,297,44,366,90,38
+Calendar,Calendar,Text,Calendar.Month,zh-CN,六月,87,71,249,124,87
+Calendar,Calendar,Text,Calendar.Month,en,June,336,71,345,124,70
+River,River,Text,Art.River,zh-CN,江岸,37,1507,262,113,49
+River,River,Text,Art.River,en,Riverbank,299,1507,363,113,45
+Monitor_CAD,Monitor_CAD,Text,Project.Plan,zh-CN,平面布置图,19,2,205,34,24
+Monitor_CAD,Monitor_CAD,Text,Project.Plan,en,Floor plan,224,2,284,34,19
+Monitor_Samples,Monitor_Samples,Text,Project.Materials,zh-CN,材料选样,19,2,205,77,34
+Monitor_Samples,Monitor_Samples,Text,Project.Materials,en,Material selection,224,2,284,77,26
+Monitor_Review,Monitor_Review,Text,Project.Timeline,zh-CN,现场进度,19,2,205,77,34
+Monitor_Review,Monitor_Review,Text,Project.Timeline,en,Site progress,224,2,284,77,26

@@ -1,6 +1,6 @@
 # KingofDelivery 都市建筑美术生产规划
 
-[首轮分工](AI_Tasks/README.md) · [当前办公室参考 V0.2](OF_002_v02/Office.png)
+[当前分工](AI_Tasks/README.md) · [B01 双语样板](Bilingual/README.md) · [早期办公室参考](OF_002_v02/Office.png)
 
 本文件保留早期规划基线，内文交付清单与页码对应 V1.1 文档。当前任务以分工总览和任务卡为准。
 
