@@ -1,0 +1,345 @@
+{
+  "M_B03_Black": {
+    "linearRGB": [
+      0.010397802107036114,
+      0.015175238251686096,
+      0.015175238251686096
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Chalk": {
+    "linearRGB": [
+      0.8831797242164612,
+      0.8512516617774963,
+      0.7667436003684998
+    ],
+    "metallic": 0.0,
+    "roughness": 0.28999999165534973,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Clay": {
+    "linearRGB": [
+      0.40982574224472046,
+      0.14198029041290283,
+      0.07382776588201523
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Cool": {
+    "linearRGB": [
+      1.0,
+      0.9489649534225464,
+      0.8671355247497559
+    ],
+    "metallic": 0.0,
+    "roughness": 0.30000001192092896,
+    "emission_strength": 6.0,
+    "textures": {}
+  },
+  "M_B03_Dial": {
+    "linearRGB": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.41999998688697815,
+    "emission_strength": 1.25,
+    "textures": {
+      "Textures/B_SH003_v01_Dial.png": "sRGB"
+    }
+  },
+  "M_B03_Fabric": {
+    "linearRGB": [
+      0.3157627582550049,
+      0.1275297850370407,
+      0.06190747395157814
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {
+      "Textures/B_SH003_v01_Plaster_H.png": "Non-Color"
+    }
+  },
+  "M_B03_Frame": {
+    "linearRGB": [
+      0.04943345859646797,
+      0.06772459298372269,
+      0.0697270855307579
+    ],
+    "metallic": 0.6499999761581421,
+    "roughness": 0.3100000023841858,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Glass": {
+    "linearRGB": [
+      0.45345646142959595,
+      0.6253446936607361,
+      0.6186857223510742
+    ],
+    "metallic": 0.6800000071525574,
+    "roughness": 0.14000000059604645,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Gold": {
+    "linearRGB": [
+      0.6730490922927856,
+      0.37867626547813416,
+      0.13035227358341217
+    ],
+    "metallic": 0.800000011920929,
+    "roughness": 0.3199999928474426,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Green": {
+    "linearRGB": [
+      0.2195197194814682,
+      0.3157627582550049,
+      0.2590273320674896
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Header": {
+    "linearRGB": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.41999998688697815,
+    "emission_strength": 0.0,
+    "textures": {
+      "Textures/B_SH003_v01_Header.png": "sRGB"
+    }
+  },
+  "M_B03_Jade": {
+    "linearRGB": [
+      0.03423020616173744,
+      0.12474094331264496,
+      0.10363409668207169
+    ],
+    "metallic": 0.0,
+    "roughness": 0.28999999165534973,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Joint": {
+    "linearRGB": [
+      0.1668722778558731,
+      0.160443514585495,
+      0.14198029041290283
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_LED": {
+    "linearRGB": [
+      1.0,
+      0.8045591115951538,
+      0.5054324865341187
+    ],
+    "metallic": 0.0,
+    "roughness": 0.30000001192092896,
+    "emission_strength": 5.0,
+    "textures": {}
+  },
+  "M_B03_Oak": {
+    "linearRGB": [
+      0.49950528144836426,
+      0.24279634654521942,
+      0.08919350802898407
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {
+      "Textures/B_SH003_v01_Oak.png": "sRGB"
+    }
+  },
+  "M_B03_Orders": {
+    "linearRGB": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.41999998688697815,
+    "emission_strength": 1.25,
+    "textures": {
+      "Textures/B_SH003_v01_Orders.png": "sRGB"
+    }
+  },
+  "M_B03_Paper": {
+    "linearRGB": [
+      0.6870307922363281,
+      0.6800203323364258,
+      0.6120656132698059
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Pickup": {
+    "linearRGB": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.41999998688697815,
+    "emission_strength": 0.0,
+    "textures": {
+      "Textures/B_SH003_v01_Pickup.png": "sRGB"
+    }
+  },
+  "M_B03_Pine": {
+    "linearRGB": [
+      0.014310519210994244,
+      0.06381487101316452,
+      0.05112205073237419
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Red": {
+    "linearRGB": [
+      0.4819522500038147,
+      0.03561437129974365,
+      0.010397802107036114
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Seal": {
+    "linearRGB": [
+      0.02899118699133396,
+      0.03155139088630676,
+      0.02775527909398079
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Steel": {
+    "linearRGB": [
+      0.573158860206604,
+      0.6120656132698059,
+      0.6253446936607361
+    ],
+    "metallic": 0.9300000071525574,
+    "roughness": 0.30000001192092896,
+    "emission_strength": 0.0,
+    "textures": {
+      "Textures/B_SH003_v01_Brush_R.png": "Non-Color"
+    }
+  },
+  "M_B03_Stone": {
+    "linearRGB": [
+      0.7372047901153564,
+      0.701169490814209,
+      0.632042646408081
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {
+      "Textures/B_SH003_v01_Stone.png": "sRGB",
+      "Textures/B_SH003_v01_Edge_R.png": "Non-Color"
+    }
+  },
+  "M_B03_Tan": {
+    "linearRGB": [
+      0.6387794613838196,
+      0.4045408368110657,
+      0.18698850274085999
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Tile": {
+    "linearRGB": [
+      0.39929330348968506,
+      0.3889102637767792,
+      0.3488648235797882
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {
+      "Textures/B_SH003_v01_Tile.png": "sRGB",
+      "Textures/B_SH003_v01_Plaster_H.png": "Non-Color"
+    }
+  },
+  "M_B03_Touch": {
+    "linearRGB": [
+      0.40982574224472046,
+      0.5054324865341187,
+      0.4936161935329437
+    ],
+    "metallic": 0.550000011920929,
+    "roughness": 0.550000011920929,
+    "emission_strength": 0.0,
+    "textures": {}
+  },
+  "M_B03_Wall": {
+    "linearRGB": [
+      0.7742273211479187,
+      0.744530200958252,
+      0.6730490922927856
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5199999809265137,
+    "emission_strength": 0.0,
+    "textures": {
+      "Textures/B_SH003_v01_Plaster_H.png": "Non-Color"
+    }
+  },
+  "M_B03_Water": {
+    "linearRGB": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.41999998688697815,
+    "emission_strength": 1.25,
+    "textures": {
+      "Textures/B_SH003_v01_Water.png": "sRGB"
+    }
+  },
+  "M_B03_Wet": {
+    "linearRGB": [
+      0.48776519298553467,
+      0.4936161935329437,
+      0.43134021759033203
+    ],
+    "metallic": 0.0,
+    "roughness": 0.09000000357627869,
+    "emission_strength": 0.0,
+    "textures": {}
+  }
+}
