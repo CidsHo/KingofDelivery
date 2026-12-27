@@ -2,6 +2,17 @@
 
 [生产进度](../Progress.md) · [分工实录](Work.md) · [首期地块表](../Park_04/Site/Lots.csv) · [外形与标高](../Park_04/Site/Envelope.csv) · [制作规范](../ProductionStandards.md)
 
+## 总装入口
+
+[总装说明](../Park_13/README.md) · [逐地块清单](../Park_13/Coverage.csv) · [分区载入](../Park_13/Checks/Loaded.csv) · [门外路径](../Park_13/Checks/Outdoor.csv) · [订单行程](../Park_13/Checks/Journeys.csv) · [远景代理](../Park_13/Proxy/README.md)
+
+|园区晨景|南门过街|商场二层|
+|---|---|---|
+|![A 座](../Park_13/Views/Vista_Day.jpg)|![过街](../Park_13/Views/Cross_Day.jpg)|![商场](../Park_09/Views/L2_Main_Day.jpg)|
+|![取餐](../Park_13/Views/Store_Day.jpg)|![门厅](../Park_13/Views/Lift_Day.jpg)|![夜景](../Park_13/Views/Campus_Night.jpg)|
+
+云端打开 KOD_District_Review.html，实景浏览下选择“送餐”，按方向键逐步经过柜台、路口、内街和电梯。楼层平面可切换 18 条室内路线。三维总览使用 34 个代理的真实网格，可选单栋和查看夜窗。KOD_District.zip 内的 Scenes/Walk.blend 提供七台可拖动的路线相机。大模型放在云端总装包和 KOD_Sources.zip 中。
+
 ## 从街铺到办公室
 
 区内共 34 个地块。A、B、C 为园区塔楼。S01–05 保留一段低层旧街，R01–15 形成其余商业街面。H01–08 和 W01–03 构成住宅、外围办公和园区的过渡。A 座一层外扩，二至十八层上下一条幕墙线。商场占下面五层，办公室从第六层开始。

@@ -1,0 +1,14 @@
+{
+  "036": {
+    "display": "036",
+    "destination": "1206",
+    "layer": "Shop",
+    "mode": "Bag"
+  },
+  "037": {
+    "display": "037",
+    "destination": "1207",
+    "layer": "Alternate",
+    "mode": "Tray"
+  }
+}

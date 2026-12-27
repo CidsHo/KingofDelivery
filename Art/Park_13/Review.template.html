@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KingofDelivery　/　首期园区 · 实景与路线</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111615;color:#f5f3eb;font:15px/1.65 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;--ink:#82918d;--edge:#34413d;--gold:#e8bf80;--green:#9ddaca}button,select{background:none;border:0;color:inherit;font:inherit;cursor:pointer;outline-offset:3px}button:hover,button:focus{color:var(--green)}button.on{color:var(--gold)}main{max-width:1600px;padding:0 4vw 30px;margin:auto}header,nav,.between,.modes,footer{display:flex;align-items:center}header,.between,footer{justify-content:space-between}header{padding:26px 0 20px;border-bottom:1px solid var(--edge);gap:15px;flex-wrap:wrap}.logo{display:flex;align-items:center;gap:14px;font:bold 19px/1.3 Helvetica,sans-serif;letter-spacing:-.4px}.logo small{font:11px/1.2 monospace;color:var(--ink);letter-spacing:2px;display:block;margin-top:4px}.logo svg{width:40px;height:38px}.modes{gap:26px}.modes button{padding:6px 0;font-size:14px;position:relative}.modes .on:after{content:'';position:absolute;height:2px;background:var(--gold);bottom:-3px;left:0;right:0}.grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:32px;align-items:start;margin-top:24px}nav{gap:26px;overflow:auto}nav button{padding:0 0 12px;font-size:15px;white-space:nowrap}.small,.number,footer{font:12px/1.6 monospace;letter-spacing:.9px;color:var(--ink)}.number{color:var(--gold)}.image{background:#090d0c;position:relative;display:flex;justify-content:center;align-items:center;aspect-ratio:1.67;overflow:hidden}#pic{display:block;width:100%;height:100%;object-fit:contain}.image button{position:absolute;bottom:18px;right:18px;display:grid;place-items:center;opacity:.85;width:36px;height:36px;background:#17221fe0;color:white;border:1px solid #ffffff38;border-radius:50%;font-size:19px}#times button,.move button{border:1px solid #44534e;padding:4px 11px;font-size:13px;border-radius:3px}#times .on{background:#f2d4a1;color:#111715;border-color:#f2d4a1}#times,.move{display:flex;gap:7px}.below{margin-top:18px;gap:16px}.below h1{line-height:1.4;font-size:clamp(21px,2.2vw,32px);margin:3px 0 7px;letter-spacing:1px}p{margin:0;color:#b3bfbb;font-size:14px}.move{align-items:center;align-self:start}.move button{font-size:20px;line-height:24px;padding:7px 12px}aside .between{padding-bottom:13px;margin-bottom:7px;border-bottom:1px solid var(--edge)}#choices{overflow-y:auto;max-height:min(53vw,73vh);scrollbar-width:thin;scrollbar-color:#485f58 #131a18}#choices button{display:flex;gap:13px;width:100%;align-items:center;text-align:left;padding:9px 9px 9px 7px;border-bottom:1px solid #222c28;line-height:1.45;font-size:14px}#choices img{width:83px;height:52px;object-fit:cover;background:#232d29}#choices button.on{background:#24312c;box-shadow:inset 2px 0 var(--gold)}#choices small{font:11px/1.6 monospace;display:block;color:#92a49e;letter-spacing:1px;margin-bottom:3px}footer{padding-top:14px;margin-top:28px;border-top:1px solid var(--edge);gap:12px;flex-wrap:wrap;letter-spacing:.3px}#maps .image{aspect-ratio:auto;background:#1a2422;border:1px solid var(--edge)}#map{width:100%;height:min(69vh,730px);display:block;overflow:visible}#map text{font-family:monospace;font-weight:600;pointer-events:none}#map .lot{cursor:pointer}#map .lot:hover rect{stroke:#fff;stroke-width:1.1}#map .route{stroke:#fdac58;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 1px #15201d);pointer-events:none}.big{font:38px/1.15 Georgia,serif;color:var(--gold);margin:11px 0 25px}h2{font-size:22px;margin:11px 0 6px;line-height:1.45}select{display:block;background:#1c2825;width:100%;padding:10px;margin-bottom:15px;border:1px solid #43554f}select option{background:#1d2523}.note{border-top:1px solid var(--edge);margin:18px 0;padding-top:14px}#maps aside{padding-bottom:12px}[hidden]{display:none!important}.image:fullscreen{width:100vw;height:100vh;background:#0c0e0d}
+@media(max-width:920px){.grid{grid-template-columns:minmax(0,1fr);gap:21px}#choices{display:flex;gap:7px;max-height:none;overflow-x:auto}#choices button{display:block;flex:0 0 132px;padding:8px;font-size:13px}#choices img{width:100%;aspect-ratio:1.6;height:auto}header{padding:17px 0}#maps aside{display:grid;grid-template-columns:1fr 1fr;gap:12px}#maps .note{grid-column:1/-1;margin:0}#maps #map{height:auto;max-height:65vh}nav{gap:20px}.move button{padding:4px 9px}#count{display:none}}
+@media(max-width:590px){main{padding:0 14px 20px}.modes{gap:18px}.logo{font-size:17px}.modes button{font-size:13px}header{gap:9px}.modes{width:100%}.grid{margin-top:15px}nav{gap:16px}nav button{font-size:14px}.below{margin-top:13px}.move{gap:5px}.image button{bottom:8px;right:8px;width:30px;height:30px}#choices img{height:60px}.small{font-size:11px}#maps aside{display:block}#maps h2{font-size:19px;margin-top:0}.big{font-size:29px;margin:5px 0 13px}#maps p{font-size:13px}}
+#canvas{display:block;touch-action:none;width:100%;height:min(70vh,720px);cursor:grab;background:#1d2624}#orbit .move{margin:14px 0}#sun{width:100%;accent-color:#e9bf86}@media(max-width:920px){#canvas{height:min(53vh,510px)}.modes{gap:15px}}@media(max-width:390px){.modes{gap:9px}.modes button{font-size:12px}}</style>
+<main><header><div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M2 35V9L11 5V35ZM15 35V15L25 10V35Z" fill="#98cfbb"/><path fill="#e8bd79" d="M29 35V5L38 1V35Z"/></svg><span>KingofDelivery<small>环境美术　/　园区 01</small></span></div><div class="modes"><button class="on">实景浏览</button><button>街区路网</button><button>A 座 12 层</button><button>三维总览</button></div></header>
+<section id="gallery" class="grid"><div style="min-width:0"><nav></nav><div class="image"><img id="pic" alt=""><button id="full" aria-label="放大图片">⛶</button></div>
+<div class="between below"><div><div id="code" class="number"></div><h1 id="title"></h1></div><div class="move"><span class="small" id="count"></span><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></div></div><p id="caption"></p>
+</div><aside><div class="between"><span class="small" id="index"></span><div id="times"></div></div><div id="choices"></div></aside></section>
+<section id="maps" class="grid" hidden><div class="image"><svg xmlns="http://www.w3.org/2000/svg" id="map" aria-label="平面路线"></svg></div><aside><div><div class="number" id="mapMode"></div><h2 id="route"></h2><div class="big" id="dist"></div></div><div><select aria-label="选择路线" id="list"></select><p id="desc"></p></div><div class="note"><p id="measure"></p></div></aside></section>
+<section id="orbit" class="grid" hidden><div style="min-width:0"><canvas id="canvas"></canvas><p hidden id="noGL">此设备未启用 WebGL，可直接在实景浏览中查看全景。</p></div><aside><div class="number">远景 / GLB</div><h2 id="which"></h2><div class="big"><span id="faces"></span> <span class="small">三角形</span></div><select id="lot" aria-label="查看单体"></select><div class="between small"><span>白天</span><span>夜间</span></div><input id="sun" type="range" min="0" max="100" value="0" aria-label="夜间照明"><div class="move"><button id="minus">−</button><button id="plus">+</button><button id="home" style="font-size:14px">复位</button></div><p>拖动旋转，滚轮缩放。选取地块可单独查看。</p><div class="note"><p>这里读取远景 GLB，简化铺地和光照用于核对体量。近景室内、绿化及实景照明见实景浏览。</p></div></aside></section><footer><span id="stamp"></span><span>Blender 4.3.2　·　分区与合层实景　/　未做 UE 实机测试</span></footer></main>
+<script>
+const a=/*ART*/, $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s)), g=a.gallery;
+let zone,items,at=0,mode=0,pref='';
+function button(holder,title,on,handler){let b=document.createElement('button');b.textContent=title;b.onclick=handler;b.classList.toggle('on',on);holder.append(b);return b}
+function group(z){
+ zone=z;items=g.filter(i=>i.zone===zone);$('nav').replaceChildren();$('#choices').replaceChildren();
+ [...new Set(g.map(x=>x.zone))].forEach(k=>button($('nav'),k,k===zone,()=>group(k)));
+ items.forEach((v,i)=>{let b=button($('#choices'),'',false,()=>show(i));let im=new Image();im.alt='';im.src=Object.values(v.frames)[0];b.append(im);let n=document.createElement('span');n.innerHTML='<small>'+v.code+'</small>'+v.title;b.append(n)});
+ $('#index').textContent=items.length+' 个机位';show(0)
+}
+function show(n){
+ at=(n+items.length)%items.length;let x=items[at];
+ $('#code').textContent=x.phase+'   /   '+x.code;$('#title').textContent=x.title;$('#caption').textContent=x.note;
+ $('#count').textContent=(at+1)+' / '+items.length;
+ function change(t){$('#pic').src=x.frames[t];$('#pic').alt=x.title+' · '+t;$('#times').replaceChildren();Object.keys(x.frames).forEach(k=>button($('#times'),k,t===k,()=>{pref=k;change(k)}))}
+ change(x.frames[pref]?pref:Object.keys(x.frames)[0]);
+ all('#choices button').forEach((b,i)=>{b.classList.toggle('on',i===at);if(i===at){let h=$('#choices');if(h.scrollWidth>h.clientWidth)h.scrollLeft=b.offsetLeft-h.offsetLeft-12;else h.scrollTop=b.offsetTop-h.offsetTop-h.clientHeight*.38}})
+}
+$('#prev').onclick=()=>show(at-1);$('#next').onclick=()=>show(at+1);$('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('#pic').parentElement.requestFullscreen?.();
+document.addEventListener('keydown',e=>{if(mode)return;if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
+let m=$('#map'),lst=$('#list');
+const label={'A-S':'A 座南门','A-N':'A 座北门','A-W':'A 座西门','A-E':'A 座东门',B01:'B 座正门',C01:'C 座正门','036':'036　1206 工作室','037':'037　1207 会议室',Tea:'共享茶水间',WestLink:'西侧联络廊',Reception:'接待区',Wash:'卫生间',Stair1:'一号楼梯',Stair2:'二号楼梯'};
+function el(t,k,root=m){let n=document.createElementNS(m.namespaceURI,t);for(let j in k)n.setAttribute(j,k[j]);root.append(n);return n}
+function renderMap(){
+ let outdoor=mode===1,k=lst.value,pts=outdoor?a.gates[k]:a.inside[k],p=pts.map(([x,y])=>outdoor?[x,-y]:[(x+3000)/2,(-600-y)/2]);
+ m.replaceChildren();m.setAttribute('viewBox',outdoor?'-176 -139 344 266':'0 0 1800 1800');
+ let len=pts.slice(1).reduce((sum,[x,y],i)=>sum+Math.hypot(x-pts[i][0],y-pts[i][1]),0)/(outdoor?1:100);
+ $('#dist').textContent=len.toFixed(outdoor?1:2)+' m';$('#route').textContent=label[k]||k;
+ if(outdoor){
+  for(let [ty,x,y,u,v] of a.walk)el('rect',{x,y:-v,width:u-x,height:v-y,fill:ty==='Crossing'?'#697974':'#2d403b'});
+  for(let [id,t,x,y,u,v,f] of a.lots){
+   let code={A:'A-S',B:'B01',C:'C01'}[id]||id,active=code===k,group=el('g',{class:'lot','data-key':code});
+   group.onclick=()=>{lst.value=code;renderMap()};
+   el('rect',{x:x/100,y:-v/100,width:(u-x)/100,height:(v-y)/100,rx:.9,fill:active?'#e6bd77':({park:'#659c91',office:'#547d80',housing:'#526960',shop:'#8b7460',old:'#aa8061'}[t]),stroke:'#1b3029','stroke-width':.45},group);
+   let cx=(+x+ +u)/200,cy=-(+y+ +v)/200;let txt=el('text',{x:cx,y:cy,'text-anchor':'middle','dominant-baseline':'central','font-size':t==='park'?7:Math.min(3.8,(u-x)/205),fill:active?'#10211d':'#fff'},group);txt.textContent=id
+  }
+  let n=el('text',{x:149,y:-122,'font-size':5,fill:'#dcebe6'});n.textContent='↑ N'
+ }else el('image',{href:a.floor,width:1800,height:1800});
+ let line=el('polyline',{class:'route',points:p.map(q=>q.join(',')).join(' ')});if(!outdoor)line.style.strokeWidth=14;
+ for(let [j,[x,y]] of [p[0],p[p.length-1]].entries())el('circle',{cx:x,cy:y,r:outdoor?2.5:20,fill:j?'#e9f3de':'#fe9941',stroke:'#172420','stroke-width':outdoor?.65:6});
+}
+function openMode(i){
+ mode=i;all('.modes button').forEach((b,j)=>b.classList.toggle('on',i===j));$('#maps').hidden=i<1||i===3;$('#orbit').hidden=i!==3;$('#gallery').hidden=!!i;if(i===3){openOrbit();return}if(!i)return;
+ let out=i===1;lst.replaceChildren();Object.keys(out?a.gates:a.inside).sort().forEach(k=>lst.add(new Option(label[k]||k,k)));lst.value=out?'S03':'036';
+ $('#mapMode').textContent=out?'34 个地块　/　37 个入口点':'A 座　/　完成面 +46.80 m';
+ $('#desc').textContent=out?'点选地块或切换入口。橙线从选中入口外的人行区域通向 A 座南门。数字为室外水平距离，沿途只走人行区和过街线。':'从候梯厅到选中房间或服务点。橙点为出发处，白点为终点。距离不含轿厢至候梯厅的 3.84 米。';
+ $('#measure').textContent=out?'按 20 厘米网格检查街区连通。室内外合层另测 '+a.stats.runs+' 条固定路线、'+a.stats.segments+' 段。':'平面由标准层模型投影。走带宽 60 厘米，检测高度 1.4 至 210 厘米。静态检查未包含角色转身和动态障碍。';renderMap()
+}
+lst.onchange=renderMap;all('.modes button').forEach((b,i)=>b.onclick=()=>openMode(i));
+$('#stamp').textContent=g.length+' 个机位　/　'+g.reduce((n,x)=>n+Object.keys(x.frames).length,0)+' 张图　·　← → 切换画面';group(g[0].zone)
+/*ORBIT*/
+</script></html>

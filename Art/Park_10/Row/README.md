@@ -31,3 +31,5 @@ blender -b -t 1 --disable-autoexec Row.blend --python-exit-code 1 -P preview.py
 ```
 
 店招只读 [Strings.json](Strings.json) 和 [Outlines.json](Outlines.json)。改字后以 Python 3、fontTools、Noto Sans CJK Regular 简中字体执行 `python3 type.py`，再重建。双语对象分别保留 Key 和 Display。独立小图仅渲染对应铺位集合。
+
+机位表保存场景原相机。R05 和 R06 的铺位较浅，复核图在门内改向第一排陈列，门口局部原点下眼位 (−1.036, 0.803, 1.530)，朝向 (2.706, 5.173, 1.153)，只在出图时改动。

@@ -1,13 +1,15 @@
 # KingofDelivery 美术生产进度
 
-**最近人工核对 2026-12-27**　主场景整合组维护 · 依据 [P01 首批交付](https://github.com/CidsHo/KingofDelivery/commit/8edf573eb8d35e420843db6e21e19eea0564cffa)、各组回执和本批云端源件
+**最近人工核对 2026-12-28**　主场景整合组维护 · 依据 [P01 首批交付](https://github.com/CidsHo/KingofDelivery/commit/8edf573eb8d35e420843db6e21e19eea0564cffa)、各组回执和本批云端源件
 
 [生产规范](ProductionStandards.md) · [分工总览](AI_Tasks/README.md) · [房型与套件规划](ArtPlan.md) · [B01 玩家视角样片](Bilingual/README.md)
 
-**当前交付　[首期商业区](District/README.md)**　对照 34 个地块推进制作，保留分区源件及实测表。[内部接单与续作](District/Work.md)和外部 A–D 任务的回执分别记录。
+**当前交付　[首期商业区](District/README.md)**　34 个地块的 Blender 美术总装已交付。云端 KOD_District.zip 为主包，KOD_Sources.zip 为分区源件，KOD_District_Review.html 可离线看实景、三维和路线。UE 5.9 实机验证未进行。[内部接单与续作](District/Work.md)和外部 A–D 任务的回执分别记录。
 
 |分区|本轮可检查内容|证据|
 |---|---|---|
+|P13|总装十个分区，34 个地块、37 个室外入口点，137 条固定路线 441 段零静态阻挡候选。54 条跨层行程，7 台试走相机，34 份远景代理|[打开与试走](Park_13/README.md) · [地块对表](Park_13/Coverage.csv) · [分段结果](Park_13/Checks/Routes.csv)|
+|P13 换层|A 座 06–18 楼共 156 个室号，预设开放 113 间。895 段开放路线静态通过。另将活动层切到九楼并重开复测 29 段|[楼层配置](Park_13/Floors/QA.csv) · [09 层](Park_13/Checks/A09/Routes.csv)|
 |P07|A 座 12 层整层、两处楼梯和公共设施、两单交付。18 条走带 84 段，新增三户可进门，修正茶水间 12.5 毫米缝隙|[俯视](Park_07/Floor.png) · [清单](Park_07/README.md) · [静态测量](Park_07/Checks/Routes.csv)|
 |P08|S03、前厅、内街四铺、A 座大堂、商用电梯和档口，13 条走带 38 段|[首层](Park_08/README.md) · [到达复核](Park_08/Checks/Routes.csv)|
 |P09|四个上层、六种完整原型、24 个安装位。展陈、手作、家居、餐区各占一层，开卷帘后复查 104 段|[商场](Park_09/README.md) · [位置表](Park_09/Inventory.json)|

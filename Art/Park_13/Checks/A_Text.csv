@@ -1,0 +1,62 @@
+layer,text
+Data | 12,12
+Data | 12.001,12
+Data | 1208,1208
+Data | 1209,1209
+Data | 1210,1210
+Data | 1206,1206
+P06 label dir.studio zh,1206  工作室
+P06 label dir.studio en,Design studio
+P06 label dir.meeting zh,1207  会议室
+P06 label dir.meeting en,Meeting room
+P06 label dir.pantry zh,茶水间
+P06 label dir.pantry en,Pantry
+P06 label floor.number zh,12
+P06 label floor.shared zh,公共区
+P06 label floor.shared en,Shared amenities
+P06 directory,12
+P06 directory.001,1206  工作室
+P06 directory.002,Design studio
+P06 directory.003,1207  会议室
+P06 directory.004,Meeting room
+P06 directory.005,1208 – 1210
+P06 directory.006,茶水间
+P06 directory.007,Pantry
+P07 | Room.DisplayId ,12
+P07 | range ,1201   /   1202
+P07 | North zh,北廊
+P07 | North en,North wing
+P07 | range .001,1203   /   1204
+P07 | West zh,项目部
+P07 | West en,Projects
+P07 | range .002,1205   /   1206
+P07 | Lift zh,电梯厅
+P07 | Lift en,Lifts
+P07 | Room.DisplayId .001,1201
+P07 | Studio zh,建筑设计
+P07 | Studio en,Architecture
+P07 | Room.DisplayId .002,1202
+P07 | Accounts zh,财务服务
+P07 | Accounts en,Accounting
+P07 | Room.DisplayId .003,1203
+P07 | Library zh,城市书房
+P07 | Library en,Reading room
+P07 | Room.DisplayId .004,1204
+P07 | Photo zh,摄影工作室
+P07 | Photo en,Photo studio
+P07 | Room.DisplayId .005,1211
+P07 | West zh.001,项目部
+P07 | West en.001,Projects
+P07 | Room.DisplayId .006,1212
+P07 | South zh,联合办公
+P07 | South en,Coworking
+P07 | Staff zh,员工通道
+P07 | Staff en,Staff only
+P07 | Wash zh,洗手间
+P07 | Wash en,Restrooms
+P07 | Stairs zh,楼梯
+P07 | Stairs en,Stairs
+P07 | Stairs zh.001,楼梯
+P07 | Stairs en.001,Stairs
+P07 | North ,1201 / 1203
+P07 | North .001,1202 / 1204

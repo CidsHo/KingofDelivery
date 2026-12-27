@@ -1,0 +1,48 @@
+{
+  "floors": {
+    "06": ["Planning", [1,2,5,6,7,8,11]],
+    "07": ["Media", [1,3,4,6,7,8,10,12]],
+    "08": ["Learning", [2,3,5,6,7,9,11,12]],
+    "09": ["Planning", [1,2,5,6,7,9,10,11]],
+    "10": ["Learning", [1,3,4,6,7,8,9,12]],
+    "11": ["Media", [1,4,5,6,7,8,10,11,12]],
+    "12": ["Original", [1,2,3,4,5,6,7,8,9,10,11,12]],
+    "13": ["Media", [1,3,4,5,6,7,9,10,12]],
+    "14": ["Planning", [1,2,3,6,7,8,9,11]],
+    "15": ["Learning", [2,3,4,5,6,7,9,10,12]],
+    "16": ["Planning", [1,2,4,5,6,7,10,11,12]],
+    "17": ["Media", [1,3,4,6,7,9,10,11]],
+    "18": ["Learning", [1,2,3,5,6,7,8,9,11,12]]
+  },
+  "id_to_key": {"01":"Studio","02":"Accounts","03":"Library","04":"Photo","05":"Office","06":"Design","07":"Meeting","08":"Print","09":"Consult","10":"Materials","11":"West","12":"South"},
+  "families": {
+    "Original": {
+      "label":"12F 原样",
+      "names":{"Studio":["建筑设计","Architecture"],"Accounts":["财务服务","Accounting"],"Library":["城市书房","Reading room"],"Photo":["摄影工作室","Photo studio"],"West":["项目部","Projects"],"South":["联合办公","Coworking"]},
+      "palette":{},
+      "gain":1.0
+    },
+    "Planning": {
+      "label":"规划与咨询",
+      "names":{"Studio":["城市规划","Urban planning"],"Accounts":["工程造价","Cost planning"],"Library":["规划资料","Plan archive"],"Photo":["模型摄影","Model studio"],"West":["工程管理","Engineering"],"South":["顾问团队","Consultants"]},
+      "palette":{"floor":"felt","fog":"coal","fabric":"latte","latte":"felt","moss":"deep","navy":"ink","sage":"blue","terra":"sea","smoked":"oak","oak":"bench","birch":"oak","wool":"fabric"},
+      "gain":0.91,
+      "heights":[0.18,0.23,0.48,0.43,0.31,0.16,0.17,0.22,0.15,0.25,0.36,0.51,0.37,0.23,0.14,0.13]
+    },
+    "Media": {
+      "label":"影像与创作",
+      "names":{"Studio":["展陈设计","Exhibitions"],"Accounts":["版权服务","Licensing"],"Library":["艺术书房","Art library"],"Photo":["静物摄影","Still life"],"West":["内容制作","Production"],"South":["创意团队","Creative lab"]},
+      "palette":{"floor":"latte","fog":"floor","fabric":"wool","latte":"fabric","moss":"plum","navy":"plum","sage":"terra","terra":"paprika","smoked":"bench","oak":"smoked","birch":"bench","wool":"latte"},
+      "gain":0.82,
+      "heights":[0.08,0.11,0.14,0.17,0.19,0.24,0.32,0.4,0.4,0.32,0.24,0.19,0.17,0.14,0.11,0.08]
+    },
+    "Learning": {
+      "label":"研修与服务",
+      "names":{"Studio":["校园设计","Campus design"],"Accounts":["人力服务","HR services"],"Library":["研修书房","Study room"],"Photo":["课程录制","Recording"],"West":["培训中心","Training"],"South":["共享工位","Shared desks"]},
+      "palette":{"floor":"fog","fog":"floor","fabric":"felt","latte":"wool","moss":"sea","navy":"moss","sage":"stone","terra":"jade","smoked":"birch","oak":"birch","birch":"oak","wool":"fabric"},
+      "gain":0.97,
+      "heights":[0.26,0.26,0.11,0.11,0.11,0.11,0.26,0.26,0.16,0.28,0.28,0.32,0.32,0.28,0.28,0.16]
+    }
+  },
+  "common":{"Office":["办公室","Office"],"Design":["设计工作室","Design Studio"],"Meeting":["会议室","Meeting Room"],"Print":["文印","Print"],"Consult":["洽谈","Consultation"],"Materials":["材料展示","Samples"]}
+}

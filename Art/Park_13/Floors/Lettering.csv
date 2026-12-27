@@ -1,0 +1,530 @@
+﻿Floor,OriginalNode,ActualText
+06,Data | 12,06
+06,Data | 12.001,06
+06,Data | 1206,0606
+06,Data | 1208,0608
+06,Data | 1209,0609
+06,Data | 1210,0610
+06,P06 directory,06
+06,P06 directory.001,0606  工作室
+06,P06 directory.003,0607  会议室
+06,P06 directory.005,0608 – 0610
+06,P06 label dir.meeting zh,0607  会议室
+06,P06 label dir.studio zh,0606  工作室
+06,P06 label floor.number zh,06
+06,P07 | Accounts en,Cost planning
+06,P07 | Accounts zh,工程造价
+06,P07 | Library en,Plan archive
+06,P07 | Library zh,规划资料
+06,P07 | North ,0601 / 0603
+06,P07 | North .001,0602 / 0604
+06,P07 | Photo en,Model studio
+06,P07 | Photo zh,模型摄影
+06,P07 | Room.DisplayId ,06
+06,P07 | Room.DisplayId .001,0601
+06,P07 | Room.DisplayId .002,0602
+06,P07 | Room.DisplayId .003,0603
+06,P07 | Room.DisplayId .004,0604
+06,P07 | Room.DisplayId .005,0611
+06,P07 | Room.DisplayId .006,0612
+06,P07 | South en,Consultants
+06,P07 | South zh,顾问团队
+06,P07 | Studio en,Urban planning
+06,P07 | Studio zh,城市规划
+06,P07 | West en,Library / Studio
+06,P07 | West en.001,Engineering
+06,P07 | West zh,阅览与影棚
+06,P07 | West zh.001,工程管理
+06,P07 | range ,0601   /   0602
+06,P07 | range .001,0603   /   0604
+06,P07 | range .002,0605   /   0606
+07,Data | 12,07
+07,Data | 12.001,07
+07,Data | 1206,0706
+07,Data | 1208,0708
+07,Data | 1209,0709
+07,Data | 1210,0710
+07,P06 directory,07
+07,P06 directory.001,0706  工作室
+07,P06 directory.003,0707  会议室
+07,P06 directory.005,0708 – 0710
+07,P06 label dir.meeting zh,0707  会议室
+07,P06 label dir.studio zh,0706  工作室
+07,P06 label floor.number zh,07
+07,P07 | Accounts en,Licensing
+07,P07 | Accounts zh,版权服务
+07,P07 | Library en,Art library
+07,P07 | Library zh,艺术书房
+07,P07 | North ,0701 / 0703
+07,P07 | North .001,0702 / 0704
+07,P07 | Photo en,Still life
+07,P07 | Photo zh,静物摄影
+07,P07 | Room.DisplayId ,07
+07,P07 | Room.DisplayId .001,0701
+07,P07 | Room.DisplayId .002,0702
+07,P07 | Room.DisplayId .003,0703
+07,P07 | Room.DisplayId .004,0704
+07,P07 | Room.DisplayId .005,0711
+07,P07 | Room.DisplayId .006,0712
+07,P07 | South en,Creative lab
+07,P07 | South zh,创意团队
+07,P07 | Studio en,Exhibitions
+07,P07 | Studio zh,展陈设计
+07,P07 | West en,Library / Studio
+07,P07 | West en.001,Production
+07,P07 | West zh,阅览与影棚
+07,P07 | West zh.001,内容制作
+07,P07 | range ,0701   /   0702
+07,P07 | range .001,0703   /   0704
+07,P07 | range .002,0705   /   0706
+08,Data | 12,08
+08,Data | 12.001,08
+08,Data | 1206,0806
+08,Data | 1208,0808
+08,Data | 1209,0809
+08,Data | 1210,0810
+08,P06 directory,08
+08,P06 directory.001,0806  工作室
+08,P06 directory.003,0807  会议室
+08,P06 directory.005,0808 – 0810
+08,P06 label dir.meeting zh,0807  会议室
+08,P06 label dir.studio zh,0806  工作室
+08,P06 label floor.number zh,08
+08,P07 | Accounts en,HR services
+08,P07 | Accounts zh,人力服务
+08,P07 | Library en,Study room
+08,P07 | Library zh,研修书房
+08,P07 | North ,0801 / 0803
+08,P07 | North .001,0802 / 0804
+08,P07 | Photo en,Recording
+08,P07 | Photo zh,课程录制
+08,P07 | Room.DisplayId ,08
+08,P07 | Room.DisplayId .001,0801
+08,P07 | Room.DisplayId .002,0802
+08,P07 | Room.DisplayId .003,0803
+08,P07 | Room.DisplayId .004,0804
+08,P07 | Room.DisplayId .005,0811
+08,P07 | Room.DisplayId .006,0812
+08,P07 | South en,Shared desks
+08,P07 | South zh,共享工位
+08,P07 | Studio en,Campus design
+08,P07 | Studio zh,校园设计
+08,P07 | West en,Library / Studio
+08,P07 | West en.001,Training
+08,P07 | West zh,阅览与影棚
+08,P07 | West zh.001,培训中心
+08,P07 | range ,0801   /   0802
+08,P07 | range .001,0803   /   0804
+08,P07 | range .002,0805   /   0806
+09,Data | 12,09
+09,Data | 12.001,09
+09,Data | 1206,0906
+09,Data | 1208,0908
+09,Data | 1209,0909
+09,Data | 1210,0910
+09,P06 directory,09
+09,P06 directory.001,0906  工作室
+09,P06 directory.003,0907  会议室
+09,P06 directory.005,0908 – 0910
+09,P06 label dir.meeting zh,0907  会议室
+09,P06 label dir.studio zh,0906  工作室
+09,P06 label floor.number zh,09
+09,P07 | Accounts en,Cost planning
+09,P07 | Accounts zh,工程造价
+09,P07 | Library en,Plan archive
+09,P07 | Library zh,规划资料
+09,P07 | North ,0901 / 0903
+09,P07 | North .001,0902 / 0904
+09,P07 | Photo en,Model studio
+09,P07 | Photo zh,模型摄影
+09,P07 | Room.DisplayId ,09
+09,P07 | Room.DisplayId .001,0901
+09,P07 | Room.DisplayId .002,0902
+09,P07 | Room.DisplayId .003,0903
+09,P07 | Room.DisplayId .004,0904
+09,P07 | Room.DisplayId .005,0911
+09,P07 | Room.DisplayId .006,0912
+09,P07 | South en,Consultants
+09,P07 | South zh,顾问团队
+09,P07 | Studio en,Urban planning
+09,P07 | Studio zh,城市规划
+09,P07 | West en,Library / Studio
+09,P07 | West en.001,Engineering
+09,P07 | West zh,阅览与影棚
+09,P07 | West zh.001,工程管理
+09,P07 | range ,0901   /   0902
+09,P07 | range .001,0903   /   0904
+09,P07 | range .002,0905   /   0906
+10,Data | 12,10
+10,Data | 12.001,10
+10,Data | 1206,1006
+10,Data | 1208,1008
+10,Data | 1209,1009
+10,Data | 1210,1010
+10,P06 directory,10
+10,P06 directory.001,1006  工作室
+10,P06 directory.003,1007  会议室
+10,P06 directory.005,1008 – 1010
+10,P06 label dir.meeting zh,1007  会议室
+10,P06 label dir.studio zh,1006  工作室
+10,P06 label floor.number zh,10
+10,P07 | Accounts en,HR services
+10,P07 | Accounts zh,人力服务
+10,P07 | Library en,Study room
+10,P07 | Library zh,研修书房
+10,P07 | North ,1001 / 1003
+10,P07 | North .001,1002 / 1004
+10,P07 | Photo en,Recording
+10,P07 | Photo zh,课程录制
+10,P07 | Room.DisplayId ,10
+10,P07 | Room.DisplayId .001,1001
+10,P07 | Room.DisplayId .002,1002
+10,P07 | Room.DisplayId .003,1003
+10,P07 | Room.DisplayId .004,1004
+10,P07 | Room.DisplayId .005,1011
+10,P07 | Room.DisplayId .006,1012
+10,P07 | South en,Shared desks
+10,P07 | South zh,共享工位
+10,P07 | Studio en,Campus design
+10,P07 | Studio zh,校园设计
+10,P07 | West en,Library / Studio
+10,P07 | West en.001,Training
+10,P07 | West zh,阅览与影棚
+10,P07 | West zh.001,培训中心
+10,P07 | range ,1001   /   1002
+10,P07 | range .001,1003   /   1004
+10,P07 | range .002,1005   /   1006
+11,Data | 12,11
+11,Data | 12.001,11
+11,Data | 1206,1106
+11,Data | 1208,1108
+11,Data | 1209,1109
+11,Data | 1210,1110
+11,P06 directory,11
+11,P06 directory.001,1106  工作室
+11,P06 directory.003,1107  会议室
+11,P06 directory.005,1108 – 1110
+11,P06 label dir.meeting zh,1107  会议室
+11,P06 label dir.studio zh,1106  工作室
+11,P06 label floor.number zh,11
+11,P07 | Accounts en,Licensing
+11,P07 | Accounts zh,版权服务
+11,P07 | Library en,Art library
+11,P07 | Library zh,艺术书房
+11,P07 | North ,1101 / 1103
+11,P07 | North .001,1102 / 1104
+11,P07 | Photo en,Still life
+11,P07 | Photo zh,静物摄影
+11,P07 | Room.DisplayId ,11
+11,P07 | Room.DisplayId .001,1101
+11,P07 | Room.DisplayId .002,1102
+11,P07 | Room.DisplayId .003,1103
+11,P07 | Room.DisplayId .004,1104
+11,P07 | Room.DisplayId .005,1111
+11,P07 | Room.DisplayId .006,1112
+11,P07 | South en,Creative lab
+11,P07 | South zh,创意团队
+11,P07 | Studio en,Exhibitions
+11,P07 | Studio zh,展陈设计
+11,P07 | West en,Library / Studio
+11,P07 | West en.001,Production
+11,P07 | West zh,阅览与影棚
+11,P07 | West zh.001,内容制作
+11,P07 | range ,1101   /   1102
+11,P07 | range .001,1103   /   1104
+11,P07 | range .002,1105   /   1106
+12,Data | 12,12
+12,Data | 12.001,12
+12,Data | 1206,1206
+12,Data | 1208,1208
+12,Data | 1209,1209
+12,Data | 1210,1210
+12,P06 directory,12
+12,P06 directory.001,1206  工作室
+12,P06 directory.002,Design studio
+12,P06 directory.003,1207  会议室
+12,P06 directory.004,Meeting room
+12,P06 directory.005,1208 – 1210
+12,P06 directory.006,茶水间
+12,P06 directory.007,Pantry
+12,P06 label dir.meeting en,Meeting room
+12,P06 label dir.meeting zh,1207  会议室
+12,P06 label dir.pantry en,Pantry
+12,P06 label dir.pantry zh,茶水间
+12,P06 label dir.studio en,Design studio
+12,P06 label dir.studio zh,1206  工作室
+12,P06 label floor.number zh,12
+12,P06 label floor.shared en,Shared amenities
+12,P06 label floor.shared zh,公共区
+12,P07 | Accounts en,Accounting
+12,P07 | Accounts zh,财务服务
+12,P07 | Library en,Reading room
+12,P07 | Library zh,城市书房
+12,P07 | Lift en,Lifts
+12,P07 | Lift zh,电梯厅
+12,P07 | North ,1201 / 1203
+12,P07 | North .001,1202 / 1204
+12,P07 | North en,North wing
+12,P07 | North zh,北廊
+12,P07 | Photo en,Photo studio
+12,P07 | Photo zh,摄影工作室
+12,P07 | Room.DisplayId ,12
+12,P07 | Room.DisplayId .001,1201
+12,P07 | Room.DisplayId .002,1202
+12,P07 | Room.DisplayId .003,1203
+12,P07 | Room.DisplayId .004,1204
+12,P07 | Room.DisplayId .005,1211
+12,P07 | Room.DisplayId .006,1212
+12,P07 | South en,Coworking
+12,P07 | South zh,联合办公
+12,P07 | Staff en,Staff only
+12,P07 | Staff zh,员工通道
+12,P07 | Stairs en,Stairs
+12,P07 | Stairs en.001,Stairs
+12,P07 | Stairs zh,楼梯
+12,P07 | Stairs zh.001,楼梯
+12,P07 | Studio en,Architecture
+12,P07 | Studio zh,建筑设计
+12,P07 | Wash en,Restrooms
+12,P07 | Wash zh,洗手间
+12,P07 | West en,Projects
+12,P07 | West en.001,Projects
+12,P07 | West zh,项目部
+12,P07 | West zh.001,项目部
+12,P07 | range ,1201   /   1202
+12,P07 | range .001,1203   /   1204
+12,P07 | range .002,1205   /   1206
+13,Data | 12,13
+13,Data | 12.001,13
+13,Data | 1206,1306
+13,Data | 1208,1308
+13,Data | 1209,1309
+13,Data | 1210,1310
+13,P06 directory,13
+13,P06 directory.001,1306  工作室
+13,P06 directory.003,1307  会议室
+13,P06 directory.005,1308 – 1310
+13,P06 label dir.meeting zh,1307  会议室
+13,P06 label dir.studio zh,1306  工作室
+13,P06 label floor.number zh,13
+13,P07 | Accounts en,Licensing
+13,P07 | Accounts zh,版权服务
+13,P07 | Library en,Art library
+13,P07 | Library zh,艺术书房
+13,P07 | North ,1301 / 1303
+13,P07 | North .001,1302 / 1304
+13,P07 | Photo en,Still life
+13,P07 | Photo zh,静物摄影
+13,P07 | Room.DisplayId ,13
+13,P07 | Room.DisplayId .001,1301
+13,P07 | Room.DisplayId .002,1302
+13,P07 | Room.DisplayId .003,1303
+13,P07 | Room.DisplayId .004,1304
+13,P07 | Room.DisplayId .005,1311
+13,P07 | Room.DisplayId .006,1312
+13,P07 | South en,Creative lab
+13,P07 | South zh,创意团队
+13,P07 | Studio en,Exhibitions
+13,P07 | Studio zh,展陈设计
+13,P07 | West en,Library / Studio
+13,P07 | West en.001,Production
+13,P07 | West zh,阅览与影棚
+13,P07 | West zh.001,内容制作
+13,P07 | range ,1301   /   1302
+13,P07 | range .001,1303   /   1304
+13,P07 | range .002,1305   /   1306
+14,Data | 12,14
+14,Data | 12.001,14
+14,Data | 1206,1406
+14,Data | 1208,1408
+14,Data | 1209,1409
+14,Data | 1210,1410
+14,P06 directory,14
+14,P06 directory.001,1406  工作室
+14,P06 directory.003,1407  会议室
+14,P06 directory.005,1408 – 1410
+14,P06 label dir.meeting zh,1407  会议室
+14,P06 label dir.studio zh,1406  工作室
+14,P06 label floor.number zh,14
+14,P07 | Accounts en,Cost planning
+14,P07 | Accounts zh,工程造价
+14,P07 | Library en,Plan archive
+14,P07 | Library zh,规划资料
+14,P07 | North ,1401 / 1403
+14,P07 | North .001,1402 / 1404
+14,P07 | Photo en,Model studio
+14,P07 | Photo zh,模型摄影
+14,P07 | Room.DisplayId ,14
+14,P07 | Room.DisplayId .001,1401
+14,P07 | Room.DisplayId .002,1402
+14,P07 | Room.DisplayId .003,1403
+14,P07 | Room.DisplayId .004,1404
+14,P07 | Room.DisplayId .005,1411
+14,P07 | Room.DisplayId .006,1412
+14,P07 | South en,Consultants
+14,P07 | South zh,顾问团队
+14,P07 | Studio en,Urban planning
+14,P07 | Studio zh,城市规划
+14,P07 | West en,Library / Studio
+14,P07 | West en.001,Engineering
+14,P07 | West zh,阅览与影棚
+14,P07 | West zh.001,工程管理
+14,P07 | range ,1401   /   1402
+14,P07 | range .001,1403   /   1404
+14,P07 | range .002,1405   /   1406
+15,Data | 12,15
+15,Data | 12.001,15
+15,Data | 1206,1506
+15,Data | 1208,1508
+15,Data | 1209,1509
+15,Data | 1210,1510
+15,P06 directory,15
+15,P06 directory.001,1506  工作室
+15,P06 directory.003,1507  会议室
+15,P06 directory.005,1508 – 1510
+15,P06 label dir.meeting zh,1507  会议室
+15,P06 label dir.studio zh,1506  工作室
+15,P06 label floor.number zh,15
+15,P07 | Accounts en,HR services
+15,P07 | Accounts zh,人力服务
+15,P07 | Library en,Study room
+15,P07 | Library zh,研修书房
+15,P07 | North ,1501 / 1503
+15,P07 | North .001,1502 / 1504
+15,P07 | Photo en,Recording
+15,P07 | Photo zh,课程录制
+15,P07 | Room.DisplayId ,15
+15,P07 | Room.DisplayId .001,1501
+15,P07 | Room.DisplayId .002,1502
+15,P07 | Room.DisplayId .003,1503
+15,P07 | Room.DisplayId .004,1504
+15,P07 | Room.DisplayId .005,1511
+15,P07 | Room.DisplayId .006,1512
+15,P07 | South en,Shared desks
+15,P07 | South zh,共享工位
+15,P07 | Studio en,Campus design
+15,P07 | Studio zh,校园设计
+15,P07 | West en,Library / Studio
+15,P07 | West en.001,Training
+15,P07 | West zh,阅览与影棚
+15,P07 | West zh.001,培训中心
+15,P07 | range ,1501   /   1502
+15,P07 | range .001,1503   /   1504
+15,P07 | range .002,1505   /   1506
+16,Data | 12,16
+16,Data | 12.001,16
+16,Data | 1206,1606
+16,Data | 1208,1608
+16,Data | 1209,1609
+16,Data | 1210,1610
+16,P06 directory,16
+16,P06 directory.001,1606  工作室
+16,P06 directory.003,1607  会议室
+16,P06 directory.005,1608 – 1610
+16,P06 label dir.meeting zh,1607  会议室
+16,P06 label dir.studio zh,1606  工作室
+16,P06 label floor.number zh,16
+16,P07 | Accounts en,Cost planning
+16,P07 | Accounts zh,工程造价
+16,P07 | Library en,Plan archive
+16,P07 | Library zh,规划资料
+16,P07 | North ,1601 / 1603
+16,P07 | North .001,1602 / 1604
+16,P07 | Photo en,Model studio
+16,P07 | Photo zh,模型摄影
+16,P07 | Room.DisplayId ,16
+16,P07 | Room.DisplayId .001,1601
+16,P07 | Room.DisplayId .002,1602
+16,P07 | Room.DisplayId .003,1603
+16,P07 | Room.DisplayId .004,1604
+16,P07 | Room.DisplayId .005,1611
+16,P07 | Room.DisplayId .006,1612
+16,P07 | South en,Consultants
+16,P07 | South zh,顾问团队
+16,P07 | Studio en,Urban planning
+16,P07 | Studio zh,城市规划
+16,P07 | West en,Library / Studio
+16,P07 | West en.001,Engineering
+16,P07 | West zh,阅览与影棚
+16,P07 | West zh.001,工程管理
+16,P07 | range ,1601   /   1602
+16,P07 | range .001,1603   /   1604
+16,P07 | range .002,1605   /   1606
+17,Data | 12,17
+17,Data | 12.001,17
+17,Data | 1206,1706
+17,Data | 1208,1708
+17,Data | 1209,1709
+17,Data | 1210,1710
+17,P06 directory,17
+17,P06 directory.001,1706  工作室
+17,P06 directory.003,1707  会议室
+17,P06 directory.005,1708 – 1710
+17,P06 label dir.meeting zh,1707  会议室
+17,P06 label dir.studio zh,1706  工作室
+17,P06 label floor.number zh,17
+17,P07 | Accounts en,Licensing
+17,P07 | Accounts zh,版权服务
+17,P07 | Library en,Art library
+17,P07 | Library zh,艺术书房
+17,P07 | North ,1701 / 1703
+17,P07 | North .001,1702 / 1704
+17,P07 | Photo en,Still life
+17,P07 | Photo zh,静物摄影
+17,P07 | Room.DisplayId ,17
+17,P07 | Room.DisplayId .001,1701
+17,P07 | Room.DisplayId .002,1702
+17,P07 | Room.DisplayId .003,1703
+17,P07 | Room.DisplayId .004,1704
+17,P07 | Room.DisplayId .005,1711
+17,P07 | Room.DisplayId .006,1712
+17,P07 | South en,Creative lab
+17,P07 | South zh,创意团队
+17,P07 | Studio en,Exhibitions
+17,P07 | Studio zh,展陈设计
+17,P07 | West en,Library / Studio
+17,P07 | West en.001,Production
+17,P07 | West zh,阅览与影棚
+17,P07 | West zh.001,内容制作
+17,P07 | range ,1701   /   1702
+17,P07 | range .001,1703   /   1704
+17,P07 | range .002,1705   /   1706
+18,Data | 12,18
+18,Data | 12.001,18
+18,Data | 1206,1806
+18,Data | 1208,1808
+18,Data | 1209,1809
+18,Data | 1210,1810
+18,P06 directory,18
+18,P06 directory.001,1806  工作室
+18,P06 directory.003,1807  会议室
+18,P06 directory.005,1808 – 1810
+18,P06 label dir.meeting zh,1807  会议室
+18,P06 label dir.studio zh,1806  工作室
+18,P06 label floor.number zh,18
+18,P07 | Accounts en,HR services
+18,P07 | Accounts zh,人力服务
+18,P07 | Library en,Study room
+18,P07 | Library zh,研修书房
+18,P07 | North ,1801 / 1803
+18,P07 | North .001,1802 / 1804
+18,P07 | Photo en,Recording
+18,P07 | Photo zh,课程录制
+18,P07 | Room.DisplayId ,18
+18,P07 | Room.DisplayId .001,1801
+18,P07 | Room.DisplayId .002,1802
+18,P07 | Room.DisplayId .003,1803
+18,P07 | Room.DisplayId .004,1804
+18,P07 | Room.DisplayId .005,1811
+18,P07 | Room.DisplayId .006,1812
+18,P07 | South en,Shared desks
+18,P07 | South zh,共享工位
+18,P07 | Studio en,Campus design
+18,P07 | Studio zh,校园设计
+18,P07 | West en,Library / Studio
+18,P07 | West en.001,Training
+18,P07 | West zh,阅览与影棚
+18,P07 | West zh.001,培训中心
+18,P07 | range ,1801   /   1802
+18,P07 | range .001,1803   /   1804
+18,P07 | range .002,1805   /   1806

@@ -1,0 +1,1266 @@
+{
+ "axis": "Park: east +X, north +Y, up +Z. glTF: east +X, up +Y, south +Z.",
+ "units": "metres",
+ "origin": "parcel centre at grade",
+ "triangles": 40512,
+ "lots": {
+  "A": {
+   "file": "GLB/A.glb",
+   "mesh": "P13_A",
+   "use": "Offices with mall on floors 1-5",
+   "outward": "S",
+   "origin_m": [
+    -12.0,
+    -27.0,
+    0
+   ],
+   "park_cm": [
+    -1200,
+    -2700,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -36.0,
+    -52.0,
+    12.0,
+    -2.0
+   ],
+   "floors": 18,
+   "roof_m": 72,
+   "triangles": 3678,
+   "slot_triangles": {
+    "P13_Solid": 1070,
+    "P13_Glass": 1842,
+    "P13_Warm": 534,
+    "P13_Cool": 232
+   },
+   "sha256": "97baa49ed520c96ee45b0c5ebf8f2eae8990623291f03f11d274dc8d2171c0ef"
+  },
+  "B": {
+   "file": "GLB/B.glb",
+   "mesh": "P13_B",
+   "use": "Office",
+   "outward": "S",
+   "origin_m": [
+    29.0,
+    30.0,
+    0
+   ],
+   "park_cm": [
+    2900,
+    3000,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    13.0,
+    15.0,
+    45.0,
+    45.0
+   ],
+   "floors": 22,
+   "roof_m": 81.0,
+   "triangles": 4222,
+   "slot_triangles": {
+    "P13_Solid": 1502,
+    "P13_Glass": 1834,
+    "P13_Warm": 638,
+    "P13_Cool": 248
+   },
+   "sha256": "fd98af27fce3e7bd1ed525d0a58d2e7c3618fb3428ca15f746ce801c4693e9aa"
+  },
+  "C": {
+   "file": "GLB/C.glb",
+   "mesh": "P13_C",
+   "use": "Office",
+   "outward": "S",
+   "origin_m": [
+    -61.0,
+    29.0,
+    0
+   ],
+   "park_cm": [
+    -6100,
+    2900,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -77.0,
+    15.0,
+    -45.0,
+    43.0
+   ],
+   "floors": 15,
+   "roof_m": 55.8,
+   "triangles": 2874,
+   "slot_triangles": {
+    "P13_Solid": 1082,
+    "P13_Glass": 1236,
+    "P13_Warm": 368,
+    "P13_Cool": 188
+   },
+   "sha256": "a8d90320eef7755d17054abd1b86bb85aa4bd54a1db2fdd1834a3d02134d33bb"
+  },
+  "S01": {
+   "file": "GLB/S01.glb",
+   "mesh": "P13_S01",
+   "use": "Convenience",
+   "outward": "N",
+   "origin_m": [
+    -44.0,
+    -87.0,
+    0
+   ],
+   "park_cm": [
+    -4400,
+    -8700,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -48.0,
+    -94.0,
+    -40.0,
+    -80.0
+   ],
+   "floors": 3,
+   "roof_m": 11.12,
+   "triangles": 428,
+   "slot_triangles": {
+    "P13_Solid": 376,
+    "P13_Glass": 32,
+    "P13_Warm": 14,
+    "P13_Cool": 6
+   },
+   "sha256": "fae2c3fa75d7f5efd2bf4898cdbaf4932abf75289150f6daf054f2f01fe5edf1"
+  },
+  "S02": {
+   "file": "GLB/S02.glb",
+   "mesh": "P13_S02",
+   "use": "Bicycle repair",
+   "outward": "N",
+   "origin_m": [
+    -35.0,
+    -87.5,
+    0
+   ],
+   "park_cm": [
+    -3500,
+    -8750,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -40.0,
+    -95.0,
+    -30.0,
+    -80.0
+   ],
+   "floors": 2,
+   "roof_m": 7.66,
+   "triangles": 240,
+   "slot_triangles": {
+    "P13_Solid": 212,
+    "P13_Glass": 16,
+    "P13_Warm": 8,
+    "P13_Cool": 4
+   },
+   "sha256": "bcbe2bb871b6692901ea2ff76bdfea0feb122902dba8b57f8892328b7b8eafed"
+  },
+  "S04": {
+   "file": "GLB/S04.glb",
+   "mesh": "P13_S04",
+   "use": "Fruit and vegetables",
+   "outward": "N",
+   "origin_m": [
+    -26.0,
+    -85.0,
+    0
+   ],
+   "park_cm": [
+    -2600,
+    -8500,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -30.0,
+    -90.0,
+    -22.0,
+    -80.0
+   ],
+   "floors": 2,
+   "roof_m": 7.66,
+   "triangles": 196,
+   "slot_triangles": {
+    "P13_Solid": 176,
+    "P13_Glass": 6,
+    "P13_Warm": 12,
+    "P13_Cool": 2
+   },
+   "sha256": "9d03b2e7290132bb6882d4dbbde4cba4fd4dc2ed010d4c58b21454d5f86e2a6c"
+  },
+  "S03": {
+   "file": "GLB/S03.glb",
+   "mesh": "P13_S03",
+   "use": "Tea pickup",
+   "outward": "N",
+   "origin_m": [
+    -20.0,
+    -83.0,
+    0
+   ],
+   "park_cm": [
+    -2000,
+    -8300,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -22.0,
+    -86.0,
+    -18.0,
+    -80.0
+   ],
+   "floors": 1,
+   "roof_m": 4.2,
+   "triangles": 92,
+   "slot_triangles": {
+    "P13_Solid": 84,
+    "P13_Glass": 2,
+    "P13_Warm": 4,
+    "P13_Cool": 2
+   },
+   "sha256": "62073e78b8ae7d72fa54fd076042168b2abc5670b4c92a96d684007f20899eda"
+  },
+  "S05": {
+   "file": "GLB/S05.glb",
+   "mesh": "P13_S05",
+   "use": "Kitchen",
+   "outward": "N",
+   "origin_m": [
+    -13.0,
+    -85.0,
+    0
+   ],
+   "park_cm": [
+    -1300,
+    -8500,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -18.0,
+    -90.0,
+    -8.0,
+    -80.0
+   ],
+   "floors": 3,
+   "roof_m": 11.12,
+   "triangles": 416,
+   "slot_triangles": {
+    "P13_Solid": 356,
+    "P13_Glass": 32,
+    "P13_Warm": 18,
+    "P13_Cool": 10
+   },
+   "sha256": "6eeefc3275fa4e897108092cd393d52f7eec28a8a2e4feeb65f4caf3f8fdef34"
+  },
+  "R01": {
+   "file": "GLB/R01.glb",
+   "mesh": "P13_R01",
+   "use": "market",
+   "outward": "N",
+   "origin_m": [
+    -67.0,
+    -87.0,
+    0
+   ],
+   "park_cm": [
+    -6700,
+    -8700,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -80.0,
+    -94.0,
+    -54.0,
+    -80.0
+   ],
+   "floors": 3,
+   "roof_m": 11.8,
+   "triangles": 492,
+   "slot_triangles": {
+    "P13_Solid": 302,
+    "P13_Glass": 132,
+    "P13_Warm": 46,
+    "P13_Cool": 12
+   },
+   "sha256": "dd665fb758d6c7a247de227a42c87a8fe37933da63c15da8be2dd0d8d2154de7"
+  },
+  "R02": {
+   "file": "GLB/R02.glb",
+   "mesh": "P13_R02",
+   "use": "bake",
+   "outward": "N",
+   "origin_m": [
+    15.0,
+    -87.0,
+    0
+   ],
+   "park_cm": [
+    1500,
+    -8700,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    4.0,
+    -94.0,
+    26.0,
+    -80.0
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 334,
+   "slot_triangles": {
+    "P13_Solid": 226,
+    "P13_Glass": 64,
+    "P13_Warm": 30,
+    "P13_Cool": 14
+   },
+   "sha256": "75ebc2bf75adf86a676c1192075bc860a13cf6ee9deca6c41ae79d92a4c4a9cc"
+  },
+  "R03": {
+   "file": "GLB/R03.glb",
+   "mesh": "P13_R03",
+   "use": "bike",
+   "outward": "N",
+   "origin_m": [
+    46.0,
+    -88.0,
+    0
+   ],
+   "park_cm": [
+    4600,
+    -8800,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    31.0,
+    -96.0,
+    61.0,
+    -80.0
+   ],
+   "floors": 3,
+   "roof_m": 11.8,
+   "triangles": 552,
+   "slot_triangles": {
+    "P13_Solid": 326,
+    "P13_Glass": 154,
+    "P13_Warm": 54,
+    "P13_Cool": 18
+   },
+   "sha256": "d2937b8cb665df9abb68200fe9e392b590b1134d38cbff1f854c25d1dae54d24"
+  },
+  "R04": {
+   "file": "GLB/R04.glb",
+   "mesh": "P13_R04",
+   "use": "books",
+   "outward": "S",
+   "origin_m": [
+    -65.0,
+    -49.0,
+    0
+   ],
+   "park_cm": [
+    -6500,
+    -4900,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -80.5,
+    -53.5,
+    -49.5,
+    -44.5
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 360,
+   "slot_triangles": {
+    "P13_Solid": 234,
+    "P13_Glass": 90,
+    "P13_Warm": 26,
+    "P13_Cool": 10
+   },
+   "sha256": "7f4b58b345ee924d43648d67f42f880fc407ce188c3efd58f420ed43db446baf"
+  },
+  "R05": {
+   "file": "GLB/R05.glb",
+   "mesh": "P13_R05",
+   "use": "coffee",
+   "outward": "E",
+   "origin_m": [
+    -49.0,
+    -30.0,
+    0
+   ],
+   "park_cm": [
+    -4900,
+    -3000,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -53.0,
+    -41.0,
+    -45.0,
+    -19.0
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 302,
+   "slot_triangles": {
+    "P13_Solid": 214,
+    "P13_Glass": 54,
+    "P13_Warm": 26,
+    "P13_Cool": 8
+   },
+   "sha256": "81f7d3784c4fbce0a3e5734fe39b32ff297926d8c611336163cd4a398dc4fcbc"
+  },
+  "R06": {
+   "file": "GLB/R06.glb",
+   "mesh": "P13_R06",
+   "use": "flora",
+   "outward": "N",
+   "origin_m": [
+    -64.0,
+    -4.0,
+    0
+   ],
+   "park_cm": [
+    -6400,
+    -400,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -75.0,
+    -7.5,
+    -53.0,
+    -0.5
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 302,
+   "slot_triangles": {
+    "P13_Solid": 214,
+    "P13_Glass": 60,
+    "P13_Warm": 18,
+    "P13_Cool": 10
+   },
+   "sha256": "bd853b6dd9e9cb441964dbeb466bdcc84053a22f13f809f08cedded3d8085357"
+  },
+  "R07": {
+   "file": "GLB/R07.glb",
+   "mesh": "P13_R07",
+   "use": "market",
+   "outward": "E",
+   "origin_m": [
+    51.0,
+    -45.0,
+    0
+   ],
+   "park_cm": [
+    5100,
+    -4500,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    40.5,
+    -52.0,
+    61.5,
+    -38.0
+   ],
+   "floors": 3,
+   "roof_m": 11.8,
+   "triangles": 452,
+   "slot_triangles": {
+    "P13_Solid": 286,
+    "P13_Glass": 108,
+    "P13_Warm": 46,
+    "P13_Cool": 12
+   },
+   "sha256": "78203f4f0696056a9e13d36d8dfa4da263eb18e99a2878d16dccb201fa38ff6b"
+  },
+  "R08": {
+   "file": "GLB/R08.glb",
+   "mesh": "P13_R08",
+   "use": "bake",
+   "outward": "S",
+   "origin_m": [
+    36.0,
+    -10.0,
+    0
+   ],
+   "park_cm": [
+    3600,
+    -1000,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    23.5,
+    -15.0,
+    48.5,
+    -5.0
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 332,
+   "slot_triangles": {
+    "P13_Solid": 226,
+    "P13_Glass": 64,
+    "P13_Warm": 28,
+    "P13_Cool": 14
+   },
+   "sha256": "8d0b5990b2fdd8f99e4d372badc145033f806ebe259426277b1849f0bee1e2f3"
+  },
+  "R09": {
+   "file": "GLB/R09.glb",
+   "mesh": "P13_R09",
+   "use": "home",
+   "outward": "N",
+   "origin_m": [
+    57.0,
+    -9.0,
+    0
+   ],
+   "park_cm": [
+    5700,
+    -900,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    51.5,
+    -16.0,
+    62.5,
+    -2.0
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 282,
+   "slot_triangles": {
+    "P13_Solid": 210,
+    "P13_Glass": 46,
+    "P13_Warm": 24,
+    "P13_Cool": 2
+   },
+   "sha256": "1c96bc7b2d9da6f690834c94cb86bcfbd24dbfc6395c86d3d1665124f1425be8"
+  },
+  "R10": {
+   "file": "GLB/R10.glb",
+   "mesh": "P13_R10",
+   "use": "books",
+   "outward": "S",
+   "origin_m": [
+    57.0,
+    22.0,
+    0
+   ],
+   "park_cm": [
+    5700,
+    2200,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    52.0,
+    14.0,
+    62.0,
+    30.0
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 286,
+   "slot_triangles": {
+    "P13_Solid": 210,
+    "P13_Glass": 44,
+    "P13_Warm": 24,
+    "P13_Cool": 8
+   },
+   "sha256": "266eb4f3f1656bb126d8c8e9ee1dd3d37e328ca49e7fe8758197180fb622aa84"
+  },
+  "R11": {
+   "file": "GLB/R11.glb",
+   "mesh": "P13_R11",
+   "use": "coffee",
+   "outward": "E",
+   "origin_m": [
+    -21.0,
+    31.0,
+    0
+   ],
+   "park_cm": [
+    -2100,
+    3100,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -25.0,
+    20.0,
+    -17.0,
+    42.0
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 302,
+   "slot_triangles": {
+    "P13_Solid": 214,
+    "P13_Glass": 50,
+    "P13_Warm": 30,
+    "P13_Cool": 8
+   },
+   "sha256": "2e32c49bbfcef89dcb19fc79b9cc84f6acfb4301f9f5566cbf8ab7a1f44de3c1"
+  },
+  "R12": {
+   "file": "GLB/R12.glb",
+   "mesh": "P13_R12",
+   "use": "bike",
+   "outward": "W",
+   "origin_m": [
+    100.0,
+    -9.0,
+    0
+   ],
+   "park_cm": [
+    10000,
+    -900,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    89.0,
+    -16.5,
+    111.0,
+    -1.5
+   ],
+   "floors": 3,
+   "roof_m": 11.8,
+   "triangles": 454,
+   "slot_triangles": {
+    "P13_Solid": 286,
+    "P13_Glass": 124,
+    "P13_Warm": 28,
+    "P13_Cool": 16
+   },
+   "sha256": "0ca1ca26c92bb150cd2761392748655160c14c2a38b8cae8e106aab1ca68f8cf"
+  },
+  "R13": {
+   "file": "GLB/R13.glb",
+   "mesh": "P13_R13",
+   "use": "home",
+   "outward": "W",
+   "origin_m": [
+    102.0,
+    22.0,
+    0
+   ],
+   "park_cm": [
+    10200,
+    2200,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    90.0,
+    14.0,
+    114.0,
+    30.0
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 354,
+   "slot_triangles": {
+    "P13_Solid": 234,
+    "P13_Glass": 78,
+    "P13_Warm": 26,
+    "P13_Cool": 16
+   },
+   "sha256": "e73b362a3c4e4f00f8813f1fd76372eb0e36be04c6231c91e7ed611365c38c4f"
+  },
+  "R14": {
+   "file": "GLB/R14.glb",
+   "mesh": "P13_R14",
+   "use": "flora",
+   "outward": "E",
+   "origin_m": [
+    -115.0,
+    -48.0,
+    0
+   ],
+   "park_cm": [
+    -11500,
+    -4800,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -125.0,
+    -54.5,
+    -105.0,
+    -41.5
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 316,
+   "slot_triangles": {
+    "P13_Solid": 222,
+    "P13_Glass": 54,
+    "P13_Warm": 28,
+    "P13_Cool": 12
+   },
+   "sha256": "3496065b95a560b3ccb6c3a34e2bd35f0e8e6bb9f88b64ffef6b1ca1c076363e"
+  },
+  "R15": {
+   "file": "GLB/R15.glb",
+   "mesh": "P13_R15",
+   "use": "bake",
+   "outward": "E",
+   "origin_m": [
+    -115.0,
+    40.0,
+    0
+   ],
+   "park_cm": [
+    -11500,
+    4000,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -125.5,
+    33.5,
+    -104.5,
+    46.5
+   ],
+   "floors": 2,
+   "roof_m": 8.15,
+   "triangles": 328,
+   "slot_triangles": {
+    "P13_Solid": 226,
+    "P13_Glass": 68,
+    "P13_Warm": 22,
+    "P13_Cool": 12
+   },
+   "sha256": "c8cd676d80713fa884b5bb7f8be0f0665bfdb30551ff0d8d760c7d2ed21b056c"
+  },
+  "H01": {
+   "file": "GLB/H01.glb",
+   "mesh": "P13_H01",
+   "use": "housing",
+   "outward": "S",
+   "origin_m": [
+    -60.0,
+    91.0,
+    0
+   ],
+   "park_cm": [
+    -6000,
+    9100,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -77.5,
+    83.0,
+    -42.5,
+    99.0
+   ],
+   "floors": 11,
+   "roof_m": 34.1,
+   "triangles": 2192,
+   "slot_triangles": {
+    "P13_Solid": 1752,
+    "P13_Glass": 312,
+    "P13_Warm": 80,
+    "P13_Cool": 48
+   },
+   "sha256": "a28da26a15828749c9ac0bdedcaadcb4eb6ce435a4ec9aaba87e82340e82f187"
+  },
+  "H02": {
+   "file": "GLB/H02.glb",
+   "mesh": "P13_H02",
+   "use": "housing",
+   "outward": "S",
+   "origin_m": [
+    -10.0,
+    119.0,
+    0
+   ],
+   "park_cm": [
+    -1000,
+    11900,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -29.0,
+    110.5,
+    9.0,
+    127.5
+   ],
+   "floors": 16,
+   "roof_m": 49.6,
+   "triangles": 3206,
+   "slot_triangles": {
+    "P13_Solid": 2566,
+    "P13_Glass": 422,
+    "P13_Warm": 156,
+    "P13_Cool": 62
+   },
+   "sha256": "4c8dbb690988ed7e9395aa58af32c1b52ac820217c02ad28d27bd8260027a6d3"
+  },
+  "H03": {
+   "file": "GLB/H03.glb",
+   "mesh": "P13_H03",
+   "use": "housing",
+   "outward": "S",
+   "origin_m": [
+    41.0,
+    90.0,
+    0
+   ],
+   "park_cm": [
+    4100,
+    9000,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    24.0,
+    82.0,
+    58.0,
+    98.0
+   ],
+   "floors": 14,
+   "roof_m": 43.4,
+   "triangles": 2476,
+   "slot_triangles": {
+    "P13_Solid": 1916,
+    "P13_Glass": 396,
+    "P13_Warm": 118,
+    "P13_Cool": 46
+   },
+   "sha256": "0bc7bc861ef6e9a1ba421abd261dccdc7879f9815d7daa70e2605dab971ccc3c"
+  },
+  "H04": {
+   "file": "GLB/H04.glb",
+   "mesh": "P13_H04",
+   "use": "housing",
+   "outward": "S",
+   "origin_m": [
+    -142.0,
+    -27.0,
+    0
+   ],
+   "park_cm": [
+    -14200,
+    -2700,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -160.5,
+    -35.0,
+    -123.5,
+    -19.0
+   ],
+   "floors": 7,
+   "roof_m": 21.7,
+   "triangles": 1380,
+   "slot_triangles": {
+    "P13_Solid": 1100,
+    "P13_Glass": 202,
+    "P13_Warm": 52,
+    "P13_Cool": 26
+   },
+   "sha256": "c42f6f1b6946d49a749480d72fdb2fd5e95ac32baf82e6808ec7f95817932dc7"
+  },
+  "H05": {
+   "file": "GLB/H05.glb",
+   "mesh": "P13_H05",
+   "use": "housing",
+   "outward": "S",
+   "origin_m": [
+    -135.0,
+    23.0,
+    0
+   ],
+   "park_cm": [
+    -13500,
+    2300,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -153.5,
+    15.0,
+    -116.5,
+    31.0
+   ],
+   "floors": 10,
+   "roof_m": 31.0,
+   "triangles": 1980,
+   "slot_triangles": {
+    "P13_Solid": 1580,
+    "P13_Glass": 266,
+    "P13_Warm": 96,
+    "P13_Cool": 38
+   },
+   "sha256": "87a8aaf381a60c1554c4578c9ad9128b57705e6ea633276cd2e4424f5ce76eac"
+  },
+  "H06": {
+   "file": "GLB/H06.glb",
+   "mesh": "P13_H06",
+   "use": "housing",
+   "outward": "S",
+   "origin_m": [
+    -143.0,
+    96.0,
+    0
+   ],
+   "park_cm": [
+    -14300,
+    9600,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -162.5,
+    88.0,
+    -123.5,
+    104.0
+   ],
+   "floors": 12,
+   "roof_m": 37.2,
+   "triangles": 2504,
+   "slot_triangles": {
+    "P13_Solid": 1978,
+    "P13_Glass": 368,
+    "P13_Warm": 110,
+    "P13_Cool": 48
+   },
+   "sha256": "83de4dcf35c14992a09a348a01105b06823a835e91636e212456658b482352f5"
+  },
+  "H07": {
+   "file": "GLB/H07.glb",
+   "mesh": "P13_H07",
+   "use": "housing",
+   "outward": "S",
+   "origin_m": [
+    -146.0,
+    -98.0,
+    0
+   ],
+   "park_cm": [
+    -14600,
+    -9800,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    -166.0,
+    -105.5,
+    -126.0,
+    -90.5
+   ],
+   "floors": 6,
+   "roof_m": 18.6,
+   "triangles": 1270,
+   "slot_triangles": {
+    "P13_Solid": 1004,
+    "P13_Glass": 184,
+    "P13_Warm": 58,
+    "P13_Cool": 24
+   },
+   "sha256": "1165ad0467c194ba7c5469d5b7fd1ceac925b276e16c24a7532dd1847b18bc1a"
+  },
+  "H08": {
+   "file": "GLB/H08.glb",
+   "mesh": "P13_H08",
+   "use": "housing",
+   "outward": "S",
+   "origin_m": [
+    119.0,
+    -105.0,
+    0
+   ],
+   "park_cm": [
+    11900,
+    -10500,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    100.0,
+    -113.0,
+    138.0,
+    -97.0
+   ],
+   "floors": 7,
+   "roof_m": 21.7,
+   "triangles": 1396,
+   "slot_triangles": {
+    "P13_Solid": 1116,
+    "P13_Glass": 186,
+    "P13_Warm": 64,
+    "P13_Cool": 30
+   },
+   "sha256": "db611739f144de39710fd29ff5ed49a5cf137f3808893373514dbd3f43e96a1e"
+  },
+  "W01": {
+   "file": "GLB/W01.glb",
+   "mesh": "P13_W01",
+   "use": "office",
+   "outward": "S",
+   "origin_m": [
+    111.0,
+    -41.0,
+    0
+   ],
+   "park_cm": [
+    11100,
+    -4100,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    91.5,
+    -53.0,
+    130.5,
+    -29.0
+   ],
+   "floors": 8,
+   "roof_m": 32.0,
+   "triangles": 1860,
+   "slot_triangles": {
+    "P13_Solid": 1192,
+    "P13_Glass": 482,
+    "P13_Warm": 124,
+    "P13_Cool": 62
+   },
+   "sha256": "d9927c638a1cf3fd53702d3d0ff75cb0e8d19d65c5d3eb441548f62e68664c20"
+  },
+  "W02": {
+   "file": "GLB/W02.glb",
+   "mesh": "P13_W02",
+   "use": "office",
+   "outward": "S",
+   "origin_m": [
+    138.0,
+    28.0,
+    0
+   ],
+   "park_cm": [
+    13800,
+    2800,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    121.5,
+    13.5,
+    154.5,
+    42.5
+   ],
+   "floors": 12,
+   "roof_m": 47.6,
+   "triangles": 2582,
+   "slot_triangles": {
+    "P13_Solid": 1626,
+    "P13_Glass": 622,
+    "P13_Warm": 206,
+    "P13_Cool": 128
+   },
+   "sha256": "5d8038f377305b617e86e681306d14aeaaac02a92d2ec3ab2cb72c43002a9a4a"
+  },
+  "W03": {
+   "file": "GLB/W03.glb",
+   "mesh": "P13_W03",
+   "use": "office",
+   "outward": "S",
+   "origin_m": [
+    114.0,
+    93.0,
+    0
+   ],
+   "park_cm": [
+    11400,
+    9300,
+    0
+   ],
+   "rotation_xyz_deg": [
+    0,
+    0,
+    0
+   ],
+   "bounds_xy_m": [
+    92.5,
+    82.0,
+    135.5,
+    104.0
+   ],
+   "floors": 9,
+   "roof_m": 35.9,
+   "triangles": 2072,
+   "slot_triangles": {
+    "P13_Solid": 1318,
+    "P13_Glass": 560,
+    "P13_Warm": 140,
+    "P13_Cool": 54
+   },
+   "sha256": "ab26150b12e4054bfc57a7c052841a15a9b75f5ab0e6cc0f7a417e37a0ff3013"
+  }
+ }
+}

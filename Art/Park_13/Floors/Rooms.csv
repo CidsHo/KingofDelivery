@@ -1,0 +1,157 @@
+﻿Floor,TargetZ_m,Room,TypeKey,Tenant_zh-CN,Tenant_en,Open,Angle_deg,FixtureGain,AddressStatus
+06,25.2,0601,Studio,城市规划,Urban planning,1,94,0.91,draft
+06,25.2,0602,Accounts,工程造价,Cost planning,1,94,0.91,draft
+06,25.2,0603,Library,规划资料,Plan archive,0,0,0.12,draft
+06,25.2,0604,Photo,模型摄影,Model studio,0,0,0.12,draft
+06,25.2,0605,Office,办公室,Office,1,91,0.91,draft
+06,25.2,0606,Design,设计工作室,Design Studio,1,90,0.91,draft
+06,25.2,0607,Meeting,会议室,Meeting Room,1,96,0.91,draft
+06,25.2,0608,Print,文印,Print,1,95,0.91,draft
+06,25.2,0609,Consult,洽谈,Consultation,0,0,0.12,draft
+06,25.2,0610,Materials,材料展示,Samples,0,0,0.12,draft
+06,25.2,0611,West,工程管理,Engineering,1,94,0.91,draft
+06,25.2,0612,South,顾问团队,Consultants,0,0,0.12,draft
+07,28.8,0701,Studio,展陈设计,Exhibitions,1,94,0.82,draft
+07,28.8,0702,Accounts,版权服务,Licensing,0,0,0.12,draft
+07,28.8,0703,Library,艺术书房,Art library,1,94,0.82,draft
+07,28.8,0704,Photo,静物摄影,Still life,1,94,0.82,draft
+07,28.8,0705,Office,办公室,Office,0,0,0.12,draft
+07,28.8,0706,Design,设计工作室,Design Studio,1,90,0.82,draft
+07,28.8,0707,Meeting,会议室,Meeting Room,1,96,0.82,draft
+07,28.8,0708,Print,文印,Print,1,95,0.82,draft
+07,28.8,0709,Consult,洽谈,Consultation,0,0,0.12,draft
+07,28.8,0710,Materials,材料展示,Samples,1,95,0.82,draft
+07,28.8,0711,West,内容制作,Production,0,0,0.12,draft
+07,28.8,0712,South,创意团队,Creative lab,1,94,0.82,draft
+08,32.4,0801,Studio,校园设计,Campus design,0,0,0.12,draft
+08,32.4,0802,Accounts,人力服务,HR services,1,94,0.97,draft
+08,32.4,0803,Library,研修书房,Study room,1,94,0.97,draft
+08,32.4,0804,Photo,课程录制,Recording,0,0,0.12,draft
+08,32.4,0805,Office,办公室,Office,1,91,0.97,draft
+08,32.4,0806,Design,设计工作室,Design Studio,1,90,0.97,draft
+08,32.4,0807,Meeting,会议室,Meeting Room,1,96,0.97,draft
+08,32.4,0808,Print,文印,Print,0,0,0.12,draft
+08,32.4,0809,Consult,洽谈,Consultation,1,95,0.97,draft
+08,32.4,0810,Materials,材料展示,Samples,0,0,0.12,draft
+08,32.4,0811,West,培训中心,Training,1,94,0.97,draft
+08,32.4,0812,South,共享工位,Shared desks,1,94,0.97,draft
+09,36.0,0901,Studio,城市规划,Urban planning,1,94,0.91,draft
+09,36.0,0902,Accounts,工程造价,Cost planning,1,94,0.91,draft
+09,36.0,0903,Library,规划资料,Plan archive,0,0,0.12,draft
+09,36.0,0904,Photo,模型摄影,Model studio,0,0,0.12,draft
+09,36.0,0905,Office,办公室,Office,1,91,0.91,draft
+09,36.0,0906,Design,设计工作室,Design Studio,1,90,0.91,draft
+09,36.0,0907,Meeting,会议室,Meeting Room,1,96,0.91,draft
+09,36.0,0908,Print,文印,Print,0,0,0.12,draft
+09,36.0,0909,Consult,洽谈,Consultation,1,95,0.91,draft
+09,36.0,0910,Materials,材料展示,Samples,1,95,0.91,draft
+09,36.0,0911,West,工程管理,Engineering,1,94,0.91,draft
+09,36.0,0912,South,顾问团队,Consultants,0,0,0.12,draft
+10,39.6,1001,Studio,校园设计,Campus design,1,94,0.97,draft
+10,39.6,1002,Accounts,人力服务,HR services,0,0,0.12,draft
+10,39.6,1003,Library,研修书房,Study room,1,94,0.97,draft
+10,39.6,1004,Photo,课程录制,Recording,1,94,0.97,draft
+10,39.6,1005,Office,办公室,Office,0,0,0.12,draft
+10,39.6,1006,Design,设计工作室,Design Studio,1,90,0.97,draft
+10,39.6,1007,Meeting,会议室,Meeting Room,1,96,0.97,draft
+10,39.6,1008,Print,文印,Print,1,95,0.97,draft
+10,39.6,1009,Consult,洽谈,Consultation,1,95,0.97,draft
+10,39.6,1010,Materials,材料展示,Samples,0,0,0.12,draft
+10,39.6,1011,West,培训中心,Training,0,0,0.12,draft
+10,39.6,1012,South,共享工位,Shared desks,1,94,0.97,draft
+11,43.2,1101,Studio,展陈设计,Exhibitions,1,94,0.82,draft
+11,43.2,1102,Accounts,版权服务,Licensing,0,0,0.12,draft
+11,43.2,1103,Library,艺术书房,Art library,0,0,0.12,draft
+11,43.2,1104,Photo,静物摄影,Still life,1,94,0.82,draft
+11,43.2,1105,Office,办公室,Office,1,91,0.82,draft
+11,43.2,1106,Design,设计工作室,Design Studio,1,90,0.82,draft
+11,43.2,1107,Meeting,会议室,Meeting Room,1,96,0.82,draft
+11,43.2,1108,Print,文印,Print,1,95,0.82,draft
+11,43.2,1109,Consult,洽谈,Consultation,0,0,0.12,draft
+11,43.2,1110,Materials,材料展示,Samples,1,95,0.82,draft
+11,43.2,1111,West,内容制作,Production,1,94,0.82,draft
+11,43.2,1112,South,创意团队,Creative lab,1,94,0.82,draft
+12,46.8,1201,Studio,建筑设计,Architecture,1,94,1.0,original
+12,46.8,1202,Accounts,财务服务,Accounting,1,94,1.0,original
+12,46.8,1203,Library,城市书房,Reading room,1,94,1.0,original
+12,46.8,1204,Photo,摄影工作室,Photo studio,1,94,1.0,original
+12,46.8,1205,Office,办公室,Office,1,91,1.0,original
+12,46.8,1206,Design,设计工作室,Design Studio,1,90,1.0,original
+12,46.8,1207,Meeting,会议室,Meeting Room,1,96,1.0,original
+12,46.8,1208,Print,文印,Print,1,95,1.0,original
+12,46.8,1209,Consult,洽谈,Consultation,1,95,1.0,original
+12,46.8,1210,Materials,材料展示,Samples,1,95,1.0,original
+12,46.8,1211,West,项目部,Projects,1,94,1.0,original
+12,46.8,1212,South,联合办公,Coworking,1,94,1.0,original
+13,50.4,1301,Studio,展陈设计,Exhibitions,1,94,0.82,draft
+13,50.4,1302,Accounts,版权服务,Licensing,0,0,0.12,draft
+13,50.4,1303,Library,艺术书房,Art library,1,94,0.82,draft
+13,50.4,1304,Photo,静物摄影,Still life,1,94,0.82,draft
+13,50.4,1305,Office,办公室,Office,1,91,0.82,draft
+13,50.4,1306,Design,设计工作室,Design Studio,1,90,0.82,draft
+13,50.4,1307,Meeting,会议室,Meeting Room,1,96,0.82,draft
+13,50.4,1308,Print,文印,Print,0,0,0.12,draft
+13,50.4,1309,Consult,洽谈,Consultation,1,95,0.82,draft
+13,50.4,1310,Materials,材料展示,Samples,1,95,0.82,draft
+13,50.4,1311,West,内容制作,Production,0,0,0.12,draft
+13,50.4,1312,South,创意团队,Creative lab,1,94,0.82,draft
+14,54.0,1401,Studio,城市规划,Urban planning,1,94,0.91,draft
+14,54.0,1402,Accounts,工程造价,Cost planning,1,94,0.91,draft
+14,54.0,1403,Library,规划资料,Plan archive,1,94,0.91,draft
+14,54.0,1404,Photo,模型摄影,Model studio,0,0,0.12,draft
+14,54.0,1405,Office,办公室,Office,0,0,0.12,draft
+14,54.0,1406,Design,设计工作室,Design Studio,1,90,0.91,draft
+14,54.0,1407,Meeting,会议室,Meeting Room,1,96,0.91,draft
+14,54.0,1408,Print,文印,Print,1,95,0.91,draft
+14,54.0,1409,Consult,洽谈,Consultation,1,95,0.91,draft
+14,54.0,1410,Materials,材料展示,Samples,0,0,0.12,draft
+14,54.0,1411,West,工程管理,Engineering,1,94,0.91,draft
+14,54.0,1412,South,顾问团队,Consultants,0,0,0.12,draft
+15,57.6,1501,Studio,校园设计,Campus design,0,0,0.12,draft
+15,57.6,1502,Accounts,人力服务,HR services,1,94,0.97,draft
+15,57.6,1503,Library,研修书房,Study room,1,94,0.97,draft
+15,57.6,1504,Photo,课程录制,Recording,1,94,0.97,draft
+15,57.6,1505,Office,办公室,Office,1,91,0.97,draft
+15,57.6,1506,Design,设计工作室,Design Studio,1,90,0.97,draft
+15,57.6,1507,Meeting,会议室,Meeting Room,1,96,0.97,draft
+15,57.6,1508,Print,文印,Print,0,0,0.12,draft
+15,57.6,1509,Consult,洽谈,Consultation,1,95,0.97,draft
+15,57.6,1510,Materials,材料展示,Samples,1,95,0.97,draft
+15,57.6,1511,West,培训中心,Training,0,0,0.12,draft
+15,57.6,1512,South,共享工位,Shared desks,1,94,0.97,draft
+16,61.2,1601,Studio,城市规划,Urban planning,1,94,0.91,draft
+16,61.2,1602,Accounts,工程造价,Cost planning,1,94,0.91,draft
+16,61.2,1603,Library,规划资料,Plan archive,0,0,0.12,draft
+16,61.2,1604,Photo,模型摄影,Model studio,1,94,0.91,draft
+16,61.2,1605,Office,办公室,Office,1,91,0.91,draft
+16,61.2,1606,Design,设计工作室,Design Studio,1,90,0.91,draft
+16,61.2,1607,Meeting,会议室,Meeting Room,1,96,0.91,draft
+16,61.2,1608,Print,文印,Print,0,0,0.12,draft
+16,61.2,1609,Consult,洽谈,Consultation,0,0,0.12,draft
+16,61.2,1610,Materials,材料展示,Samples,1,95,0.91,draft
+16,61.2,1611,West,工程管理,Engineering,1,94,0.91,draft
+16,61.2,1612,South,顾问团队,Consultants,1,94,0.91,draft
+17,64.8,1701,Studio,展陈设计,Exhibitions,1,94,0.82,draft
+17,64.8,1702,Accounts,版权服务,Licensing,0,0,0.12,draft
+17,64.8,1703,Library,艺术书房,Art library,1,94,0.82,draft
+17,64.8,1704,Photo,静物摄影,Still life,1,94,0.82,draft
+17,64.8,1705,Office,办公室,Office,0,0,0.12,draft
+17,64.8,1706,Design,设计工作室,Design Studio,1,90,0.82,draft
+17,64.8,1707,Meeting,会议室,Meeting Room,1,96,0.82,draft
+17,64.8,1708,Print,文印,Print,0,0,0.12,draft
+17,64.8,1709,Consult,洽谈,Consultation,1,95,0.82,draft
+17,64.8,1710,Materials,材料展示,Samples,1,95,0.82,draft
+17,64.8,1711,West,内容制作,Production,1,94,0.82,draft
+17,64.8,1712,South,创意团队,Creative lab,0,0,0.12,draft
+18,68.4,1801,Studio,校园设计,Campus design,1,94,0.97,draft
+18,68.4,1802,Accounts,人力服务,HR services,1,94,0.97,draft
+18,68.4,1803,Library,研修书房,Study room,1,94,0.97,draft
+18,68.4,1804,Photo,课程录制,Recording,0,0,0.12,draft
+18,68.4,1805,Office,办公室,Office,1,91,0.97,draft
+18,68.4,1806,Design,设计工作室,Design Studio,1,90,0.97,draft
+18,68.4,1807,Meeting,会议室,Meeting Room,1,96,0.97,draft
+18,68.4,1808,Print,文印,Print,1,95,0.97,draft
+18,68.4,1809,Consult,洽谈,Consultation,1,95,0.97,draft
+18,68.4,1810,Materials,材料展示,Samples,0,0,0.12,draft
+18,68.4,1811,West,培训中心,Training,1,94,0.97,draft
+18,68.4,1812,South,共享工位,Shared desks,1,94,0.97,draft
