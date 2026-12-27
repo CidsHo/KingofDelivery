@@ -12,3 +12,26 @@ Fork,EnMeeting,Room.Meeting,Meeting Room,1360,313,1040,53,Sans,400
 End,NumberStudio,Room.DisplayId / rooms.Studio.id,1206,601,245,600,229,Sans,700
 End,Zh,Room.Studio,设计工作室,1150,150,532,90,Sans,700
 End,En,Room.Studio,Design Studio,1150,241,532,66,Sans,400
+DoorOffice,NumberOffice,Room.DisplayId / rooms.Office.id,1205,204,109,232,93,Sans,700
+DoorStudio,NumberStudio,Room.DisplayId / rooms.Studio.id,1206,204,109,232,93,Sans,700
+DoorMeeting,NumberMeeting,Room.DisplayId / rooms.Meeting.id,1207,204,109,232,93,Sans,700
+Office,Zh,Room.Office,办公室,197,38,243,34,Sans,700
+Office,En,Room.Office,Office,197,66,243,23,Sans,400
+Studio,Zh,Room.Studio,设计工作室,197,38,243,34,Sans,700
+Studio,En,Room.Studio,Design Studio,197,66,243,23,Sans,400
+Meeting,Zh,Room.Meeting,会议室,197,38,243,34,Sans,700
+Meeting,En,Room.Meeting,Meeting Room,197,66,243,23,Sans,400
+Pantry,Zh,dir.pantry,茶水间,197,38,243,34,Sans,700
+Pantry,En,dir.pantry,Pantry,197,66,243,23,Sans,400
+Free,Zh,Meeting.Free,空闲,135,29,146,26,Sans,700
+Free,En,Meeting.Free,Available,135,50,146,18,Sans,400
+Busy,Zh,Meeting.Busy,使用中,135,29,146,26,Sans,700
+Busy,En,Meeting.Busy,In use,135,50,146,18,Sans,400
+Shop,Zh,Store.DisplayName,半日茶间,1130,226,1120,191,Serif,700
+Shop,En,Store.DisplayName,BANRI TEA,1130,341,1120,80,Sans,400
+Pickup,Zh,Action.Pickup,取餐,202,67,177,58,Sans,700
+Pickup,En,Action.Pickup,Order Pickup,202,99,177,20,Sans,400
+Directory,NumberFloor,floor,12,182,180,310,160,Sans,700
+Directory,Zh,Floor.Directory,楼层导览,740,119,680,84,Sans,700
+Directory,En,Floor.Directory,Floor directory,740,196,680,52,Sans,400
+Directory,NumberStudio,Room.DisplayId / rooms.Studio.id,1206,1020,705,172,64,Sans,700

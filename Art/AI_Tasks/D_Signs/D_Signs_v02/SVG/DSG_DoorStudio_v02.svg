@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="330mm" height="150mm" viewBox="0 0 330 150">
+<g id="Base" inkscape:groupmode="layer" inkscape:label="Base"><rect x="0" y="0" width="330" height="150" fill="#123D39" rx="0"/><rect x="0" y="0" width="7" height="150" fill="#8FCDBA" rx="0"/></g>
+<g id="Symbol" inkscape:groupmode="layer" inkscape:label="Symbol"><g transform="translate(52 75) rotate(0) scale(0.53)"><path d="M-60 6H60M-50 10V52M50 10V52M0 3V-12M-38 -57H38V-15H-38Z" stroke="#FFF9E6" fill="none" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><path d="M-23 -29L-5 -45" stroke="#FFF9E6" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<g id="NumberStudio" inkscape:groupmode="layer" inkscape:label="NumberStudio"><text x="204" y="109" font-size="93" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">1206</text></g>
+</svg>

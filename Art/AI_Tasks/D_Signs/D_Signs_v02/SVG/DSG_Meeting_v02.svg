@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="330mm" height="80mm" viewBox="0 0 330 80">
+<g id="Base" inkscape:groupmode="layer" inkscape:label="Base"><rect x="0" y="0" width="330" height="80" fill="#123D39" rx="0"/></g>
+<g id="Symbol" inkscape:groupmode="layer" inkscape:label="Symbol"><g transform="translate(47 40) rotate(0) scale(0.4)"><rect x="-50" y="-22" width="100" height="44" fill="#FFF9E6" rx="19"/><circle cx="0" cy="-45" r="11" fill="#FFF9E6"/><circle cx="0" cy="45" r="11" fill="#FFF9E6"/><circle cx="-37" cy="45" r="11" fill="#FFF9E6"/><circle cx="-37" cy="-45" r="11" fill="#FFF9E6"/><circle cx="37" cy="-45" r="11" fill="#FFF9E6"/><circle cx="37" cy="45" r="11" fill="#FFF9E6"/></g></g>
+<g id="Zh" inkscape:groupmode="layer" inkscape:label="Zh"><text x="197" y="38" font-size="34" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">会议室</text></g>
+<g id="En" inkscape:groupmode="layer" inkscape:label="En"><text x="197" y="66" font-size="23" font-family="Noto Sans CJK SC" font-weight="400" fill="#FFF9E6" text-anchor="middle">Meeting Room</text></g>
+</svg>

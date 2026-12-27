@@ -18,3 +18,18 @@ West 沿用 P02 direction.py 净面，North 暂沿用同规格。Fork 和 End �
 按 Assets.csv 的顺序原位叠放同尺寸 sRGB PNG。Base 无字，箭头和图标独立。关字时隐藏 Zh、En、Number 开头的图层。Proof 内合成图仅供审阅。SVG 分组可编辑，毫米坐标原点左上。Binding 的 X 为水平中心、Y 为文字基线，尺寸均为毫米。编号为字符串，从 Bilingual/Data.json 取值。文案由 Bilingual/Strings.csv 和增量 Add.csv 取值，A 座词条待整合。正式装配时绑定房间 ID，禁用旧方向牌。
 
 使用 Inkscape 1.4、Python 3.12 和 Pillow 13。进入本目录运行 `python -B build.py`、`python sight.py` 重建，会覆盖对应导出与 SVG，请先保存手改版本。字体为 Adobe [Noto Sans CJK SC](https://github.com/notofonts/noto-cjk) Regular / Bold，SIL OFL 1.1，未打包字体文件。图标自绘，场景图引用本仓库原机位。源文件与回执以本目录为准。
+
+## B01 装配表
+
+[双语、关字与 100 px 对照](Proof/Kit.png) · [目录大图](Proof/Directory_Bilingual.png) · [自动复核](verify.py)
+
+|资产|cm 与像素|安装与复用|
+|---|---|---|
+|DoorOffice / DoorStudio / DoorMeeting|33×15 · 1056×480|同一通用 Base，中心高 158 cm，Symbol 和 Number 独立|
+|Office / Studio / Meeting / Pantry|33×8 · 1056×256|与房号左齐，中心高 145 cm，茶水间取 Park_06/Strings.json 的 dir.pantry|
+|Free / Busy|22×6 · 880×240|居中高 134 cm，勾与横杠随状态替换，灰度可区分|
+|Shop|180×42 · 2160×504|正面 −Y，复用首轮 Tea_emblem。B、C 可取 [透明图形](Layers/T_KOD_DSG_Shop_Emblem_v02.png) 或 SVG 内同名组|
+|Pickup|30×12 · 1200×480|正面 −Y，[手托杯](Layers/T_KOD_DSG_Pickup_HandCup_v02.png) 单独开关|
+|Directory|120×145 · 1440×1740|P04 北上示意，双梯、读图点、路径、箭头、目标分组。读图点暂按 P06 目录前约 65 cm。仅表示寻路，不作疏散依据|
+
+门号与功能分两块按高度组合。店名使用 Adobe Noto Serif CJK SC Bold 2.003，SIL OFL 1.1，来源同上。店徽矢量读取 v01，未改首轮。16 份源稿、79 个输出图层、36 个文字及数据字段。运行 `python verify.py` 复核合成与关字逐像素一致、透明通道、文字宽度和越界。100 px 宽以四位号和形状为主，功能小字需近看。无三维尺寸改动。P06 场景目录净面仅 106.9×131.6 cm，安装 120×145 cm 母版前请整合组确认留边，勿直接拉伸。

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="300mm" height="120mm" viewBox="0 0 300 120">
+<g id="Base" inkscape:groupmode="layer" inkscape:label="Base"><rect x="0" y="0" width="300" height="120" fill="#FFF3D9" rx="0"/><rect x="109" y="20" width="1" height="80" fill="#91A293" rx="0"/></g>
+<g id="HandCup" inkscape:groupmode="layer" inkscape:label="HandCup"><path d="M39 30H78L74 62H43ZM36 29H81M59 28L65 15H76" stroke="#123D39" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><rect x="46" y="41" width="25" height="15" fill="#BD522F" rx="3"/><path d="M17 76H32L48 70H64Q74 71 68 79L51 82M68 79L91 68Q101 67 97 76L68 96H17" stroke="#123D39" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="Zh" inkscape:groupmode="layer" inkscape:label="Zh"><text x="202" y="67" font-size="58" font-family="Noto Sans CJK SC" font-weight="700" fill="#123D39" text-anchor="middle">取餐</text></g>
+<g id="En" inkscape:groupmode="layer" inkscape:label="En"><text x="202" y="99" font-size="20" font-family="Noto Sans CJK SC" font-weight="400" fill="#123D39" text-anchor="middle">Order Pickup</text></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="220mm" height="60mm" viewBox="0 0 220 60">
+<g id="Base" inkscape:groupmode="layer" inkscape:label="Base"><rect x="0" y="0" width="220" height="60" fill="#123D39" rx="0"/></g>
+<g id="State" inkscape:groupmode="layer" inkscape:label="State"><g transform="translate(35 30) rotate(0) scale(0.44)"><circle cx="0" cy="0" r="44" fill="#F6C572"/><rect x="-28" y="-7" width="56" height="14" fill="#123D39" rx="3"/></g></g>
+<g id="Zh" inkscape:groupmode="layer" inkscape:label="Zh"><text x="135" y="29" font-size="26" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">使用中</text></g>
+<g id="En" inkscape:groupmode="layer" inkscape:label="En"><text x="135" y="50" font-size="18" font-family="Noto Sans CJK SC" font-weight="400" fill="#FFF9E6" text-anchor="middle">In use</text></g>
+</svg>
