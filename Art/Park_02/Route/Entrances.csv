@@ -1,0 +1,6 @@
+﻿Path,X0_cm,Y0_cm,X1_cm,Y1_cm,MinCentred_cm,Limiter,Observed
+West extension,-1200,-4000,-2000,-4000,585.503,Leaf cloud,OPEN
+C01,-100,-4000,-100,-3150.0,258.2,Recessed light,OPEN
+C02,-1200,-4000,-1200,-4850.0,258.2,Recessed light.002,OPEN
+C03,-2000,-4000,-2000,-4850.0,0.0,Shutter,CLOSED
+C04,-2000,-4000,-2850.0,-4000,258.2,Recessed light.004,OPEN
