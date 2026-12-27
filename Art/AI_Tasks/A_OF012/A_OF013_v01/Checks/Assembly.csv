@@ -1,0 +1,35 @@
+﻿Asset,Instance,X_cm,Y_cm,Z_cm,Yaw
+Pedestal,Pedestal0,468,780,0,0
+Reader,Reader0,468,780,97.35,0
+NFCPad,NFC0_0,468,746.2,97.1,0
+NFCPad,NFC0_1,468,813.8,97.1,180
+Pedestal,Pedestal1,614.5,780,0,0
+Reader,Reader1,614.5,780,97.35,0
+NFCPad,NFC1_0,614.5,746.2,97.1,0
+NFCPad,NFC1_1,614.5,813.8,97.1,180
+Pedestal,Pedestal2,785.5,780,0,0
+Reader,Reader2,785.5,780,97.35,0
+NFCPad,NFC2_0,785.5,746.2,97.1,0
+NFCPad,NFC2_1,785.5,813.8,97.1,180
+Pedestal,Pedestal3,932,780,0,0
+Reader,Reader3,932,780,97.35,0
+NFCPad,NFC3_0,932,746.2,97.1,0
+NFCPad,NFC3_1,932,813.8,97.1,180
+StandardPaddle_L,Hinge West L,478.4,780.0,0.0,0
+StandardPaddle_R,Hinge West R,604.0999,780.0,0.0,0
+WidePaddle_L,Hinge Centre L,624.9,780.0,0.0,0
+WidePaddle_R,Hinge Centre R,775.0999,780.0,0.0,0
+StandardPaddle_L,Hinge East L,795.9,780.0,0.0,0
+StandardPaddle_R,Hinge East R,921.6,780.0,0.0,0
+LiftLeaf,Landing leaf,519.38,1615.8001,111.5,0
+LiftLeaf,Landing leaf.001,588.62,1615.8001,111.5,0
+LiftLeaf,Cab leaf,519.38,1622.3,111.5,0
+LiftLeaf,Cab leaf.001,588.62,1622.3,111.5,0
+Return,Jamb -1,481.575,1603.5,0,0
+Return,Jamb 1,626.425,1603.5,0,0
+Cab,Cab,554,1738,0,0
+Bridge,Bridge,554,1599,0,0
+Bench,Bench base,1032.7,576.1,0,0
+Bench,Bench base.001,1218.0,576.1,0,0
+BenchLong,Bench base.002,200.0,1161.8,0,0
+BenchLong,Bench base.003,1200.0,1161.8,0,0

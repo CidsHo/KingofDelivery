@@ -1,0 +1,11 @@
+﻿Group,L_cm,PartL,R_cm,PartR,Gap_cm
+Pivot,628.20001,Swing pivot.003,771.79999,Swing pivot.004,143.6
+Cabinet,626.3,Turnstile.007,773.7,Turnstile.012,147.4
+Face,621.95001,Face reader.001,778.04999,Face reader.002,156.1
+Mask,621.15002,Black mask.001,778.84998,Black mask.002,157.7
+NFC,621.19999,NFC inset.003,778.80001,NFC inset.004,157.6
+Pad,619.89546,Reader.003,780.10001,Reader.004,160.2046
+Visor,622.10002,Visor.001,777.89998,Visor.002,155.8
+Glass,627.95,Glass Centre L,772.04995,Glass Centre R,144.0999
+Rim,628.10998,Safety edge Centre L,771.88997,Safety edge Centre R,143.78
+Clamp,628.16501,Clamp Centre L.001,771.83495,Clamp Centre R,143.6699

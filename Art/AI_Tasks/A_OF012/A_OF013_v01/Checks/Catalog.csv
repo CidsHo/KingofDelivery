@@ -1,0 +1,14 @@
+﻿Asset,X_cm,Y_cm,Z_cm,Tris,Slots,Materials,Sources,Error_cm,Pass
+SM_KOD_A13_Pedestal_v01,27.4,127.8,97.55,4332,6,Anodized frame | Worn brass rail | Aged oak bronze | Satin alloy | Sleep display | A13 | State 0,21,3.1e-05,True
+SM_KOD_A13_Reader_v01,15.2,13.3,53.45,1696,5,Satin alloy | Graphite | Sleep display | Oxidized steel | A13 | State 0,8,4.3e-05,True
+SM_KOD_A13_NFCPad_v01,13.4,23.5,1.7,864,3,Graphite | A13 | State 0 | Brushed champagne bronze,4,3.4e-05,True
+SM_KOD_A13_StandardPaddle_L_v01,60.35,1.43,71.3,2444,4,Satin alloy | Brushed champagne bronze | A13 | Etched safety band | Shop glazing,13,3.5e-05,True
+SM_KOD_A13_StandardPaddle_R_v01,60.35,1.43,71.3,2444,4,Satin alloy | Brushed champagne bronze | A13 | Etched safety band | Shop glazing,13,3.5e-05,True
+SM_KOD_A13_WidePaddle_L_v01,72.6,1.43,71.3,2444,4,Satin alloy | Brushed champagne bronze | A13 | Etched safety band | Shop glazing,13,3.5e-05,True
+SM_KOD_A13_WidePaddle_R_v01,72.5999,1.43,71.3,2444,4,Satin alloy | Brushed champagne bronze | A13 | Etched safety band | Shop glazing,13,3.6e-05,True
+SM_KOD_A13_LiftLeaf_v01,69.0,3.7998,221.8,188,1,M_A12_Brush,1,4.2e-05,True
+SM_KOD_A13_Return_v01,7.15,20.0001,223.4,188,1,Brushed champagne bronze,1,2.4e-05,True
+SM_KOD_A13_Cab_v01,226.0,226.0002,246.6,6204,7,A13 | Cab deck | A13 | Cab side | A13 | Cab opal | Satin alloy | Brushed champagne bronze | Graphite | M_A12_Chrome,33,2.5e-05,True
+SM_KOD_A13_Bridge_v01,143.0,27.0,5.05,564,2,Satin alloy | Graphite,3,4.6e-05,True
+SM_KOD_A13_Bench_v01,163.5,87.8,88.4,1128,3,Caramel oak | Brushed champagne bronze | Brushed linen,6,2.6e-05,True
+SM_KOD_A13_BenchLong_v01,201.3,87.0001,88.4,1128,3,Caramel oak | Brushed champagne bronze | Matte leather,6,1.6e-05,True

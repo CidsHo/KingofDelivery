@@ -1,0 +1,82 @@
+﻿Night,Power,Light,Group,Energy
+0.0,1.0,Wash,A13 | 04 Public lighting,56.0
+0.0,1.0,Wash.001,A13 | 04 Public lighting,56.0
+0.0,1.0,Wash.002,A13 | 04 Public lighting,225.0
+0.0,1.0,Wash.003,A13 | 04 Public lighting,225.0
+0.0,1.0,Wash.004,A13 | 04 Public lighting,225.0
+0.0,1.0,Wash.005,A13 | 04 Public lighting,225.0
+0.0,1.0,Wash.006,A13 | 04 Public lighting,142.0
+0.0,1.0,Wash.007,A13 | 04 Public lighting,142.0
+0.0,1.0,Wash.008,A13 | 04 Public lighting,142.0
+0.0,1.0,Wash.009,A13 | 04 Public lighting,142.0
+0.0,1.0,Wash.010,A13 | 04 Public lighting,142.0
+0.0,1.0,Wash.011,A13 | 04 Public lighting,142.0
+0.0,1.0,Wash.012,A13 | 04 Public lighting,92.0
+0.0,1.0,Wash.013,A13 | 04 Public lighting,92.0
+0.0,1.0,Wash.014,A13 | 04 Public lighting,92.0
+0.0,1.0,Wash.015,A13 | 04 Public lighting,96.0
+0.0,1.0,Wash.016,A13 | 04 Public lighting,96.0
+0.0,1.0,Wash.017,A13 | 04 Public lighting,96.0
+0.0,1.0,Wash.018,A13 | 04 Public lighting,96.0
+0.0,1.0,Wash.019,A13 | 04 Public lighting,96.0
+0.0,1.0,Wash.020,A13 | 04 Public lighting,133.0
+0.0,1.0,Cab overhead,A13 | 04 Public lighting,55.0
+0.0,1.0,Wash.021,A13 | 05 Daylight,495.0
+0.0,1.0,Wash.022,A13 | 05 Daylight,1440.0
+0.0,1.0,Courtyard sun,A13 | 05 Daylight,2.7
+0.0,1.0,Arcade light,A13 | 06 Street seam | detach for P02,185.0
+0.0,1.0,Arcade light.001,A13 | 06 Street seam | detach for P02,185.0
+1.0,1.0,Wash,A13 | 04 Public lighting,56.0
+1.0,1.0,Wash.001,A13 | 04 Public lighting,56.0
+1.0,1.0,Wash.002,A13 | 04 Public lighting,225.0
+1.0,1.0,Wash.003,A13 | 04 Public lighting,225.0
+1.0,1.0,Wash.004,A13 | 04 Public lighting,225.0
+1.0,1.0,Wash.005,A13 | 04 Public lighting,225.0
+1.0,1.0,Wash.006,A13 | 04 Public lighting,142.0
+1.0,1.0,Wash.007,A13 | 04 Public lighting,142.0
+1.0,1.0,Wash.008,A13 | 04 Public lighting,142.0
+1.0,1.0,Wash.009,A13 | 04 Public lighting,142.0
+1.0,1.0,Wash.010,A13 | 04 Public lighting,142.0
+1.0,1.0,Wash.011,A13 | 04 Public lighting,142.0
+1.0,1.0,Wash.012,A13 | 04 Public lighting,92.0
+1.0,1.0,Wash.013,A13 | 04 Public lighting,92.0
+1.0,1.0,Wash.014,A13 | 04 Public lighting,92.0
+1.0,1.0,Wash.015,A13 | 04 Public lighting,96.0
+1.0,1.0,Wash.016,A13 | 04 Public lighting,96.0
+1.0,1.0,Wash.017,A13 | 04 Public lighting,96.0
+1.0,1.0,Wash.018,A13 | 04 Public lighting,96.0
+1.0,1.0,Wash.019,A13 | 04 Public lighting,96.0
+1.0,1.0,Wash.020,A13 | 04 Public lighting,133.0
+1.0,1.0,Cab overhead,A13 | 04 Public lighting,55.0
+1.0,1.0,Wash.021,A13 | 05 Daylight,0.0
+1.0,1.0,Wash.022,A13 | 05 Daylight,0.0
+1.0,1.0,Courtyard sun,A13 | 05 Daylight,0.0
+1.0,1.0,Arcade light,A13 | 06 Street seam | detach for P02,185.0
+1.0,1.0,Arcade light.001,A13 | 06 Street seam | detach for P02,185.0
+1.0,0.0,Wash,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.001,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.002,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.003,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.004,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.005,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.006,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.007,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.008,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.009,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.010,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.011,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.012,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.013,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.014,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.015,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.016,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.017,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.018,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.019,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.020,A13 | 04 Public lighting,0.0
+1.0,0.0,Cab overhead,A13 | 04 Public lighting,0.0
+1.0,0.0,Wash.021,A13 | 05 Daylight,0.0
+1.0,0.0,Wash.022,A13 | 05 Daylight,0.0
+1.0,0.0,Courtyard sun,A13 | 05 Daylight,0.0
+1.0,0.0,Arcade light,A13 | 06 Street seam | detach for P02,0.0
+1.0,0.0,Arcade light.001,A13 | 06 Street seam | detach for P02,0.0
