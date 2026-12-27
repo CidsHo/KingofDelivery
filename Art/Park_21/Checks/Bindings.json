@@ -1,0 +1,183 @@
+{
+ "libraryCount": 18,
+ "unpackedMissing": [],
+ "deliveryProps": {
+  "Ticket": {
+   "sharedMesh": true,
+   "start": [
+    -20.425498962402344,
+    -83.75955963134766,
+    1.1030001640319824
+   ],
+   "end": [
+    -8.372565269470215,
+    -25.746498107910156,
+    47.96200180053711
+   ]
+  },
+  "Bag": {
+   "sharedMesh": true,
+   "start": [
+    -20.364999771118164,
+    -83.83999633789062,
+    0.9800000190734863
+   ],
+   "end": [
+    -8.453001976013184,
+    -25.806997299194336,
+    47.8390007019043
+   ]
+  }
+ },
+ "cameras": {
+  "Facade": {
+   "error": 0.0,
+   "lens": 26.0,
+   "shift": 0.04100000113248825
+  },
+  "Arch": {
+   "error": 0.0,
+   "lens": 21.0,
+   "shift": 0.06300000101327896
+  },
+  "Entry": {
+   "error": 0.0,
+   "lens": 19.0,
+   "shift": 0.04800000041723251
+  },
+  "Street": {
+   "error": 0.0,
+   "lens": 22.0,
+   "shift": 0.07500000298023224
+  },
+  "Court": {
+   "error": 0.0,
+   "lens": 17.0,
+   "shift": 0.041999999433755875
+  },
+  "Leather": {
+   "error": 0.0,
+   "lens": 18.0,
+   "shift": 0.027000000700354576
+  },
+  "Isle": {
+   "error": 0.0,
+   "lens": 19.0,
+   "shift": 0.03999999910593033
+  },
+  "Steps": {
+   "error": 0.0,
+   "lens": 19.0,
+   "shift": 0.05299999937415123
+  },
+  "Turn": {
+   "error": 0.0,
+   "lens": 20.0,
+   "shift": 0.06599999964237213
+  },
+  "Shops": {
+   "error": 0.0,
+   "lens": 19.0,
+   "shift": 0.017999999225139618
+  },
+  "Arcade": {
+   "error": 0.0,
+   "lens": 19.0,
+   "shift": 0.014000000432133675
+  },
+  "Pickup": {
+   "error": 0.0,
+   "lens": 27.0,
+   "shift": 0.0
+  },
+  "Start": {
+   "error": 0.0,
+   "lens": 23.0,
+   "shift": 0.0
+  },
+  "Cross": {
+   "error": 0.0,
+   "lens": 25.0,
+   "shift": 0.04699999839067459
+  },
+  "Approach": {
+   "error": 0.0,
+   "lens": 21.0,
+   "shift": 0.0430000014603138
+  },
+  "Lobby": {
+   "error": 0.0,
+   "lens": 20.0,
+   "shift": 0.05400000140070915
+  },
+  "Lift": {
+   "error": 0.0,
+   "lens": 21.0,
+   "shift": 0.0
+  },
+  "Handoff": {
+   "error": 0.0,
+   "lens": 24.0,
+   "shift": 0.0
+  },
+  "Third": {
+   "error": 0.0,
+   "lens": 18.0,
+   "shift": 0.026000000536441803
+  },
+  "Inside": {
+   "error": 0.0,
+   "lens": 17.0,
+   "shift": 0.009999999776482582
+  }
+ },
+ "cameraRails": {
+  "P15 Walk South": {
+   "samples": 18,
+   "maxError": 2.6226043701171875e-06
+  },
+  "P21 South Stair": {
+   "samples": 84,
+   "maxError": 7.152557373046875e-07
+  },
+  "P21 L2 Walk": {
+   "samples": 4,
+   "maxError": 2.384185791015625e-07
+  },
+  "P21 Retail Walk": {
+   "samples": 7,
+   "maxError": 0.0
+  }
+ },
+ "artworkUses": {
+  "Mall": 1,
+  "Journey": 2,
+  "Scent": 3,
+  "Way": 1,
+  "Up": 3,
+  "Office": 1,
+  "C03": 1,
+  "C04": 1,
+  "201": 1,
+  "202": 1,
+  "203": 1,
+  "204": 1,
+  "Out": 1,
+  "L3": 1,
+  "Market": 1,
+  "G": 1,
+  "L2": 1
+ },
+ "meshAssetsInRetail": 151,
+ "assetUses": 340,
+ "gateLights": {
+  "615": [
+   13,
+   1380.0
+  ],
+  "1290": [
+   13,
+   1672.372
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "Day": {
+  "size": 53303586,
+  "sha256": "25d54a0279a9bcccc8c3e7b0b75adbb53519f29ce51a5c606f4d1fc2ba644e56",
+  "width": 768,
+  "height": 432,
+  "codec": "h264",
+  "fps": 15,
+  "seconds": 98.133333,
+  "frames": 1472,
+  "fadeRange": [
+   84.33333333333333,
+   84.53333333333333
+  ],
+  "outsideMean": 124.0
+ },
+ "Night": {
+  "size": 38615049,
+  "sha256": "ab97304f5f9d11fb7c82bf7d07c6b4711d09925d74fdd55dbc4c00c557294bb0",
+  "width": 768,
+  "height": 432,
+  "codec": "h264",
+  "fps": 15,
+  "seconds": 98.133333,
+  "frames": 1472,
+  "fadeRange": [
+   84.33333333333333,
+   84.53333333333333
+  ],
+  "outsideMean": 75.27
+ }
+}

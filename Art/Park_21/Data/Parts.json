@@ -1,0 +1,24 @@
+{
+ "fitout": {
+  "C03 back": 23,
+  "C03 windows": 10,
+  "C03 street": 1,
+  "201 hanging": 37,
+  "201 form": 2,
+  "202 hanging": 32,
+  "202 form": 4,
+  "203 mirror": 59,
+  "203 wash": 35,
+  "204 devices": 62,
+  "204 accessories": 26
+ },
+ "petals": 49,
+ "tenants": [
+  "C03",
+  "C04",
+  "201",
+  "202",
+  "203",
+  "204"
+ ]
+}

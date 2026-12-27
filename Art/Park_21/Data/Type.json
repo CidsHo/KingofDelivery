@@ -1,0 +1,85 @@
+{
+ "Mall": [
+  "云 庭 里",
+  "Y U N T I N G    M A L L"
+ ],
+ "C03": [
+  "行囊",
+  "R O A M"
+ ],
+ "C04": [
+  "青屿",
+  "I S L E"
+ ],
+ "201": [
+  "织间",
+  "W E A V E"
+ ],
+ "202": [
+  "越野",
+  "F I E L D"
+ ],
+ "203": [
+  "弧线发型",
+  "A R C"
+ ],
+ "204": [
+  "维修所",
+  "R E P A I R"
+ ],
+ "Scent": [
+  "橙花与木",
+  "N E R O L I   /   0 3"
+ ],
+ "Journey": [
+  "周末出走",
+  "W E E K E N D"
+ ],
+ "G": [
+  "南梯",
+  "SOUTH STAIR",
+  "1F"
+ ],
+ "L2": [
+  "南梯",
+  "SOUTH STAIR",
+  "2F"
+ ],
+ "L3": [
+  "南梯",
+  "SOUTH STAIR",
+  "3F"
+ ],
+ "Way": [
+  "商场电梯    /    南梯     ↗",
+  "MALL LIFTS    /    SOUTH STAIR"
+ ],
+ "Up": [
+  "南梯    ↑    2F  ·  3F",
+  "SOUTH STAIR"
+ ],
+ "Market": [
+  "服饰   ·   运动   ·   美发   ·   维修",
+  "SHOPS  201 — 204    →"
+ ],
+ "Out": [
+  "地面出口    /    1F",
+  "SOUTH EXIT"
+ ],
+ "Office": [
+  "A 座    沿街向西    →",
+  "TOWER A    /    WEST"
+ ],
+ "Road": [
+  "商场南门",
+  "SOUTH   /   01"
+ ],
+ "Bag": [
+  "取餐   036",
+  "PICKUP"
+ ],
+ "Exit": [
+  "出口",
+  "EXIT   →"
+ ]
+}

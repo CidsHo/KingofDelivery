@@ -1,0 +1,606 @@
+{
+ "SM_KOD_Petal": {
+  "uses": 49,
+  "polygons": 44
+ },
+ "C03 Tote Black calfskin": {
+  "uses": 2,
+  "polygons": 614
+ },
+ "C03 Tote Canvas flax": {
+  "uses": 2,
+  "polygons": 614
+ },
+ "C03 Tote Saddle calfskin": {
+  "uses": 3,
+  "polygons": 614
+ },
+ "C03 Tote Oxblood calfskin": {
+  "uses": 3,
+  "polygons": 614
+ },
+ "C03 Spinner Olive ABS shelf": {
+  "uses": 3,
+  "polygons": 390
+ },
+ "C03 Spinner Burnished ABS shelf": {
+  "uses": 3,
+  "polygons": 390
+ },
+ "C03 Spinner Pebble ABS shelf": {
+  "uses": 3,
+  "polygons": 390
+ },
+ "C03 Spinner Tidal ABS shelf": {
+  "uses": 3,
+  "polygons": 390
+ },
+ "C03 Rear shelving and strap motif": {
+  "uses": 1,
+  "polygons": 2712
+ },
+ "C03 Fluted cash desk": {
+  "uses": 1,
+  "polygons": 1208
+ },
+ "C03 Till and customer pickups": {
+  "uses": 1,
+  "polygons": 2378
+ },
+ "C03 Window plinth 1": {
+  "uses": 1,
+  "polygons": 1676
+ },
+ "C03 Spinner Pebble ABS travel": {
+  "uses": 1,
+  "polygons": 1458
+ },
+ "C03 Spinner Burnished ABS": {
+  "uses": 2,
+  "polygons": 1234
+ },
+ "C03 Weekender Canvas olive": {
+  "uses": 1,
+  "polygons": 748
+ },
+ "C03 Window plinth 2": {
+  "uses": 1,
+  "polygons": 1676
+ },
+ "C03 Spinner Tidal ABS travel": {
+  "uses": 1,
+  "polygons": 1458
+ },
+ "C03 Spinner Pebble ABS": {
+  "uses": 1,
+  "polygons": 1234
+ },
+ "C03 Weekender Canvas flax": {
+  "uses": 1,
+  "polygons": 748
+ },
+ "Fashion Rail": {
+  "uses": 1,
+  "polygons": 208
+ },
+ "Fashion Hanger Fashion Linen fabric": {
+  "uses": 3,
+  "polygons": 653
+ },
+ "Fashion Hanger Fashion Fawn fabric": {
+  "uses": 6,
+  "polygons": 671
+ },
+ "Fashion Hanger Fashion Plum fabric": {
+  "uses": 5,
+  "polygons": 653
+ },
+ "Fashion Fold Fashion Linen fabric": {
+  "uses": 2,
+  "polygons": 174
+ },
+ "Fashion Fold Fashion Fawn fabric": {
+  "uses": 6,
+  "polygons": 174
+ },
+ "Fashion Fold Fashion Plum fabric": {
+  "uses": 8,
+  "polygons": 174
+ },
+ "Fashion Rail.001": {
+  "uses": 1,
+  "polygons": 208
+ },
+ "Fashion Hanger Fashion Denim fabric": {
+  "uses": 2,
+  "polygons": 653
+ },
+ "Fashion Fold Fashion Denim fabric": {
+  "uses": 2,
+  "polygons": 174
+ },
+ "Fashion Slatwall 0": {
+  "uses": 1,
+  "polygons": 12
+ },
+ "Fashion Circular island": {
+  "uses": 1,
+  "polygons": 114
+ },
+ "Fashion Display form 3": {
+  "uses": 1,
+  "polygons": 1141
+ },
+ "Sport Rail": {
+  "uses": 1,
+  "polygons": 208
+ },
+ "Sport Hanger Sport Pine fabric": {
+  "uses": 3,
+  "polygons": 522
+ },
+ "Sport Hanger Sport Amber fabric": {
+  "uses": 3,
+  "polygons": 540
+ },
+ "Sport Hanger Sport Charcoal fabric": {
+  "uses": 2,
+  "polygons": 522
+ },
+ "Sport Trek pack Sport Pine fabric": {
+  "uses": 3,
+  "polygons": 489
+ },
+ "Sport Trek pack Sport Amber fabric": {
+  "uses": 1,
+  "polygons": 489
+ },
+ "Sport Trek pack Sport Charcoal fabric": {
+  "uses": 2,
+  "polygons": 489
+ },
+ "Sport Roll Sport Amber fabric": {
+  "uses": 4,
+  "polygons": 72
+ },
+ "Sport Roll Sport Charcoal fabric": {
+  "uses": 4,
+  "polygons": 72
+ },
+ "Sport Roll Sport Lagoon fabric": {
+  "uses": 4,
+  "polygons": 72
+ },
+ "Sport Trek pack Sport Lagoon fabric": {
+  "uses": 1,
+  "polygons": 489
+ },
+ "Sport Trek pack Sport Saffron fabric": {
+  "uses": 2,
+  "polygons": 489
+ },
+ "Sport Trek pack Sport Denim fabric": {
+  "uses": 1,
+  "polygons": 489
+ },
+ "Sport Shelf bay": {
+  "uses": 1,
+  "polygons": 312
+ },
+ "Sport Slatwall 0": {
+  "uses": 1,
+  "polygons": 12
+ },
+ "Sport Display form 1": {
+  "uses": 1,
+  "polygons": 1324
+ },
+ "Sport Roll Sport Saffron fabric": {
+  "uses": 1,
+  "polygons": 72
+ },
+ "Sport Trail plinth": {
+  "uses": 1,
+  "polygons": 1622
+ },
+ "Salon Architrave": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Mirror frame": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Silver mirror": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Vertical lamp": {
+  "uses": 2,
+  "polygons": 6
+ },
+ "Salon Work shelf": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Drawer": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Knob rail": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Bottle": {
+  "uses": 2,
+  "polygons": 22
+ },
+ "Salon Label": {
+  "uses": 2,
+  "polygons": 22
+ },
+ "Salon Cap": {
+  "uses": 10,
+  "polygons": 22
+ },
+ "Salon Pump": {
+  "uses": 4,
+  "polygons": 6
+ },
+ "Salon Bottle.001": {
+  "uses": 2,
+  "polygons": 22
+ },
+ "Salon Label.001": {
+  "uses": 2,
+  "polygons": 22
+ },
+ "Salon Bottle.002": {
+  "uses": 2,
+  "polygons": 22
+ },
+ "Salon Label.002": {
+  "uses": 2,
+  "polygons": 22
+ },
+ "Salon Bottle.003": {
+  "uses": 2,
+  "polygons": 22
+ },
+ "Salon Label.003": {
+  "uses": 2,
+  "polygons": 22
+ },
+ "Salon Towel": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Comb": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Blades": {
+  "uses": 2,
+  "polygons": 12
+ },
+ "Salon Plinth.004": {
+  "uses": 1,
+  "polygons": 38
+ },
+ "Salon Hydraulic lift": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Salon Bracket": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Foot bar": {
+  "uses": 1,
+  "polygons": 12
+ },
+ "Salon Foot bar.001": {
+  "uses": 1,
+  "polygons": 12
+ },
+ "Salon Foot pad": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Foot trim": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Height lever": {
+  "uses": 1,
+  "polygons": 12
+ },
+ "Salon Pedal": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Seat pad": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Seat piping": {
+  "uses": 2,
+  "polygons": 6
+ },
+ "Salon Back pad": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Headrest": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Arm": {
+  "uses": 4,
+  "polygons": 6
+ },
+ "Salon Arm pad": {
+  "uses": 2,
+  "polygons": 6
+ },
+ "Salon Cut strand": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.001": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.002": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.003": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.004": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.005": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.006": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.007": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.008": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Cut strand.009": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Wheel": {
+  "uses": 2,
+  "polygons": 18
+ },
+ "Salon Chromed leg": {
+  "uses": 2,
+  "polygons": 12
+ },
+ "Salon Ring": {
+  "uses": 1,
+  "polygons": 360
+ },
+ "Salon Ring.001": {
+  "uses": 1,
+  "polygons": 360
+ },
+ "Salon Base": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Seat pad.001": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Back pad.001": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Arm pad.001": {
+  "uses": 2,
+  "polygons": 6
+ },
+ "Salon Pedestal": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Neck cut basin": {
+  "uses": 1,
+  "polygons": 252
+ },
+ "Salon Waste": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Salon Stopper": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Salon Shower head": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Salon Bottle rail": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Salon Bottle.004": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Salon Label.004": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Salon Bottle.005": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Salon Label.005": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Salon Sprayer": {
+  "uses": 1,
+  "polygons": 90
+ },
+ "Tech Rolling cabinet": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Tech Bench": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Tech ESD pad": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Tech Tool wall": {
+  "uses": 1,
+  "polygons": 6
+ },
+ "Tech Hook": {
+  "uses": 7,
+  "polygons": 12
+ },
+ "Tech Grip": {
+  "uses": 3,
+  "polygons": 22
+ },
+ "Tech Driver bit": {
+  "uses": 7,
+  "polygons": 12
+ },
+ "Tech Bin": {
+  "uses": 7,
+  "polygons": 6
+ },
+ "Tech Label": {
+  "uses": 7,
+  "polygons": 6
+ },
+ "Tech Grip.001": {
+  "uses": 3,
+  "polygons": 22
+ },
+ "Tech Grip.002": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Tech Parts drawer": {
+  "uses": 3,
+  "polygons": 6
+ },
+ "Tech Wide pull": {
+  "uses": 3,
+  "polygons": 6
+ },
+ "Tech Control board": {
+  "uses": 2,
+  "polygons": 6
+ },
+ "Tech Chipset": {
+  "uses": 6,
+  "polygons": 6
+ },
+ "Tech Arm.001": {
+  "uses": 1,
+  "polygons": 12
+ },
+ "Tech Joint": {
+  "uses": 2,
+  "polygons": 12
+ },
+ "Tech Arm.002": {
+  "uses": 1,
+  "polygons": 12
+ },
+ "Tech Inspection lamp": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Tech Lens": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Tech Seat base": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Tech Adjustment": {
+  "uses": 1,
+  "polygons": 22
+ },
+ "Tech Stool": {
+  "uses": 1,
+  "polygons": 30
+ },
+ "Tech Shelving": {
+  "uses": 2,
+  "polygons": 6
+ },
+ "Tech Shelf": {
+  "uses": 10,
+  "polygons": 6
+ },
+ "Tech Accessory group": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accessory group.001": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accent": {
+  "uses": 4,
+  "polygons": 6
+ },
+ "Tech Accessory group.002": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accessory group.003": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accessory group.004": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accessory group.005": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accessory group.006": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accessory group.007": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accessory group.008": {
+  "uses": 1,
+  "polygons": 104
+ },
+ "Tech Accessory group.009": {
+  "uses": 1,
+  "polygons": 104
+ }
+}

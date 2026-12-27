@@ -1,0 +1,130 @@
+{
+ "triangles": 964494,
+ "halfWidth": 0.37,
+ "bottom": 0.262,
+ "top": 1.95,
+ "paths": {
+  "P15 Walk South": {
+   "tests": 34,
+   "skippedLift": 1,
+   "hits": []
+  },
+  "P21 South Stair": {
+   "tests": 167,
+   "skippedLift": 0,
+   "hits": []
+  },
+  "P21 Retail Walk": {
+   "tests": 13,
+   "skippedLift": 0,
+   "hits": []
+  },
+  "P21 L2 Walk": {
+   "tests": 7,
+   "skippedLift": 0,
+   "hits": []
+  },
+  "C03": {
+   "tests": 3,
+   "skippedLift": 0,
+   "hits": [],
+   "path": [
+    [
+     0,
+     -48,
+     0
+    ],
+    [
+     -5.1,
+     -48,
+     0
+    ]
+   ]
+  },
+  "C04": {
+   "tests": 3,
+   "skippedLift": 0,
+   "hits": [],
+   "path": [
+    [
+     0,
+     -48,
+     0
+    ],
+    [
+     5.39,
+     -48,
+     0
+    ]
+   ]
+  },
+  "201": {
+   "tests": 3,
+   "skippedLift": 0,
+   "hits": [],
+   "path": [
+    [
+     -13.68,
+     -37.216,
+     6
+    ],
+    [
+     -13.68,
+     -39.258,
+     6
+    ]
+   ]
+  },
+  "202": {
+   "tests": 3,
+   "skippedLift": 0,
+   "hits": [],
+   "path": [
+    [
+     -9.24,
+     -37.216,
+     6
+    ],
+    [
+     -9.24,
+     -39.258,
+     6
+    ]
+   ]
+  },
+  "203": {
+   "tests": 3,
+   "skippedLift": 0,
+   "hits": [],
+   "path": [
+    [
+     -4.8,
+     -37.216,
+     6
+    ],
+    [
+     -4.8,
+     -39.258,
+     6
+    ]
+   ]
+  },
+  "204": {
+   "tests": 3,
+   "skippedLift": 0,
+   "hits": [],
+   "path": [
+    [
+     -0.545,
+     -37.216,
+     6
+    ],
+    [
+     -0.545,
+     -39.258,
+     6
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "P15 Walk South": {
+  "samples": 895,
+  "missing": 0,
+  "examples": []
+ },
+ "P21 South Stair": {
+  "samples": 621,
+  "missing": 0,
+  "examples": []
+ },
+ "P21 Retail Walk": {
+  "samples": 272,
+  "missing": 0,
+  "examples": []
+ },
+ "P21 L2 Walk": {
+  "samples": 124,
+  "missing": 0,
+  "examples": []
+ },
+ "C03": {
+  "samples": 32,
+  "missing": 0,
+  "examples": []
+ },
+ "C04": {
+  "samples": 34,
+  "missing": 0,
+  "examples": []
+ },
+ "201": {
+  "samples": 14,
+  "missing": 0,
+  "examples": []
+ },
+ "202": {
+  "samples": 14,
+  "missing": 0,
+  "examples": []
+ },
+ "203": {
+  "samples": 14,
+  "missing": 0,
+  "examples": []
+ },
+ "204": {
+  "samples": 14,
+  "missing": 0,
+  "examples": []
+ }
+}
