@@ -54,9 +54,8 @@ for o in list(s.objects):
  if key=='Street':
   if c.startswith('P08 | Proxy'):continue
   cut(-23.39,-36.06,-.15,-5.09,-21.8,9.3)
-  cut(-17.72,-21.801,.015,-7.48,-13.24,9.3)
-  # Remove the old P08 shop tiles that share a plane with the back of the lift bank.
-  if 'Stone tile' in o.name:cut(-15.001,-21.81,-.012,-10.199,-13.41,.015)
+  cut(-17.72,-21.801,-.001,-7.48,-13.24,9.3)
+  # The cut extends 1 mm below the finish to include shop tile and sill remnants.
  elif key=='Mall':
   cut(-22.8,-35.6,5.35,-5.55,-22.54,10.61)
   cut(-17.66,-21.9,5.2,-7.54,-13.26,25.19)
@@ -77,7 +76,11 @@ for o in list(s.objects):
     cut(-21.14,6.319,-6.119,-16.21,9.44,-1.72)
     if 'Ticket hall finishes' in o.name:cut(-22.42,-.55,-6.136,-15.01,9.41,-6.118)
     if 'Fare line' in o.name:cut(-29.46,4.48,-6.123,-10.05,6.30,-4)
-   else:cut(-29.46,-.51,-2.44,-10,6.3,-1.73)
+   else:
+    cut(-29.46,-.51,-2.44,-10,6.3,-1.73)
+    # Set back station granite where the two shop finishes already run to the sill.
+    for x1,x2 in [(-29.25,-22.318),(-15.194,-8.002)]:
+     cut(x1,-.30,-6.127,x2,1.,-6.1191)
   if 'Platform screens' in o.name:
    y=2.864 if o.name.endswith('-1') else 12.136
    # Complete removal of the old extruded station names and diagram dots.

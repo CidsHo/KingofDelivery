@@ -1,8 +1,10 @@
 """Build a self-contained player review with the measured path profile and optical proofs."""
 from pathlib import Path
-import base64,json
+import base64,json,sys
 R=Path(__file__).resolve().parents[1]
+linked='--standalone' not in sys.argv
 def data(file,mime):
+ if linked:return file.relative_to(R).as_posix()
  return 'data:'+mime+';base64,'+base64.b64encode(file.read_bytes()).decode('ascii')
 def read(k):return json.loads((R/'Data'/(k+'.json')).read_text())
 track=read('Walks')['P15 Walk Metro']; film=read('Film')
@@ -13,7 +15,7 @@ labels=[
  ('十二层','Landing 梯厅出口|Entry 1206 入口|Studio 共享办公区|Desk 个人桌面|Workshop 评图墙|Proofing 样品与校稿|Order 外送交接台|Meeting 1207 会议室')]
 comments=[
  '出闸时能同时看到两家店和中间的商场入口。进店看货架缺位、价签和面包托盘。站表与菜单使用贴图。',
- '地铁站厅与商场 B1 同标高。穿过短廊进入内街，右图的开放轿厢与十二层落点对齐。'.replace('右图的',''),
+ '地铁站厅与商场 B1 同标高。穿过短廊进入内街，开放轿厢与十二层落点对齐。',
  '地面入口是另一条进楼路线。登记台退到左侧，入口前场留空，三对电梯沿内侧通道相对布置。二层开洞约 225 ㎡。',
  '从梯厅出来，1206 在走廊左侧。五组六人桌之外留有样品台与评图墙，交接点靠门。会议室保留原有的长桌与玻璃界面。']
 photos={}
@@ -37,6 +39,10 @@ page="""<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="view
 <div class="note">眼高 1.53 m　·　沿线网格简化光照　·　无声　·　53.44–54.95 秒在轿厢内切层。地铁主线从 B1 直达十二层，首层大堂另见下方。</div></section>
 <div id="navs"><h2>分区看细节</h2><nav id="tabs"></nav><p id="intro"></p></div>
 <div class="feature"><figure><img id="image" tabindex="0" role="button" title="放大图片"><figcaption><b id="title"></b><nav id="mode"></nav></figcaption></figure><aside class="rail" id="picks"></aside></div>
+<section class="flex" style="margin-top:24px"><details style="width:100%" open><summary style="cursor:pointer;padding:10px 0;font-weight:600">街道支线　/　从首层入口走到轿厢</summary>
+<video id="entrance" controls playsinline preload="metadata" style="max-height:52vh" src="__ENTRY__"></video></details>
+<details open style="width:100%"><summary style="cursor:pointer;padding:10px 0;font-weight:600">平面图　/　同尺度比较三个楼层</summary>
+<div style="overflow:auto"><img src="__PLAN__" alt="B1、首层、十二层平面走线" style="min-width:765px;aspect-ratio:1560/922;background:#f1f1ec"></div></details></section>
 <footer class="note">用 ← → 切换机位，点击画面放大。灯光图用 Blender Cycles 渲染，周边城市与窗外景物有裁减。走查图取自大地图沿线的静态网格。本次未进行 UE 角色碰撞、动态门禁或运行帧率测试。</footer>
 </main><dialog id="box"><img id="large" alt=""><form method="dialog"><button>关闭</button></form></dialog>
 <script>
@@ -72,11 +78,15 @@ function update(){
  $('progress').textContent=x.toFixed(1)+' / 95.3 m';$('line').style.width=Math.min(100,x/95.27379*100)+'%'
 }
 chap.forEach(([t,label],j)=>{let b=make('chap',label,()=>{movie.currentTime=t;update();movie.play().catch(()=>{})});let a=document.createElement('small');a.textContent=String(Math.floor(t/60))+':'+String(Math.floor(t%60)).padStart(2,'0');b.prepend(a)});
+$('entrance').poster=photos['Groundjpg'];
+$('entrance').onplay=()=>movie.pause();movie.onplay=()=>$('entrance').pause();
 movie.poster=photos['Exitjpg'];movie.onerror=()=>{$('status').textContent='当前浏览器无法播放 H.264，仍可用下方分区查看全部机位。'};
 movie.ontimeupdate=movie.onseeked=update;update();
 movie.src="__MOVIE__";
 </script></html>"""
 for k,v in [('CHAPTERS',chapters),('GROUPS',groups),('TIMES',film['metres']),('PHOTOS',photos)]:page=page.replace('__'+k+'__',json.dumps(v,ensure_ascii=False))
+page=page.replace('__PLAN__',data(R/'Plan.svg','image/svg+xml')).replace('__ENTRY__',data(R/'Entrance.mp4','video/mp4'))
 page=page.replace('__MOVIE__',data(R/'Walk.mp4','video/mp4'))
-(R/'Review.html').write_text(page,encoding='utf-8')
+output=R/'Review.html' if linked else Path(sys.argv[sys.argv.index('--standalone')+1])
+output.write_text(page,encoding='utf-8')
 print(len(photos),len(page))

@@ -1,0 +1,65 @@
+{
+ "missing": [],
+ "objects": 19301,
+ "libraries": [
+  "Park_19/Scenes/A.blend",
+  "Park_15/Blocks/B.blend",
+  "Park_15/Blocks/C.blend",
+  "Park_19/Scenes/Details.blend",
+  "Park_15/Blocks/Edge.blend",
+  "Park_15/Blocks/Gardens.blend",
+  "Park_15/Blocks/Ground.blend",
+  "Park_19/Scenes/Mall.blend",
+  "Park_19/Scenes/B1.blend",
+  "Park_15/Blocks/Motor.blend",
+  "Park_15/Blocks/Old.blend",
+  "Park_15/Blocks/Props.blend",
+  "Park_19/Scenes/Rail.blend",
+  "Park_15/Blocks/Row.blend",
+  "Components/ShopKit.blend",
+  "Park_15/Blocks/Sky.blend",
+  "Park_19/Scenes/Street.blend"
+ ],
+ "wrongLib": [],
+ "unpacked": [],
+ "shots": [],
+ "waypoints": [
+  [
+   -26.0,
+   4.33,
+   -10.71
+  ],
+  [
+   -18.72,
+   7.835,
+   -4.59
+  ],
+  [
+   -16.269,
+   -20.4,
+   -4.59
+  ],
+  [
+   -16.261,
+   -20.4,
+   48.33
+  ],
+  [
+   -7.57,
+   -25.783,
+   48.33
+  ]
+ ],
+ "light": [
+  [
+   615,
+   1888.23,
+   1554.33
+  ],
+  [
+   1290,
+   70.8,
+   58.28
+  ]
+ ]
+}

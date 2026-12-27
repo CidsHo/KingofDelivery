@@ -41,8 +41,12 @@ python Source/sweep.py
 LP_NUM_THREADS=2 SIZE=960 python Source/walk.py
 python -c "import os,json,shutil; [shutil.copy2(os.path.join(os.environ['KOD_CACHE'],q[0]+'.jpg'),'Views') for q in json.load(open('Data/Shots.json'))]"
 LP_NUM_THREADS=2 SIZE=768 FPS=15 python Source/movie.py
+LP_NUM_THREADS=2 SIZE=768 python Source/entrance.py
+python Source/plan.py
 KOD_SAMPLES=4 blender -b Scenes/Inspect.blend -t 2 --disable-autoexec --python-exit-code 1 -P Source/beauty.py -- Ground Core Studio Desk Proofing Exit Cafe Buns Cold
 python Source/review.py
+python Source/review.py --standalone ../../KOD_P19_Review.html
+python Source/package.py ../../KOD_P19.zip
 ```
 
 ## 适用范围
