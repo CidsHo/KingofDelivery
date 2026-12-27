@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>云庭园 · 楼间花园与地铁站 | KingofDelivery</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f3f1e9;color:#152f2e;max-width:1510px;padding:0 4vw 36px;font-family:Inter,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}button,select{font:inherit;color:inherit;cursor:pointer;border:0;border-radius:6px;background:transparent;padding:8px 13px;white-space:nowrap}button:hover,select:hover{background:#e1e4d8}select{border:1px solid #bac8be}button[aria-pressed=true]{color:#fff;background:#185849}button:focus-visible,select:focus-visible{outline:2px solid #c46133;outline-offset:3px}header,.row,.modes,#time,.nav{display:flex;align-items:center;gap:8px}.row,header{justify-content:space-between;flex-wrap:wrap}header{border-bottom:1px solid #bac5b9;padding:24px 0 17px}header span{font-family:Arial,sans-serif;font-weight:700;letter-spacing:2px;font-size:13px}.mark{display:inline-block;background:#176550;color:white;border-radius:5px;padding:5px 8px;margin-right:9px;letter-spacing:.8px}main{margin-top:19px}h1,h2,p{margin:0}h1{font-size:clamp(24px,3.2vw,42px);letter-spacing:-1.3px;line-height:1.4;margin:11px 0 18px}h2{font-size:24px;line-height:1.55}p{font-size:15px;line-height:1.8;color:#435957;margin:8px 0}.sub{font-size:13px;color:#5e706a}.gallery{display:grid;grid-template-columns:2.56fr minmax(265px,1fr);align-items:start;gap:24px}.hero{position:relative;min-width:0}.hero img{background:#dbe0d8;display:block;width:100%;aspect-ratio:5/3;object-fit:cover;border-radius:10px;cursor:zoom-in}.read{padding-top:8px;display:flex;flex-flow:column}.num{color:#1f7162;font-weight:700;letter-spacing:1px;font-size:13px;margin-bottom:10px}.nav button{font-size:20px;padding:6px 14px;border:1px solid #bdc5b9}.slot{font-size:14px;border-top:1px solid #b8c7bd;padding:12px 0;margin-top:15px}.rows{display:flex;gap:11px;overflow-x:auto;padding:16px 2px 12px;scrollbar-width:thin}.rows button{background:transparent;text-align:left;padding:0;color:#254641;font-size:13px}.rows img{width:117px;display:block;border:3px solid transparent;border-radius:6px;margin-bottom:3px}.rows button[aria-pressed=true] img{border-color:#155945}.rows button[aria-pressed=true]{font-weight:bold}.rows button:hover img{opacity:.75}#time{font-size:14px}#time button{padding:6px 9px}.badge{position:absolute;top:14px;left:14px;display:block;color:white;background:#193533dc;border-radius:5px;padding:6px 12px;font-size:13px}.mapTitle{margin-top:18px}.route{stroke-linejoin:round;stroke-linecap:round;fill:none;stroke:#da4e27;stroke-width:4.6}.glow{stroke:white;stroke-width:8}.map{width:100%;background:#fffef8;display:block;border-radius:9px}.maps{display:grid;grid-template-columns:1.18fr 1fr;gap:22px;margin:16px 0}.maps h3{margin:6px 0;font-size:16px;font-weight:600}.station{min-width:0}.station .map{margin-bottom:15px}.bar{border:1px solid #c8cdbf;border-radius:8px;padding:12px 18px}.bar input{width:100%;accent-color:#155945;margin:12px 0}.measure{font:600 15px monospace;color:#155945}.msg{font-size:14px;color:#556e61;line-height:1.75}.cur{fill:#faac44;stroke:#183e35;stroke-width:3px}dialog{padding:0;border:0;background:transparent;max-width:96vw;max-height:95vh;cursor:zoom-out}dialog::backdrop{background:#092225ea}dialog img{width:min(1440px,95vw);max-height:92vh;object-fit:contain;display:block}footer{border-top:1px solid #bfcabf;margin-top:18px;padding-top:14px;line-height:1.7;font-size:12px;color:#697d72}#which{font-size:15px}.link{color:#236854;font-weight:600;border:1px solid #9fb7a9;align-self:flex-start;margin-top:8px}#info{min-height:84px}#mini{width:100%;max-height:140px}#mini svg{width:100%;max-height:135px}#where{font-size:14px;color:#355553}#gallery[hidden],#atlas[hidden]{display:none}
+@media(max-width:850px){body{padding:0 15px 20px}header{padding:14px 0}header span{font-size:11px}.modes{font-size:14px}h1{font-size:27px;margin-bottom:12px}.gallery,.maps{display:block}.read{display:block;padding:8px 0}#mini,#miniTitle{display:none}.slot{margin-top:10px}#info{min-height:0}.num{margin:5px 0}h2{font-size:21px}p{font-size:14px}.rows{padding-top:9px}.rows img{width:98px}.row{gap:6px}.maps h3{margin-top:15px}.bar{padding:11px}#which{width:100%}.link{font-size:14px;padding:6px 8px}.badge{left:8px;top:8px;font-size:11px}#time{font-size:12px}.nav button{font-size:17px}button{padding:7px 10px}}
+</style></head><body>
+<header><span><b class="mark">P14</b>KING OF DELIVERY</span><div class="modes"><button id="show" aria-pressed="true">实景视角</button><button id="walk" aria-pressed="false">分层路线</button></div></header>
+<main>
+<section id="gallery"><div class="row"><h1>楼间花园与地铁站</h1><div class="modes" id="tabs"></div></div>
+<div class="gallery"><div class="hero"><img id="pic" alt="" tabindex="0" title="放大查看"><span class="badge" id="eye"></span>
+<div class="row" style="margin-top:12px"><div id="time"></div><div class="nav"><button id="back" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></div></div></div>
+<aside class="read"><div class="num" id="num"></div><h2 id="title"></h2><p id="info"></p><div class="slot" id="miniTitle">所在楼层</div><div id="mini"></div><button class="link" id="jump">查看分层路线 ↗</button></aside></div>
+<nav class="rows" id="cards" aria-label="机位"></nav></section>
+<section id="atlas" hidden>
+<div class="row mapTitle"><h1>从地面走到地下</h1><select id="which" aria-label="路线"></select></div>
+<div class="bar"><div class="row"><b id="where"></b><span class="measure" id="distance"></span></div><input type="range" id="progress" min="0" max="1000" value="0" aria-label="路线位置"><div class="row"><div class="msg" id="out"></div><div class="modes"><button id="home">起点</button><button id="tohall">站厅</button><button id="end">终点</button></div></div></div>
+<div class="maps"><div><h3>地面　±0.00 m</h3><div id="m0"></div></div><div class="station"><h3>B1　−6.12 m　站厅</h3><div id="m1"></div><h3>B2　−12.24 m　站台</h3><div id="m2"></div><p id="description"></p><p class="sub">根据模型平面坐标绘制，各图独立缩放。红线标示所选路线，黄点对应滑杆位置。距离为相机沿折线行进的长度，含楼梯高差。</p></div></div></section>
+</main><footer>Blender 4.3.2 · Cycles 实景渲染　/　站厅和站台采用独立模型，地面及回望 C 口的画面来自园区外景总装。云庭园站与 6 号线为暂名。列车和扶梯为静态模型。角色通行与运行性能待 UE 5.9 验证。</footer>
+<dialog id="big"><img id="full" alt="放大预览"></dialog>
+<script>
+const db=%%DATA%%, $=id=>document.getElementById(id), floors=['地面','B1 站厅','B2 站台'], names={A:'A 座北门 → 西梯 → 站台',B:'B 座南门 → 东梯 → 站台',C:'C 座南门 → 西梯 → 站台',Bypass:'A 座 → 闸外通道 → C 座',Grove:'商场北门 → 林下长廊',Lawn:'主步道 → 中央草坪'}
+const views=['0 -490 1485 1070','214 -203 917 253','0 -207 1330 265'], coords=p=>[820+10*p[0],-10*p[1]],level=p=>Math.round(-p[2]/6.12)
+const svg=(j,lines='')=>'<svg class="map" xmlns="http://www.w3.org/2000/svg" viewBox="'+views[j]+'">'+db.plans[j]+lines+'</svg>'
+let at=0,group='全部',showing=[],selected='A',acc=[]
+function btn(label,fn,cur){let b=document.createElement('button');b.textContent=label;b.onclick=fn;b.setAttribute('aria-pressed',cur);return b}
+function tab(g){
+ group=g;showing=db.cards.filter(v=>v.group===g||g==='全部')
+ $('tabs').replaceChildren(...['全部',...new Set(db.cards.map(x=>x.group))].map(x=>btn(x,()=>tab(x),x===group)))
+ $('cards').replaceChildren(...showing.map((s,i)=>{let el=btn(s.title,()=>go(i),false),p=new Image();p.src=Object.values(s.frames)[0];p.alt='';el.prepend(p);return el}))
+ go(0)
+}
+function go(i){
+ at=(i+showing.length)%showing.length
+ let s=showing[at];$('title').textContent=s.title;$('info').textContent=s.text;$('eye').textContent=floors[s.floor]+'　/　'+s.eye
+ $('num').textContent=String(at+1).padStart(2,'0')+'   /   '+String(showing.length).padStart(2,'0')
+ $('miniTitle').textContent=floors[s.floor]+'平面';$('mini').innerHTML=svg(s.floor)
+ $('jump').onclick=()=>mode(true,s.route)
+ for(let [j,it] of [...$('cards').children].entries())it.setAttribute('aria-pressed',j===at)
+ let card=$('cards').children[at];$('cards').scrollLeft=Math.max(0,card.offsetLeft-$('cards').offsetLeft-$('cards').clientWidth*.37)
+ function swap(k){
+  $('pic').src=s.frames[k];$('pic').alt=s.title
+  $('time').replaceChildren(s.key==='Terrace'?'15:54':'模型时刻',...Object.keys(s.frames).map(t=>btn(t,()=>swap(t),k===t)))
+ }
+ swap(Object.keys(s.frames)[0])
+}
+function mode(on,route){
+ $('gallery').hidden=on;$('atlas').hidden=!on
+ $('walk').setAttribute('aria-pressed',on);$('show').setAttribute('aria-pressed',!on)
+ if(on){$('which').value=route||selected;diagram()}
+ window.scrollTo(0,0)
+}
+function diagram(){
+ selected=$('which').value;let path=db.walk[selected].points;let lines=['','','']
+ acc=[0]
+ for(let i=1;i<path.length;i++){
+  let a=path[i-1],b=path[i],j=Math.round(-(a[2]+b[2])/12.24)
+  acc.push(acc.at(-1)+Math.hypot(...a.map((v,j)=>v-b[j])))
+  lines[j]+='M'+coords(a)+'L'+coords(b)
+ }
+ for(let j=0;j<3;j++)$('m'+j).innerHTML=svg(j,'<path class="route glow" d="'+lines[j]+'"/><path class="route" d="'+lines[j]+'"/><circle r="9" class="cur" id="c'+j+'"/>')
+ $('description').textContent=selected==='Bypass'?'这条路线沿 B1 南侧的非付费区横穿园区。由 A 口下楼，经过闸机外侧和售票机，再从 C 口返回地面。':path.length<10?'此段始终在地面，途中无需跨越站口、树池和水面。':'每组楼梯分成三段，每段 12 级，段间设休息平台。闸机两侧的楼梯分别接入同一站台的西段和东段。'
+ $('tohall').hidden=path.length<10
+ move(0)
+}
+function move(q){
+ $('progress').value=q
+ const path=db.walk[selected].points,total=acc.at(-1),m=q/1000*total
+ let j=1;while(j<path.length-1&&m>acc[j])j++
+ let a=path[j-1],b=path[j],p=a.map((x,i)=>x+(b[i]-x)*(m-acc[j-1])/(acc[j]-acc[j-1])),l=level(p)
+ for(let y=0;y<3;y++)$('c'+y).style.display=y===l?'':'none'
+ let c=$('c'+l),[x,y]=coords(p);c.setAttribute('cx',x);c.setAttribute('cy',y)
+ let stairs=Math.abs(p[2]+l*6.12)>.01
+ $('where').textContent=(stairs?(b[2]<a[2]?'下行楼梯':'上行楼梯'):floors[l])+'　标高 '+p[2].toFixed(2)+' m'
+ $('distance').textContent=m.toFixed(1)+' / '+total.toFixed(1)+' m'
+ $('out').textContent='水平行程 '+db.walk[selected].xy.toFixed(1)+' m　·　拖动滑杆查看位置'
+}
+$('which').replaceChildren(...Object.keys(names).map(k=>new Option(names[k],k)))
+$('which').onchange=diagram;$('progress').oninput=e=>move(+e.target.value)
+$('home').onclick=()=>move(0);$('end').onclick=()=>move(1000);$('tohall').onclick=()=>move(Math.ceil(acc[db.walk[selected].points.findIndex(p=>p[2]===-6.12)]/acc.at(-1)*1000))
+$('show').onclick=()=>mode(false);$('walk').onclick=()=>mode(true)
+$('back').onclick=()=>go(at-1);$('next').onclick=()=>go(at+1)
+$('pic').onclick=()=>{$('full').src=$('pic').src;$('big').showModal()};$('pic').onkeydown=e=>{if(e.key==='Enter')$('pic').click()};$('big').onclick=()=>$('big').close()
+document.onkeydown=e=>{if(!$('gallery').hidden&&!$('big').open&&e.key.startsWith('Arrow')){if(e.key==='ArrowLeft')go(at-1);if(e.key==='ArrowRight')go(at+1)}}
+tab(group)
+</script></body></html>

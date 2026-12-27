@@ -2,7 +2,13 @@
 
 [生产进度](../Progress.md) · [分工实录](Work.md) · [首期地块表](../Park_04/Site/Lots.csv) · [外形与标高](../Park_04/Site/Envelope.csv) · [制作规范](../ProductionStandards.md)
 
-## 总装入口
+## P14 新版总装
+
+[三层平面](../Park_14/Plan.png) · [试走相机与地下空间](../Park_14/README.md) · [景观表](../Park_14/Beds.csv) · [交换分件](../Park_14/Exchange/README.md)
+
+从商场北门往 A 口，或从东、西两侧办公楼分别去 B、C 口。站厅南侧可以不经过闸机穿行。白天可走地面树荫道，中央草坪和东侧水庭留出停留空间。云端 KOD_P14_Park.zip 的 Scenes/Park.blend 含原来的室内，仓库 Park_14/Inspect/Visit.blend 只用远景替身表示周边建筑，需一起下载 Park_14/Blocks。
+
+## P13 总装入口
 
 [总装说明](../Park_13/README.md) · [逐地块清单](../Park_13/Coverage.csv) · [分区载入](../Park_13/Checks/Loaded.csv) · [门外路径](../Park_13/Checks/Outdoor.csv) · [订单行程](../Park_13/Checks/Journeys.csv) · [远景代理](../Park_13/Proxy/README.md)
 

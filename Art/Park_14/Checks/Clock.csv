@@ -1,0 +1,146 @@
+minute,group,property,level
+0,CTRL B,Interior,0.39
+0,CTRL B,Night,1.0
+0,CTRL B,Sign,0.37
+0,CTRL C,Interior,0.39
+0,CTRL C,Night,1.0
+0,CTRL C,Sign,0.37
+0,CTRL Ground,Interior,0.39
+0,CTRL Ground,Night,1.0
+0,CTRL Ground,Sign,0.37
+0,CTRL Edge,Interior,0.39
+0,CTRL Edge,Night,1.0
+0,CTRL Edge,Sign,0.37
+0,CTRL Props,Interior,0.39
+0,CTRL Props,Night,1.0
+0,CTRL Props,Sign,0.37
+0,CTRL Old,Interior,0.07
+0,CTRL Old,Night,1.0
+0,CTRL Old,Sign,0.03
+0,CTRL Row,Interior,0.07
+0,CTRL Row,Night,1.0
+0,CTRL Row,Sign,0.03
+0,P14 Rail Switches,Night,1.0
+0,P14 Rail Switches,Service,0.72
+0,P14 Gardens Switches,Night,1.0
+0,P14 Gardens Switches,Service,0.72
+0,C01 | Controls,Interior,0.0
+0,C01 | Controls,Sign,0.0
+0,S03 | Controls,Interior,0.0
+0,S03 | Controls,Sign,0.0
+660,CTRL B,Interior,0.84
+660,CTRL B,Night,0.0
+660,CTRL B,Sign,0.16
+660,CTRL C,Interior,0.84
+660,CTRL C,Night,0.0
+660,CTRL C,Sign,0.16
+660,CTRL Ground,Interior,0.84
+660,CTRL Ground,Night,0.0
+660,CTRL Ground,Sign,0.16
+660,CTRL Edge,Interior,0.84
+660,CTRL Edge,Night,0.0
+660,CTRL Edge,Sign,0.16
+660,CTRL Props,Interior,0.84
+660,CTRL Props,Night,0.0
+660,CTRL Props,Sign,0.16
+660,CTRL Old,Interior,0.84
+660,CTRL Old,Night,0.0
+660,CTRL Old,Sign,0.16
+660,CTRL Row,Interior,0.84
+660,CTRL Row,Night,0.0
+660,CTRL Row,Sign,0.16
+660,P14 Rail Switches,Night,0.0
+660,P14 Rail Switches,Service,1.0
+660,P14 Gardens Switches,Night,0.0
+660,P14 Gardens Switches,Service,1.0
+660,C01 | Controls,Interior,0.74
+660,C01 | Controls,Sign,0.18
+660,S03 | Controls,Interior,0.74
+660,S03 | Controls,Sign,0.18
+1095,CTRL B,Interior,1.0
+1095,CTRL B,Night,0.71
+1095,CTRL B,Sign,1.0
+1095,CTRL C,Interior,1.0
+1095,CTRL C,Night,0.71
+1095,CTRL C,Sign,1.0
+1095,CTRL Ground,Interior,1.0
+1095,CTRL Ground,Night,0.71
+1095,CTRL Ground,Sign,1.0
+1095,CTRL Edge,Interior,1.0
+1095,CTRL Edge,Night,0.71
+1095,CTRL Edge,Sign,1.0
+1095,CTRL Props,Interior,1.0
+1095,CTRL Props,Night,0.71
+1095,CTRL Props,Sign,1.0
+1095,CTRL Old,Interior,1.0
+1095,CTRL Old,Night,0.71
+1095,CTRL Old,Sign,1.0
+1095,CTRL Row,Interior,1.0
+1095,CTRL Row,Night,0.71
+1095,CTRL Row,Sign,1.0
+1095,P14 Rail Switches,Night,0.88235
+1095,P14 Rail Switches,Service,1.0
+1095,P14 Gardens Switches,Night,0.88235
+1095,P14 Gardens Switches,Service,1.0
+1095,C01 | Controls,Interior,1.0
+1095,C01 | Controls,Sign,1.0
+1095,S03 | Controls,Interior,1.0
+1095,S03 | Controls,Sign,1.0
+1290,CTRL B,Interior,1.0
+1290,CTRL B,Night,1.0
+1290,CTRL B,Sign,1.0
+1290,CTRL C,Interior,1.0
+1290,CTRL C,Night,1.0
+1290,CTRL C,Sign,1.0
+1290,CTRL Ground,Interior,1.0
+1290,CTRL Ground,Night,1.0
+1290,CTRL Ground,Sign,1.0
+1290,CTRL Edge,Interior,1.0
+1290,CTRL Edge,Night,1.0
+1290,CTRL Edge,Sign,1.0
+1290,CTRL Props,Interior,1.0
+1290,CTRL Props,Night,1.0
+1290,CTRL Props,Sign,1.0
+1290,CTRL Old,Interior,1.0
+1290,CTRL Old,Night,1.0
+1290,CTRL Old,Sign,1.0
+1290,CTRL Row,Interior,1.0
+1290,CTRL Row,Night,1.0
+1290,CTRL Row,Sign,1.0
+1290,P14 Rail Switches,Night,1.0
+1290,P14 Rail Switches,Service,1.0
+1290,P14 Gardens Switches,Night,1.0
+1290,P14 Gardens Switches,Service,1.0
+1290,C01 | Controls,Interior,1.0
+1290,C01 | Controls,Sign,1.0
+1290,S03 | Controls,Interior,1.0
+1290,S03 | Controls,Sign,1.0
+1440,CTRL B,Interior,0.39
+1440,CTRL B,Night,1.0
+1440,CTRL B,Sign,0.37
+1440,CTRL C,Interior,0.39
+1440,CTRL C,Night,1.0
+1440,CTRL C,Sign,0.37
+1440,CTRL Ground,Interior,0.39
+1440,CTRL Ground,Night,1.0
+1440,CTRL Ground,Sign,0.37
+1440,CTRL Edge,Interior,0.39
+1440,CTRL Edge,Night,1.0
+1440,CTRL Edge,Sign,0.37
+1440,CTRL Props,Interior,0.39
+1440,CTRL Props,Night,1.0
+1440,CTRL Props,Sign,0.37
+1440,CTRL Old,Interior,0.07
+1440,CTRL Old,Night,1.0
+1440,CTRL Old,Sign,0.03
+1440,CTRL Row,Interior,0.07
+1440,CTRL Row,Night,1.0
+1440,CTRL Row,Sign,0.03
+1440,P14 Rail Switches,Night,1.0
+1440,P14 Rail Switches,Service,0.72
+1440,P14 Gardens Switches,Night,1.0
+1440,P14 Gardens Switches,Service,0.72
+1440,C01 | Controls,Interior,0.0
+1440,C01 | Controls,Sign,0.0
+1440,S03 | Controls,Interior,0.0
+1440,S03 | Controls,Sign,0.0

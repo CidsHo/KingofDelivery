@@ -1,0 +1,14 @@
+File,Nodes,DistinctMeshes,MeshTriangles,InstancedTriangles,MaxBoxDelta_mm
+Rail_A.glb,2,2,21052,21052,0.0004
+Rail_B.glb,2,2,21052,21052,0.0006
+Rail_B1.glb,5,5,37200,37200,0.0005
+Rail_B2.glb,5,5,69644,69644,0.0015
+Rail_C.glb,2,2,21052,21052,0.0006
+Rail_East.glb,2,2,19692,19692,0.0009
+Rail_Train.glb,6,6,17376,17376,0.0016
+Rail_West.glb,2,2,19692,19692,0.0009
+Gardens_Grove.glb,297,8,64424,249976,0.0045
+Gardens_Lawn.glb,12,6,75201,158349,0.0047
+Gardens_Orchard.glb,513,8,65732,491692,0.0049
+Gardens_Rain.glb,340,8,74052,244044,0.0044
+Gardens_Walk.glb,623,9,77277,587971,0.0023
