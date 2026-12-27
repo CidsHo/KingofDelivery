@@ -36,3 +36,43 @@ blender -b B_SH003_v03.blend -P Source/Export.py
 blender -b B_SH003_v03.blend -P Source/Render.py -- 80 6 Pickup037 Pickup036 Blank037 Blank036 Exit
 blender -b B_SH003_v03.blend -P Source/Render.py -- 85 6 Detail037 Detail036
 ~~~
+
+## C01 · 可换店陈列
+
+[打开场景](B_SH003_v03_C01.blend) · [开店](Preview/B_SH003_v03_C01_Open.png) · [闭店](Preview/B_SH003_v03_C01_Closed.png) · [店内](Preview/B_SH003_v03_C01_Inside.png) · [原陈列](Preview/B_SH003_v03_C01_BayOriginal.png) · [同机位替换后](Preview/B_SH003_v03_C01_Bay.png)
+
+在 Street 的一层 C01 使用，门心 (−100,−3600,0) cm，开间 800、进深 780 cm。保留 v02 门槛、卷帘、两侧橱窗与 14 组 Bay120，未修改 C02 至 C04。C01 | Controls 中的四项控制如下。
+
+|控制|使用方法|
+|---|---|
+|GlassSet|1 显示新陈列，0 恢复陶器。背板、层垫和金属条共用 Bay120 的安装原点与旋转。商品以底心放置，层垫比原层板抬高 0.65 cm。|
+|Closed|0 开门，1 落闸并联动关闭店内灯、层架灯和店招。开门后恢复各灯组独立输入。|
+|Public|内街参考灯独立控制，默认开启。拼入已有照明时只保留一套公共灯。|
+|Shell|1 用于独立审看，0 隐藏可选外壳及公共地面试片。拼入前检查现有墙、顶、地坪，按需要从 06 Optional shell 单独取回缺少的件，移除 07 Optional ground 试片。|
+
+### 陈列与开销
+
+玻璃器皿包括带塞竖棱水壶、琥珀色对杯、高脚对杯与浅碗，另有深浅两款无字礼盒。通透度和表面反射保存在 Blender 节点，FBX 保留 UV0 和材质槽，UE 需重建透明材质。围护拆成西墙、东墙、后墙、顶板和室内地面，沿用 C01 店铺局部原点。新增模型为本组原创。
+
+[换装表](C01_Swap.csv) 以局部厘米和绕 Z 角度记录，共用架体记作 Both。按[场景回读](QA/C01_Audit.txt)核对 378 条放置记录，包括 14 个共同架体、164 件原陈列、14 组可拆内衬和 186 件新商品。建模模板原点未计入。详细数据见[分件参数](C01_Catalog.csv)、[成本表](C01_Cost.csv)和 [FBX 回读](QA/C01_FBX.csv)。
+
+|陈列范围|独立网格|去重三角面|去重网格槽数之和|摆放三角面|摆放槽数之和|
+|---|---:|---:|---:|---:|---:|
+|原陶器与共同架体|6|11,960|17|394,008|511|
+|新商品、内衬与共同架体|8|13,600|25|370,756|714|
+|增减|+2|+1,640|+8|−23,252|+203|
+
+统计不含固定店装、分离围护和预览地面。重复摆放按实例累计。材质槽数不能直接推算渲染调用次数。新方案三角面减少，透明材质和更多材质槽仍需在整合场景测性能。
+
+### 通行与开闭
+
+[走带与灯控](QA/C01_Route.csv) 测试世界 X=−100 cm，Y 从 −4000 到 −3150 cm，宽 60 cm、离地 1.4–210 cm。两套开店陈列均无三角面包围盒阻挡，进店深度 450 cm。闭店均命中 24 片卷帘，店内与店招光源合计从 790 W 降到 0 W，层架发光归零，公共光源保持 670 W。开闭图使用相同镜头与曝光。[几何记录](QA/C01_Check.json) 未发现新商品彼此三角面相交或丢图。未模拟卷帘防夹、玻璃物理、整街照明或运行时碰撞。
+
+~~~bash
+blender -b ../B_SH003_v02/B_SH003_v02_C01.blend -P Source/C01.py
+blender -b B_SH003_v03_C01.blend -P Source/CheckC01.py
+blender -b B_SH003_v03_C01.blend -P Source/C01_Audit.py
+blender -b B_SH003_v03_C01.blend -P Source/Export.py
+python Source/C01_Cost.py
+blender -b B_SH003_v03_C01.blend -P Source/Render.py -- 73 7 C01_Bay C01_Open C01_Closed C01_Inside C01_BayOriginal
+~~~

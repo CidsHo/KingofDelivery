@@ -1,0 +1,5 @@
+378 378 0 0
+Blender 4.3.2
+Read blend: "/workspace/KingofDelivery/Art/AI_Tasks/B_SH003/B_SH003_v03/B_SH003_v03_C01.blend"
+
+Blender quit
