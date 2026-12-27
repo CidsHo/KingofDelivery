@@ -1,0 +1,133 @@
+Door,Deg,Moving,Static,Candidates,Contacts,Clear600,BandIntrusions
+Pantry,0,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,2,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,4,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,6,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,8,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,10,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,12,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,14,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,16,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,18,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,20,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,22,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,24,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,26,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,28,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,30,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,32,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,34,14,99,0,,0,Door leaf.001 | Lever.007 | Lever.008 | Lock.004 | Lock.005 | Lock.006 | Lock.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,36,14,99,0,,0,Door leaf.001 | Lever.007 | Lock.004 | Lock.005 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,38,14,99,0,,0,Door leaf.001 | Lever.007 | Lock.004 | Lock.005 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,40,14,99,0,,0,Door leaf.001 | Lever.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,42,14,99,0,,0,Door leaf.001 | Lever.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,44,14,99,0,,0,Door leaf.001 | Lever.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,46,14,99,0,,0,Door leaf.001 | Lever.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,48,14,99,0,,0,Door leaf.001 | Lever.007 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,50,14,99,0,,0,Door leaf.001 | Translucent insert.002 | Translucent insert.003 | Vision frame.002 | Vision frame.003
+Pantry,52,14,99,0,,0,Door leaf.001 | Translucent insert.002 | Vision frame.002 | Vision frame.003
+Pantry,54,14,99,0,,0,Door leaf.001 | Translucent insert.002 | Vision frame.002 | Vision frame.003
+Pantry,56,14,99,0,,0,Door leaf.001 | Translucent insert.002 | Vision frame.002
+Pantry,58,14,99,0,,0,Door leaf.001 | Translucent insert.002 | Vision frame.002
+Pantry,60,14,99,0,,0,Door leaf.001 | Translucent insert.002 | Vision frame.002
+Pantry,62,14,99,0,,0,Door leaf.001 | Translucent insert.002 | Vision frame.002
+Pantry,64,14,99,0,,0,Door leaf.001 | Translucent insert.002 | Vision frame.002
+Pantry,66,14,99,0,,0,Door leaf.001
+Pantry,68,14,99,0,,0,Door leaf.001
+Pantry,70,14,99,0,,0,Door leaf.001
+Pantry,72,14,99,0,,0,Door leaf.001
+Pantry,74,14,99,0,,0,Door leaf.001
+Pantry,76,14,99,0,,0,Door leaf.001
+Pantry,78,14,99,0,,0,Door leaf.001
+Pantry,80,14,99,0,,0,Door leaf.001
+Pantry,82,14,99,0,,1,
+Pantry,84,14,99,0,,1,
+Pantry,86,14,99,0,,1,
+Pantry,88,14,99,0,,1,
+Pantry,90,14,99,0,,1,
+Pantry,92,14,99,0,,1,
+Pantry,94,14,99,0,,1,
+Pantry,96,14,99,0,,1,
+Pantry,98,14,99,0,,1,
+Pantry,100,14,99,0,,1,
+Pantry,102,14,99,0,,1,
+Pantry,104,14,99,0,,1,
+Pantry,106,14,99,0,,1,
+Pantry,108,14,99,0,,1,
+Pantry,110,14,99,0,,1,
+Pantry,112,14,99,0,,1,
+Pantry,114,14,99,0,,1,
+Pantry,116,14,99,0,,1,
+Pantry,118,14,99,0,,1,
+Pantry,120,14,99,0,,1,
+Pantry,122,14,99,0,,1,
+Pantry,124,14,99,0,,1,
+Pantry,126,14,99,0,,1,
+Pantry,128,14,99,0,,1,
+Pantry,130,14,99,0,,1,
+Pantry,132,14,99,0,,1,
+Pantry,134,14,99,0,,1,
+Pantry,136,14,99,0,,1,
+Pantry,138,14,99,0,,1,
+Pantry,140,14,99,0,,1,
+Pantry,142,14,99,0,,1,
+Pantry,144,14,99,0,,1,
+Pantry,146,14,99,0,,1,
+Pantry,148,14,99,0,,1,
+Pantry,150,14,99,0,,1,
+Pantry,152,14,99,0,,1,
+Pantry,154,14,99,0,,1,
+Pantry,156,14,99,0,,1,
+Pantry,158,14,99,0,,1,
+Pantry,160,14,99,0,,1,
+Pantry,162,14,99,0,,1,
+Pantry,164,14,99,0,,1,
+1207,0,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,2,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,4,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,6,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,8,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,10,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,12,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,14,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,16,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,18,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,20,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,22,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,24,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,26,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,28,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,30,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,32,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,34,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,36,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Lock.002 | Lock.003 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,38,11,166,0,,0,Door leaf | Lever.005 | Lever.006 | Lock | Lock.001 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,40,11,166,0,,0,Door leaf | Lever.005 | Lock | Lock.001 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,42,11,166,0,,0,Door leaf | Lever.005 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,44,11,166,0,,0,Door leaf | Lever.005 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,46,11,166,0,,0,Door leaf | Lever.005 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,48,11,166,0,,0,Door leaf | Lever.005 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,50,11,166,0,,0,Door leaf | Lever.005 | Translucent insert | Translucent insert.001 | Vision frame | Vision frame.001
+1207,52,11,166,0,,0,Door leaf | Translucent insert | Vision frame | Vision frame.001
+1207,54,11,166,0,,0,Door leaf | Translucent insert | Vision frame | Vision frame.001
+1207,56,11,166,0,,0,Door leaf | Translucent insert | Vision frame
+1207,58,11,166,0,,0,Door leaf | Translucent insert | Vision frame
+1207,60,11,166,0,,0,Door leaf | Translucent insert | Vision frame
+1207,62,11,166,0,,0,Door leaf | Translucent insert | Vision frame
+1207,64,11,166,0,,0,Door leaf | Translucent insert | Vision frame
+1207,66,11,166,0,,0,Door leaf
+1207,68,11,166,0,,0,Door leaf
+1207,70,11,166,0,,0,Door leaf
+1207,72,11,166,0,,0,Door leaf
+1207,74,11,166,0,,0,Door leaf
+1207,76,11,166,0,,0,Door leaf
+1207,78,11,166,0,,0,Door leaf
+1207,80,11,166,0,,0,Door leaf
+1207,82,11,166,0,,1,
+1207,84,11,166,0,,1,
+1207,86,11,166,0,,1,
+1207,88,11,166,0,,1,
+1207,90,11,166,0,,1,
+1207,92,11,166,0,,1,
+1207,94,11,166,0,,1,
+1207,96,11,166,0,,1,

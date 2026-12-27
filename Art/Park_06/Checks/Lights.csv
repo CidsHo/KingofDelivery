@@ -1,0 +1,131 @@
+Minute,Override,Zone,Target,Level
+600,Auto,A12_Hall,P06 Cove diffuser,2.542
+600,Auto,A12_Hall,P06 Indoor garden,62.32
+600,Auto,A12_Hall,P06 Indoor garden.001,62.32
+600,Auto,A12_Hall,P06 Indoor garden.002,62.32
+600,Auto,A12_Hall,P06 End wash,26.24
+600,Auto,A12_1207,Frosted diffuser.001,4.0
+600,Auto,A12_1207,Ceiling light,21.0
+600,Auto,A12_1207,Ceiling light.001,21.0
+600,Auto,A12_1207,Ceiling light.002,21.0
+600,Auto,A12_1207,Ceiling light.003,21.0
+600,Auto,A12_1207,Warm diffuser,4.0
+600,Auto,A12_1207,Cove light,3.68
+600,Auto,A12_1207,Cove light.001,3.68
+600,Auto,A12_1207,Toe light,3.37
+600,Auto,A12_1207,Review,0.61
+600,Auto,A12_1207,Table light,27.0
+600,Auto,A12_1207,Monitor_Samples.002,0.56
+600,Auto,A12_Pantry,Frosted diffuser.002,4.0
+600,Auto,A12_Pantry,Ceiling light.004,34.0
+600,Auto,A12_Pantry,Ceiling light.005,34.0
+600,Auto,A12_Pantry,Task diffuser,8.0
+600,Auto,A12_Pantry,Undercabinet wash,11.0
+600,Auto,A12_Pantry,Status,2.0
+600,Auto,A12_1207,P06 Conference return,103.0
+600,Auto,A12_Pantry,P06 Pantry return,92.0
+600,Auto,A12_Hall,P06 Borrowed light,31.98
+1095,Auto,A12_Hall,P06 Cove diffuser,2.387
+1095,Auto,A12_Hall,P06 Indoor garden,58.52
+1095,Auto,A12_Hall,P06 Indoor garden.001,58.52
+1095,Auto,A12_Hall,P06 Indoor garden.002,58.52
+1095,Auto,A12_Hall,P06 End wash,24.64
+1095,Auto,A12_1207,Frosted diffuser.001,4.0
+1095,Auto,A12_1207,Ceiling light,21.0
+1095,Auto,A12_1207,Ceiling light.001,21.0
+1095,Auto,A12_1207,Ceiling light.002,21.0
+1095,Auto,A12_1207,Ceiling light.003,21.0
+1095,Auto,A12_1207,Warm diffuser,4.0
+1095,Auto,A12_1207,Cove light,3.68
+1095,Auto,A12_1207,Cove light.001,3.68
+1095,Auto,A12_1207,Toe light,3.37
+1095,Auto,A12_1207,Review,0.61
+1095,Auto,A12_1207,Table light,27.0
+1095,Auto,A12_1207,Monitor_Samples.002,0.56
+1095,Auto,A12_Pantry,Frosted diffuser.002,4.0
+1095,Auto,A12_Pantry,Ceiling light.004,34.0
+1095,Auto,A12_Pantry,Ceiling light.005,34.0
+1095,Auto,A12_Pantry,Task diffuser,8.0
+1095,Auto,A12_Pantry,Undercabinet wash,11.0
+1095,Auto,A12_Pantry,Status,2.0
+1095,Auto,A12_1207,P06 Conference return,103.0
+1095,Auto,A12_Pantry,P06 Pantry return,92.0
+1095,Auto,A12_Hall,P06 Borrowed light,30.03
+1290,Auto,A12_Hall,P06 Cove diffuser,2.232
+1290,Auto,A12_Hall,P06 Indoor garden,54.72
+1290,Auto,A12_Hall,P06 Indoor garden.001,54.72
+1290,Auto,A12_Hall,P06 Indoor garden.002,54.72
+1290,Auto,A12_Hall,P06 End wash,23.04
+1290,Auto,A12_1207,Frosted diffuser.001,0.0
+1290,Auto,A12_1207,Ceiling light,0.0
+1290,Auto,A12_1207,Ceiling light.001,0.0
+1290,Auto,A12_1207,Ceiling light.002,0.0
+1290,Auto,A12_1207,Ceiling light.003,0.0
+1290,Auto,A12_1207,Warm diffuser,0.0
+1290,Auto,A12_1207,Cove light,0.0
+1290,Auto,A12_1207,Cove light.001,0.0
+1290,Auto,A12_1207,Toe light,0.0
+1290,Auto,A12_1207,Review,0.0
+1290,Auto,A12_1207,Table light,0.0
+1290,Auto,A12_1207,Monitor_Samples.002,0.0
+1290,Auto,A12_Pantry,Frosted diffuser.002,4.0
+1290,Auto,A12_Pantry,Ceiling light.004,34.0
+1290,Auto,A12_Pantry,Ceiling light.005,34.0
+1290,Auto,A12_Pantry,Task diffuser,8.0
+1290,Auto,A12_Pantry,Undercabinet wash,11.0
+1290,Auto,A12_Pantry,Status,2.0
+1290,Auto,A12_1207,P06 Conference return,0.0
+1290,Auto,A12_Pantry,P06 Pantry return,92.0
+1290,Auto,A12_Hall,P06 Borrowed light,28.08
+600,A12_1207,A12_Hall,P06 Cove diffuser,2.542
+600,A12_1207,A12_Hall,P06 Indoor garden,62.32
+600,A12_1207,A12_Hall,P06 Indoor garden.001,62.32
+600,A12_1207,A12_Hall,P06 Indoor garden.002,62.32
+600,A12_1207,A12_Hall,P06 End wash,26.24
+600,A12_1207,A12_1207,Frosted diffuser.001,0.0
+600,A12_1207,A12_1207,Ceiling light,0.0
+600,A12_1207,A12_1207,Ceiling light.001,0.0
+600,A12_1207,A12_1207,Ceiling light.002,0.0
+600,A12_1207,A12_1207,Ceiling light.003,0.0
+600,A12_1207,A12_1207,Warm diffuser,0.0
+600,A12_1207,A12_1207,Cove light,0.0
+600,A12_1207,A12_1207,Cove light.001,0.0
+600,A12_1207,A12_1207,Toe light,0.0
+600,A12_1207,A12_1207,Review,0.0
+600,A12_1207,A12_1207,Table light,0.0
+600,A12_1207,A12_1207,Monitor_Samples.002,0.0
+600,A12_1207,A12_Pantry,Frosted diffuser.002,4.0
+600,A12_1207,A12_Pantry,Ceiling light.004,34.0
+600,A12_1207,A12_Pantry,Ceiling light.005,34.0
+600,A12_1207,A12_Pantry,Task diffuser,8.0
+600,A12_1207,A12_Pantry,Undercabinet wash,11.0
+600,A12_1207,A12_Pantry,Status,2.0
+600,A12_1207,A12_1207,P06 Conference return,0.0
+600,A12_1207,A12_Pantry,P06 Pantry return,92.0
+600,A12_1207,A12_Hall,P06 Borrowed light,31.98
+600,A12_Pantry,A12_Hall,P06 Cove diffuser,2.542
+600,A12_Pantry,A12_Hall,P06 Indoor garden,62.32
+600,A12_Pantry,A12_Hall,P06 Indoor garden.001,62.32
+600,A12_Pantry,A12_Hall,P06 Indoor garden.002,62.32
+600,A12_Pantry,A12_Hall,P06 End wash,26.24
+600,A12_Pantry,A12_1207,Frosted diffuser.001,4.0
+600,A12_Pantry,A12_1207,Ceiling light,21.0
+600,A12_Pantry,A12_1207,Ceiling light.001,21.0
+600,A12_Pantry,A12_1207,Ceiling light.002,21.0
+600,A12_Pantry,A12_1207,Ceiling light.003,21.0
+600,A12_Pantry,A12_1207,Warm diffuser,4.0
+600,A12_Pantry,A12_1207,Cove light,3.68
+600,A12_Pantry,A12_1207,Cove light.001,3.68
+600,A12_Pantry,A12_1207,Toe light,3.37
+600,A12_Pantry,A12_1207,Review,0.61
+600,A12_Pantry,A12_1207,Table light,27.0
+600,A12_Pantry,A12_1207,Monitor_Samples.002,0.56
+600,A12_Pantry,A12_Pantry,Frosted diffuser.002,0.0
+600,A12_Pantry,A12_Pantry,Ceiling light.004,0.0
+600,A12_Pantry,A12_Pantry,Ceiling light.005,0.0
+600,A12_Pantry,A12_Pantry,Task diffuser,0.0
+600,A12_Pantry,A12_Pantry,Undercabinet wash,0.0
+600,A12_Pantry,A12_Pantry,Status,0.0
+600,A12_Pantry,A12_1207,P06 Conference return,103.0
+600,A12_Pantry,A12_Pantry,P06 Pantry return,0.0
+600,A12_Pantry,A12_Hall,P06 Borrowed light,31.98

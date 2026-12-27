@@ -1,21 +1,23 @@
 # KingofDelivery 并行美术任务
 
+**[P06 · 新增 1207 与共享茶水间](../Park_06/README.md)**　[整合组的三项续作与 A、B 组复核](../Park_06/Next.md)。A 的 P1 两版源件通过，已派 OF_013。B 的 S03 与 C01 独立样板通过静态复核，已派 v03。C、D 继续第二轮。请先看各组任务卡顶部的更新。
+
 [P04 A 座与多租户标准层](../Park_04/README.md) · [P02 首层 036 路线](../Park_02/README.md) · [生产规范](../ProductionStandards.md) · [生产进度与验收记录](../Progress.md)
 
 **当前标准 [B01 · 双语物料与独立文字层](../Bilingual/README.md)**　默认交付中英双语样张，保留 N01 无字底板。各组共用 [文案表](../Bilingual/Strings.csv) 与 [测试数据](../Bilingual/Data.json)。请先看各组任务卡首段。
 
 [分层套件](../Bilingual/KOD_B01_kit.zip) · [双语实景与校对流程](../Bilingual/README.md) · [逐项排版记录](../Bilingual/Proof.csv)
 
-**2026-12-27 更新**　先看各组任务卡首段。A 按新门心检查 1206 和东廊，B 继续 S03 和 C01，C 调整 036 门内交接，D 增补东廊尽头转向。依据 [12F 平面](../Park_04/Floor/FloorB.png)、[门位](../Park_04/Floor/Tenants.json) 和 [首层试走](../Park_02/Route/Check.csv)。旧版 12F 仅留档，1208–1210 为试拼编号。
+**P04 接口**　先看各组任务卡首段。A 按新门心检查 1206 和东廊，B 继续 S03 和 C01，C 调整 036 门内交接，D 增补东廊尽头转向。依据 [12F 平面](../Park_04/Floor/FloorB.png)、[门位](../Park_04/Floor/Tenants.json) 和 [首层试走](../Park_02/Route/Check.csv)。旧版 12F 仅留档，1208–1210 为试拼编号。
 
-**昼夜变化**　共用[规范 1.4.1](../ProductionStandards.md) 和 [P05 分组示例](../Park_05/README.md)。A 保留公共区与各租户的灯光分组，B 区分店内与店招，D 将发光底板与文字层分开，C 的包装底色保留纸张本色。现有日景参考只用于校色和机位比对。暂不设定开关灯时间。
+**昼夜变化**　共用[规范 1.5](../ProductionStandards.md) 和 [P05 分组示例](../Park_05/README.md)。A 保留公共区与各租户的灯光分组，B 区分店内与店招，D 将发光底板与文字层分开，C 的包装底色保留纸张本色。现有日景参考只用于校色和机位比对。暂不设定开关灯时间。
 
 **目标**　先用一条短路线检验街铺取件、写字楼找路和到门交付这三种场景能否连起来。OF_002_v02 是视觉参考。它的样板单位为米，所有交接表统一写厘米。任务中的编号、店铺名及路线仅用于本次验证。
 
 |优先顺序|任务卡|适合的能力|当前交付内容|交付对象|进度与回执|
 |---|---|---|---|---|---|
-|1|[A_OF012](A_OF012/TASK.md)|建筑、金属、走廊照明|[走廊 P0 已交](../Park_01/Corridor/RETURN.md)，现续 P1 分叉导视及门扇检查|主场景整合|[查看回执](A_OF012/STATUS.md)|
-|2|[B_SH003](B_SH003/TASK.md)|商铺空间、玻璃、不锈钢|v02 双语店招、取餐牌和订单屏|主场景整合|[查看回执](B_SH003/STATUS.md)|
+|1|[A_OF012](A_OF012/TASK.md)|建筑、金属、走廊照明|[P1 已交](A_OF012/A_OF011_v01/RETURN.md)，现续 OF_013 闸机和候梯区|主场景整合|[查看回执](A_OF012/STATUS.md)|
+|2|[B_SH003](B_SH003/TASK.md)|商铺空间、玻璃、不锈钢|v03 试单 037 与 C01 可换货架、开闭对照|主场景整合|[查看回执](B_SH003/STATUS.md)|
 |3|[C_Delivery](C_Delivery/TASK.md)|近景道具、纸张、软包装|v02 双语包装、通用票底与轻量版|B 试放，主场景保管源件|[查看回执](C_Delivery/STATUS.md)|
 |4|[D_Signs](D_Signs/TASK.md)|图标、矢量、版式|v02 通用底板、双语门牌和状态图标|主场景组试贴 1205 和 1207|[查看回执](D_Signs/STATUS.md)|
 

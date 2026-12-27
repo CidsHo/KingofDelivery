@@ -1,0 +1,3 @@
+Frame,Kit,LocalX_m,LocalY_m,LocalZ_m,ParkX_m,ParkY_m,ParkZ_m,TopZ_m,FrontY_m,RimZ_0p1mm_in_m,AnchorToEdge_m,MinEdgeGap_m,MinXYreserve_m,Headroom_m,GroundedVertices,RoomTriangles,DressingTriangles,RoomHits,DressingHits,KitHits
+61,Bag+Ticket,2.0,1.812,0.75,-9.088,-33.45,47.55,0.75,1.636,0.745373,0.176,0.094871,0.028754,0.060298,152,25076,13928,0,0,0
+91,Tray+Cup+Cup2,2.0,1.812,0.75,-9.088,-33.45,47.55,0.75,1.636,0.745373,0.176,0.116,0.05,0.28455,167,25076,13928,0,0,0

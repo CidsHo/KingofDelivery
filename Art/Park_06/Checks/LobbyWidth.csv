@@ -1,0 +1,2377 @@
+﻿Y_cm,Left_cm,Right_cm,Width_cm,HalfWidthAtAxis_cm,L,R
+-15.0,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+-15.0,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+-13.75,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+-12.5,500.0,900.0,400.0,200.0,Pier base.001,Pier base.002
+-12.25,500.0,900.0,400.0,200.0,Pier base.001,Pier base.002
+-12.0,500.0,900.0,400.0,200.0,Pier base.001,Pier base.002
+-11.5,500.0,900.0,400.0,200.0,Pier base.001,Pier base.002
+-11.0,500.0,900.0,400.0,200.0,Column.001,Column.002
+-10.0,500.0,900.0,400.0,200.0,Column.001,Column.002
+-8.45,500.0,900.0,400.0,200.0,Column.001,Column.002
+-7.5,500.0,900.0,400.0,200.0,Column.001,Column.002
+-5.9,500.0,900.0,400.0,200.0,Column.001,Column.002
+-5.0,500.0,900.0,400.0,200.0,Column.001,Column.002
+-4.08,500.0,900.0,400.0,200.0,Column.001,Column.002
+-2.5,500.0,900.0,400.0,200.0,Column.001,Column.002
+-2.25,500.0,900.0,400.0,200.0,Column.001,Column.002
+-2.12,500.0,900.0,400.0,200.0,Column.001,Column.002
+-2.0,500.0,900.0,400.0,200.0,Column.001,Column.002
+-1.0,500.0,900.0,400.0,200.0,Column.001,Column.002
+0.0,500.0,900.0,400.0,200.0,Column.001,Column.002
+0.08,500.0,900.0,400.0,200.0,Column.001,Column.002
+0.15,500.0,900.0,400.0,200.0,Column.001,Column.002
+0.2,500.0,900.0,400.0,200.0,Column.001,Column.002
+0.25,500.0,900.0,400.0,200.0,Column.001,Column.002
+1.25,500.0,900.0,400.0,200.0,Column.001,Column.002
+2.25,500.0,900.0,400.0,200.0,Column.001,Column.002
+2.5,500.0,900.0,400.0,200.0,Column.001,Column.002
+2.63,500.0,900.0,400.0,200.0,Column.001,Column.002
+3.0,500.0,900.0,400.0,200.0,Column.001,Column.002
+3.25,500.0,900.0,400.0,200.0,Pier base.001,Pier base.002
+3.5,500.0,900.0,400.0,200.0,Pier base.001,Pier base.002
+4.55,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+5.0,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+5.6,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+5.85,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+6.1,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+7.15,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+7.5,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+8.2,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+9.25,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+10.0,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+10.3,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+10.35,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+10.4,496.65,903.35,406.7,203.35,Glass aluminium cap.001,Glass aluminium cap.002
+12.5,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+15.0,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+17.5,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+19.7,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+20.0,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+22.5,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+25.0,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+27.5,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+29.0,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+29.75,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+30.0,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+30.5,30.5,1369.5,1339.0,669.5,Column foot,Column foot.006
+32.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+35.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+37.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+40.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+42.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+45.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+47.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+50.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+52.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+55.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+57.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+60.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+62.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+65.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+67.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+70.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+72.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+75.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+77.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+80.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+82.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+85.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+87.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+90.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+92.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+95.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+97.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+100.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+102.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+105.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+107.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+110.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+112.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+114.06,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+115.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+117.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+120.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+122.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+125.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+127.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+130.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+132.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+135.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+137.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+140.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+142.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+145.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+147.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+150.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+152.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+155.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+157.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+160.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+162.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+165.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+167.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+170.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+172.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+175.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+177.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+180.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+182.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+185.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+187.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+190.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+192.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+195.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+197.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+197.62,94.65,1396.0,1301.35,605.35,Leaf.017,Toe kick.001
+197.68,94.65,1396.0,1301.35,605.35,Leaf.017,Toe kick.001
+197.75,94.65,1393.0,1298.35,605.35,Leaf.017,Vertical mullion.001
+198.69,94.65,1393.0,1298.35,605.35,Leaf.017,Vertical mullion.001
+199.63,109.74,1393.0,1283.26,590.26,Leaf.021,Vertical mullion.001
+199.69,109.74,1393.0,1283.26,590.26,Leaf.021,Vertical mullion.001
+199.75,109.74,1393.0,1283.26,590.26,Leaf.021,Vertical mullion.001
+199.8,109.74,1393.0,1283.26,590.26,Leaf.021,Vertical mullion.001
+199.85,109.74,1393.0,1283.26,590.26,Leaf.021,Vertical mullion.001
+199.97,109.74,1393.0,1283.26,590.26,Leaf.021,Vertical mullion.001
+200.0,109.74,1393.0,1283.26,590.26,Leaf.021,Vertical mullion.001
+200.09,132.07,1393.0,1260.93,567.93,Leaf.022,Vertical mullion.001
+200.12,132.07,1393.0,1260.93,567.93,Leaf.022,Vertical mullion.001
+200.15,132.07,1393.0,1260.93,567.93,Leaf.022,Vertical mullion.001
+200.2,132.07,1393.0,1260.93,567.93,Leaf.022,Vertical mullion.001
+200.25,132.07,1393.0,1260.93,567.93,Leaf.022,Vertical mullion.001
+201.25,132.07,1393.0,1260.93,567.93,Leaf.022,Vertical mullion.001
+202.25,132.07,1393.0,1260.93,567.93,Leaf.022,Vertical mullion.001
+202.47,132.07,1396.0,1263.93,567.93,Leaf.022,Toe kick.001
+202.5,132.07,1396.0,1263.93,567.93,Leaf.022,Toe kick.001
+202.7,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+203.7,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+204.7,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+204.89,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+205.0,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+205.09,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+205.7,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+206.31,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+207.46,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+207.5,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+208.6,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+209.27,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+209.94,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+210.0,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+212.28,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+212.5,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+214.62,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+215.0,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+217.02,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+217.5,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+219.42,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+220.0,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+220.11,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+220.81,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+221.38,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+221.96,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+222.32,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+222.5,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+222.68,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+223.04,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+223.41,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+225.0,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+225.84,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+227.5,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+228.26,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+228.92,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+229.59,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+230.0,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+230.55,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+231.51,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+232.44,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+232.5,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+233.37,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+233.42,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+233.47,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+233.57,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+233.67,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+233.92,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+234.17,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+234.25,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+234.34,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+234.74,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+235.0,132.07,1197.7,1065.63,497.7,Leaf.022,Garden base
+235.15,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+235.2,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+235.26,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+235.64,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+236.03,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+236.64,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+237.25,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+237.44,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+237.5,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+237.63,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+237.99,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+238.35,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+238.95,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+239.55,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+239.77,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+239.99,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+240.0,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+240.2,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+240.41,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+240.69,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+240.96,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+241.25,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+241.53,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+241.82,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+242.11,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+242.5,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+242.65,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+243.18,140.89,1197.7,1056.81,497.7,Leaf,Garden base
+243.33,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+243.47,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+243.51,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+243.55,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+243.68,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+243.82,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+244.65,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+245.0,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+245.49,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+245.5,131.99,1197.7,1065.71,497.7,Leaf.001,Garden base
+245.51,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+246.03,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+246.54,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+247.11,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+247.5,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+247.67,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+247.89,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+248.12,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+248.14,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+248.17,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+248.33,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+248.48,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+248.53,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+248.57,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+248.99,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+249.42,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+249.75,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+250.0,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+250.09,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+252.5,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+253.99,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+255.0,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+257.5,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+257.89,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+258.24,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+258.59,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+259.89,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+260.0,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+261.19,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+261.76,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+262.33,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+262.46,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+262.5,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+262.58,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+262.74,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+262.89,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+263.21,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+263.52,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+263.53,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+263.54,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+263.6,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+263.67,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+264.96,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+265.0,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+266.25,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+267.14,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+267.5,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+268.03,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+268.77,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+269.51,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+270.0,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+270.18,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+270.84,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+271.47,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+272.09,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+272.27,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+272.46,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+272.5,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+274.08,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+275.0,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+275.7,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+275.85,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+276.0,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+277.5,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+277.96,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+279.92,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+280.0,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+280.89,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+281.85,138.39,1197.7,1059.31,497.7,Leaf.003,Garden base
+282.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+285.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+287.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+290.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+292.19,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+292.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+295.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+297.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+300.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+302.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+302.53,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+305.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+307.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+310.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+312.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+312.96,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+315.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+317.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+320.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+322.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+323.4,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+325.0,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+325.35,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+327.3,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+327.5,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+328.3,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+329.3,4.0,1197.7,1193.7,497.7,Toe kick,Garden base
+330.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+332.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+335.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+337.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+338.45,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+340.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+342.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+345.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+347.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+347.6,365.9,1396.0,1030.1,334.1,Oak slat.072,Toe kick.001
+349.17,365.9,1396.0,1030.1,334.1,Oak slat.072,Toe kick.001
+350.0,365.9,1396.0,1030.1,334.1,Oak slat.072,Toe kick.001
+350.74,431.01,1396.0,964.99,268.99,Leaf cloud.028,Toe kick.001
+350.9,431.01,1396.0,964.99,268.99,Leaf cloud.028,Toe kick.001
+351.05,431.01,1396.0,964.99,268.99,Leaf cloud.028,Toe kick.001
+351.22,431.01,1396.0,964.99,268.99,Leaf cloud.028,Toe kick.001
+351.4,431.01,1396.0,964.99,268.99,Leaf cloud.028,Toe kick.001
+351.53,431.01,1396.0,964.99,268.99,Leaf cloud.028,Toe kick.001
+351.65,478.1,1396.0,917.9,221.9,Welcome line,Toe kick.001
+352.15,478.1,1396.0,917.9,221.9,Welcome line,Toe kick.001
+352.5,478.1,1396.0,917.9,221.9,Welcome line,Toe kick.001
+352.65,478.1,1396.0,917.9,221.9,Welcome line,Toe kick.001
+353.03,478.1,1396.0,917.9,221.9,Welcome line,Toe kick.001
+353.4,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+353.68,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+353.95,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+354.8,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+355.0,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+355.65,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+356.33,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+357.0,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+357.38,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+357.5,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+357.75,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+358.66,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+359.57,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+359.76,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+359.95,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+360.0,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+360.55,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+361.15,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+361.62,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+362.09,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+362.5,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+362.57,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+363.04,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+363.07,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+363.11,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+363.3,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+363.49,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+363.84,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+364.2,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+364.37,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+364.55,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+364.95,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+365.0,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+365.36,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+365.51,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+365.66,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+365.89,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+366.12,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+366.26,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+366.4,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+366.92,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+367.45,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+367.5,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+367.76,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+368.07,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+368.26,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+368.46,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+368.98,484.1,1396.0,911.9,215.9,Welcome countertop,Toe kick.001
+369.5,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+370.0,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+370.04,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+370.57,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+370.65,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+370.73,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+370.87,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+371.0,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+371.53,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+372.06,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+372.21,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+372.36,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+372.5,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+372.93,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+373.49,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+373.66,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+373.82,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+373.9,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+373.98,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+374.51,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+375.0,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+375.04,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+375.17,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+375.3,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+375.39,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+375.49,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+376.26,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+377.02,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+377.28,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+377.5,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+377.54,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+377.86,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+378.17,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+378.46,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+378.74,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+378.77,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+378.79,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+379.0,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+379.2,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+379.25,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+379.3,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+379.54,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+379.78,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+380.0,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+381.13,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+382.47,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+382.48,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+382.48,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+382.5,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+383.09,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+383.7,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+383.71,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+383.72,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+383.76,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+383.8,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+383.87,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+383.94,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+384.22,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+384.5,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+384.57,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+384.64,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+385.0,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+385.37,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+386.11,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+386.35,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+386.59,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+386.7,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+386.8,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+386.85,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+386.9,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+386.99,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+387.08,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+387.12,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+387.15,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+387.43,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+387.5,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+387.71,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+388.32,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+388.92,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+389.29,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+389.66,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+389.74,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+389.83,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+389.86,484.1,1369.5,885.4,215.9,Welcome countertop,Column foot.007
+389.9,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+390.0,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+390.23,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+390.55,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+390.94,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+391.34,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+391.34,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+391.35,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+391.62,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+391.88,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+391.91,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+391.94,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+391.98,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.01,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.01,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.01,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.11,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.2,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.28,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.36,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.5,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.6,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.85,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.89,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.92,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+392.97,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+393.02,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+393.05,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+393.08,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+393.19,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+393.3,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+393.61,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+393.92,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+394.05,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+394.19,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+394.61,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.0,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.04,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.07,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.1,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.17,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.23,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.45,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.68,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.81,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+395.95,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+396.42,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+396.89,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+397.24,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+397.5,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+397.58,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+397.67,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+397.75,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+398.43,484.1,1130.8,646.7,215.9,Welcome countertop,Side table.001
+399.1,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+399.24,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+399.38,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+399.57,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+399.75,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+399.8,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+399.85,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+399.9,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+399.95,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.05,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.15,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.2,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.25,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.49,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.74,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.81,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+400.88,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+401.44,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+401.99,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.05,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.12,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.12,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.13,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.15,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.18,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.21,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.25,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.33,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.41,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.7,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+402.99,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+403.21,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+403.44,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+403.71,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+403.98,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+404.92,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+405.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+405.86,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+407.07,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+407.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+408.27,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+408.47,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+408.66,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+408.75,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+408.84,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+408.99,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+409.13,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+409.53,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+409.92,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+410.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+410.93,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+411.94,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+412.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+412.57,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+413.2,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+413.31,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+413.42,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+413.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+413.59,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+413.72,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+413.86,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+414.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+414.14,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+414.27,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+414.39,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+414.53,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+414.67,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+415.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+415.31,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+415.95,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+416.88,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+417.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+417.82,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+418.21,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+418.6,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+418.97,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+419.35,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+419.44,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+419.52,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+419.63,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+419.73,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+419.73,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+419.73,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+420.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+420.96,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+422.18,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+422.29,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+422.4,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+422.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+422.52,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+422.63,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+423.22,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+423.8,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+423.9,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+424.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+424.23,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+424.46,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+424.67,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+424.87,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+425.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+425.19,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+425.51,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+425.63,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+425.76,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+426.24,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+426.72,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+427.18,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+427.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+427.65,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+427.83,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+428.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+428.39,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+428.79,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+428.89,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+429.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+429.75,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+430.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+430.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+431.62,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+432.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+432.75,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+434.8,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+435.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+436.85,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+436.99,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+437.13,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+437.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+440.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+442.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+445.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+446.32,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+447.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+450.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+452.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+455.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+455.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+455.87,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+456.24,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+456.69,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+457.13,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+457.33,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+457.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+457.54,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+458.27,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+459.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+459.78,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+460.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+460.55,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+461.58,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+462.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+462.6,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+465.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+465.73,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+467.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+468.85,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+470.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+470.12,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+471.4,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+472.2,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+472.5,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+473.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+473.3,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+473.61,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+475.0,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+475.1,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+476.6,484.1,1051.2,567.1,215.9,Welcome countertop,Side table
+477.5,351.2,1051.2,700.0,348.8,Reception console,Side table
+480.0,351.2,1051.2,700.0,348.8,Reception console,Side table
+481.95,351.2,1051.2,700.0,348.8,Reception console,Side table
+482.5,351.2,1051.2,700.0,348.8,Reception console,Side table
+485.0,351.2,1051.2,700.0,348.8,Reception console,Side table
+487.3,351.2,1051.2,700.0,348.8,Reception console,Side table
+487.5,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+490.0,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+492.5,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+495.0,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+496.85,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+497.5,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+500.0,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+502.5,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+505.0,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+506.39,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+507.5,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+510.0,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+510.32,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+512.5,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+514.25,351.2,1396.0,1044.8,348.8,Reception console,Toe kick.001
+515.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+515.18,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+516.1,169.89,1396.0,1226.11,530.11,Castor.003,Toe kick.001
+516.33,169.89,1396.0,1226.11,530.11,Castor.003,Toe kick.001
+516.55,169.89,1396.0,1226.11,530.11,Castor.003,Toe kick.001
+517.22,169.89,1396.0,1226.11,530.11,Castor.003,Toe kick.001
+517.5,169.89,1396.0,1226.11,530.11,Castor.003,Toe kick.001
+517.89,175.26,1396.0,1220.74,524.74,Cast leg.001,Toe kick.001
+518.8,175.26,1396.0,1220.74,524.74,Cast leg.001,Toe kick.001
+519.7,266.42,1396.0,1129.58,433.58,Castor.013,Toe kick.001
+519.74,266.42,1396.0,1129.58,433.58,Castor.013,Toe kick.001
+519.78,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+520.0,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+520.31,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+520.85,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+521.31,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+521.77,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+522.02,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+522.28,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+522.42,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+522.5,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+522.56,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+522.65,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+522.75,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+522.88,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+523.01,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+523.6,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+524.18,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+524.46,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+524.74,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+525.0,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+525.36,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+525.99,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+526.56,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+527.13,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+527.5,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+527.91,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+528.68,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+529.4,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+530.0,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+530.12,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+530.52,308.1,1396.0,1087.9,391.9,Seat.001,Toe kick.001
+530.92,311.78,1396.0,1084.22,388.22,Arm pad.002,Toe kick.001
+531.07,311.78,1396.0,1084.22,388.22,Arm pad.002,Toe kick.001
+531.23,311.78,1396.0,1084.22,388.22,Arm pad.002,Toe kick.001
+531.72,311.78,1396.0,1084.22,388.22,Arm pad.002,Toe kick.001
+532.2,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+532.5,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+532.55,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+532.91,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+533.02,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+533.14,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+533.75,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+534.37,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+534.38,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+534.4,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+535.0,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+535.18,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+535.96,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+536.5,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+537.05,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+537.46,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+537.5,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+537.87,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+538.08,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+538.29,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+538.8,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+539.31,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+539.73,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+540.0,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+540.15,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+540.53,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+540.92,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+541.89,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+542.5,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+542.87,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+543.02,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+543.18,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+543.22,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+543.26,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+543.5,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+543.75,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+543.79,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+543.83,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+544.04,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+544.26,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+544.26,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+544.27,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+544.3,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+544.33,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+544.64,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+544.95,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+545.0,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+545.31,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+545.67,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+545.68,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+545.7,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+545.86,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+546.03,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+546.07,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+546.11,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+546.28,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+546.45,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+546.64,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+546.82,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+546.98,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.13,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.24,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.35,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.46,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.5,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.57,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.75,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.92,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.96,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+547.99,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+548.17,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+548.35,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+548.39,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+548.43,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+548.59,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+548.74,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+548.87,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.01,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.16,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.3,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.51,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.71,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.72,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.73,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.76,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.78,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+549.94,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.0,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.1,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.14,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.18,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.19,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.19,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.31,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.43,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.55,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.67,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.78,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.88,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.88,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.88,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+550.99,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.09,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.1,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.11,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.16,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.21,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.29,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.36,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.37,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.38,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.43,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.48,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.58,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.69,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+551.94,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.18,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.3,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.43,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.44,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.45,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.5,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.55,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.65,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+552.91,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+553.17,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+553.57,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+553.97,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+554.15,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+554.33,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+554.38,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+554.43,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+554.86,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+555.0,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+555.29,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+555.51,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+555.73,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+555.85,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+555.96,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.07,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.17,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.21,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.25,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.41,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.57,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.65,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.74,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.74,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.74,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.78,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.82,311.78,950.95,639.17,250.95,Arm pad.002,Cushion
+556.85,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+556.87,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+557.0,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+557.14,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+557.42,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+557.5,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+557.7,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+558.25,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+558.79,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+558.86,309.46,950.95,641.49,250.95,Cast leg.008,Cushion
+558.93,311.54,950.95,639.41,250.95,Castor.016,Cushion
+559.03,311.54,950.95,639.41,250.95,Castor.016,Cushion
+559.13,311.54,950.95,639.41,250.95,Castor.016,Cushion
+559.38,311.54,950.95,639.41,250.95,Castor.016,Cushion
+559.63,311.54,950.95,639.41,250.95,Castor.016,Cushion
+559.74,311.54,950.95,639.41,250.95,Castor.016,Cushion
+559.85,311.54,950.95,639.41,250.95,Castor.016,Cushion
+559.85,311.54,950.95,639.41,250.95,Castor.016,Cushion
+559.85,311.54,950.95,639.41,250.95,Castor.016,Cushion
+560.0,311.54,950.95,639.41,250.95,Castor.016,Cushion
+560.05,311.54,950.95,639.41,250.95,Castor.016,Cushion
+560.25,311.54,950.95,639.41,250.95,Castor.016,Cushion
+560.6,311.54,950.95,639.41,250.95,Castor.016,Cushion
+560.96,311.54,950.95,639.41,250.95,Castor.016,Cushion
+562.02,311.54,950.95,639.41,250.95,Castor.016,Cushion
+562.5,311.54,950.95,639.41,250.95,Castor.016,Cushion
+563.08,311.54,950.95,639.41,250.95,Castor.016,Cushion
+563.33,310.69,950.95,640.26,250.95,Castor.017,Cushion
+563.59,310.69,950.95,640.26,250.95,Castor.017,Cushion
+564.35,310.69,950.95,640.26,250.95,Castor.017,Cushion
+565.0,310.69,950.95,640.26,250.95,Castor.017,Cushion
+565.11,310.69,950.95,640.26,250.95,Castor.017,Cushion
+565.37,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+565.63,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+565.74,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+565.86,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+566.31,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+566.77,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+567.03,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+567.29,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+567.5,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+568.11,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+568.92,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+569.0,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+569.08,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+569.62,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+570.0,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+570.16,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+571.2,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+572.24,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+572.42,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+572.5,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+572.59,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+572.67,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+572.75,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+572.81,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+572.87,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+573.49,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+574.11,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+574.3,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+574.5,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+574.6,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+574.7,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+575.0,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+575.03,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+575.36,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+575.48,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+575.6,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+575.81,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+576.02,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+576.88,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+577.5,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+577.74,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+577.83,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+577.92,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+578.17,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+578.42,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+578.44,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+578.46,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+578.88,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+579.31,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+579.4,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+579.48,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+579.72,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+579.95,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+580.0,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+580.54,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+581.13,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+581.58,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+582.03,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+582.36,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+582.5,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+582.69,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+583.38,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+584.07,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+584.16,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+584.25,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+584.9,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+585.0,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+585.55,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+586.53,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+587.5,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+587.51,308.1,950.95,642.85,250.95,Backrest.001,Cushion
+589.9,4.0,950.95,946.95,250.95,Toe kick,Cushion
+590.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+592.3,4.0,950.95,946.95,250.95,Toe kick,Cushion
+592.5,4.0,950.95,946.95,250.95,Toe kick,Cushion
+595.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+595.02,4.0,950.95,946.95,250.95,Toe kick,Cushion
+597.5,4.0,950.95,946.95,250.95,Toe kick,Cushion
+597.75,4.0,950.95,946.95,250.95,Toe kick,Cushion
+598.75,4.0,950.95,946.95,250.95,Toe kick,Cushion
+599.75,4.0,950.95,946.95,250.95,Toe kick,Cushion
+599.8,4.0,950.95,946.95,250.95,Toe kick,Cushion
+599.85,4.0,950.95,946.95,250.95,Toe kick,Cushion
+600.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+600.15,4.0,950.95,946.95,250.95,Toe kick,Cushion
+600.2,4.0,950.95,946.95,250.95,Toe kick,Cushion
+600.25,4.0,950.95,946.95,250.95,Toe kick,Cushion
+601.22,4.0,950.95,946.95,250.95,Toe kick,Cushion
+602.2,4.0,950.95,946.95,250.95,Toe kick,Cushion
+602.22,4.0,950.95,946.95,250.95,Toe kick,Cushion
+602.25,4.0,950.95,946.95,250.95,Toe kick,Cushion
+602.5,4.0,950.95,946.95,250.95,Toe kick,Cushion
+604.12,4.0,950.95,946.95,250.95,Toe kick,Cushion
+605.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+606.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+607.5,4.0,950.95,946.95,250.95,Toe kick,Cushion
+609.45,4.0,950.95,946.95,250.95,Toe kick,Cushion
+610.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+612.5,4.0,950.95,946.95,250.95,Toe kick,Cushion
+612.9,4.0,950.95,946.95,250.95,Toe kick,Cushion
+614.03,4.0,950.95,946.95,250.95,Toe kick,Cushion
+615.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+615.15,4.0,950.95,946.95,250.95,Toe kick,Cushion
+616.48,4.0,950.95,946.95,250.95,Toe kick,Cushion
+617.5,4.0,950.95,946.95,250.95,Toe kick,Cushion
+617.8,4.0,950.95,946.95,250.95,Toe kick,Cushion
+618.9,4.0,950.95,946.95,250.95,Toe kick,Cushion
+620.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+620.0,4.0,950.95,946.95,250.95,Toe kick,Cushion
+622.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+625.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+627.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+630.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+632.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+635.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+637.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+640.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+642.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+645.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+647.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+650.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+652.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+655.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+656.63,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+657.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+660.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+662.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+665.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+667.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+670.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+672.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+675.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+677.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+680.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+682.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+685.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+687.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+690.0,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+692.5,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+693.26,320.99,1396.0,1075.01,379.01,Relief line.021,Toe kick.001
+693.6,320.99,1396.0,1075.01,379.01,Relief line.021,Toe kick.001
+693.94,320.99,1396.0,1075.01,379.01,Relief line.021,Toe kick.001
+693.95,4.0,1396.0,1392.0,696.0,Toe kick,Toe kick.001
+693.95,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+694.08,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+694.2,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+695.0,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+695.9,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+697.5,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+697.6,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+697.8,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+698.0,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+698.43,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+698.85,392.1,1396.0,1003.9,307.9,Timepiece,Toe kick.001
+700.0,327.3,1396.0,1068.7,372.7,Picture trim,Toe kick.001
+700.03,327.3,1396.0,1068.7,372.7,Picture trim,Toe kick.001
+701.2,392.3,1396.0,1003.7,307.7,Join.018,Toe kick.001
+702.5,392.3,1396.0,1003.7,307.7,Join.018,Toe kick.001
+702.52,392.3,1396.0,1003.7,307.7,Join.018,Toe kick.001
+703.85,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+703.92,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+704.0,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+704.4,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+704.8,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+705.0,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+707.5,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+710.0,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+710.45,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+712.5,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+715.0,414.65,1396.0,981.35,285.35,Tenant backdrop,Toe kick.001
+716.1,618.9,781.1,162.19,81.1,Direction glow.005,Direction glow.008
+716.23,618.9,781.1,162.19,81.1,Direction glow.005,Direction glow.008
+716.35,621.15,778.85,157.7,78.85,Indicator.002,Indicator.004
+716.42,621.15,778.85,157.7,78.85,Indicator.002,Indicator.004
+716.5,621.15,778.85,157.7,78.85,Indicator.002,Indicator.004
+717.0,621.15,778.85,157.7,78.85,Indicator.002,Indicator.004
+717.5,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+717.5,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+717.78,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+718.05,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+718.15,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+718.25,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+718.55,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+718.85,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+719.15,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+719.45,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+719.95,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+720.0,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+720.45,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+722.5,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+724.68,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+725.0,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+727.5,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+728.9,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+730.0,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+730.23,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+731.55,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+732.5,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+733.0,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+734.45,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+735.0,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+737.5,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+737.67,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+740.0,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+740.88,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+742.5,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+745.0,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+746.2,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+747.5,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+750.0,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+751.52,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+752.5,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+752.51,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+753.5,628.25,773.7,145.45,71.75,Warm glass rim.003,Turnstile.012
+755.0,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+755.73,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+757.5,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+757.95,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+760.0,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+762.5,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+763.72,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+765.0,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+767.5,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+769.5,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+770.0,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+770.25,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+771.0,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+772.08,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+772.5,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+773.15,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+773.35,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+773.55,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+773.83,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+774.1,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+774.18,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+774.25,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+774.78,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+775.0,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+775.3,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+775.45,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+775.6,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+775.65,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+775.7,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+775.73,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+775.75,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+776.13,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+776.5,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+776.6,627.9,773.7,145.8,72.1,Retracted glass.003,Turnstile.012
+776.7,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+777.5,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+778.33,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+779.95,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+779.98,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+780.0,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+780.0,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+780.03,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+780.05,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+781.68,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+782.5,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+783.3,628.2,771.8,143.6,71.8,Swing pivot.003,Swing pivot.004
+783.4,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+783.5,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+783.88,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+784.25,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+784.33,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+784.4,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+784.55,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+784.7,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+785.0,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+787.5,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+790.0,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+791.23,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+792.5,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+795.0,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+797.5,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+797.75,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+798.75,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+799.75,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+799.8,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+799.85,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+800.0,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+800.15,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+800.2,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+800.25,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+801.15,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+802.05,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+802.15,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+802.25,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+802.5,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+804.37,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+805.0,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+806.5,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+807.49,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+807.5,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+808.48,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+810.0,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+812.5,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+813.8,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+815.0,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+817.5,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+819.12,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+820.0,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+822.33,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+822.5,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+825.0,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+825.55,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+827.27,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+827.5,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+829.0,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+829.75,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+830.0,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+830.5,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+830.8,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+831.1,626.3,771.75,145.45,71.75,Turnstile.007,Warm glass rim.004
+832.5,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+835.0,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+835.33,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+837.5,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+839.55,626.3,772.1,145.8,72.1,Turnstile.007,Retracted glass.004
+839.65,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+839.74,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+840.0,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+840.15,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+840.55,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+840.85,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+841.15,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+841.45,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+841.75,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+841.85,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+841.95,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+841.96,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+841.96,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+842.23,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+842.5,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+842.5,626.3,773.7,147.4,73.7,Turnstile.007,Turnstile.012
+843.0,621.15,778.85,157.7,78.85,Indicator.003,Indicator.005
+843.5,621.15,778.85,157.7,78.85,Indicator.003,Indicator.005
+843.58,621.15,778.85,157.7,78.85,Indicator.003,Indicator.005
+843.65,621.15,778.85,157.7,78.85,Indicator.003,Indicator.005
+843.78,618.9,781.1,162.19,81.1,Direction glow.007,Direction glow.010
+843.9,618.9,781.1,162.19,81.1,Direction glow.007,Direction glow.010
+845.0,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+846.96,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+847.5,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+850.0,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+850.01,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+852.5,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+853.54,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+855.0,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+857.07,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+857.5,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+859.38,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+860.0,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+861.68,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+862.5,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+865.0,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+867.5,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+867.89,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+870.0,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+872.5,412.81,1396.0,983.19,287.19,Leaf.047,Toe kick.001
+874.09,416.92,1396.0,979.08,283.08,Leaf.048,Toe kick.001
+874.79,416.92,1396.0,979.08,283.08,Leaf.048,Toe kick.001
+875.0,416.92,1396.0,979.08,283.08,Leaf.048,Toe kick.001
+875.49,432.53,1396.0,963.47,267.47,Leaf.049,Toe kick.001
+876.8,432.53,1396.0,963.47,267.47,Leaf.049,Toe kick.001
+877.5,432.53,1396.0,963.47,267.47,Leaf.049,Toe kick.001
+878.11,432.53,1014.1,581.57,267.47,Leaf.049,Leaf.073
+878.64,432.53,1014.1,581.57,267.47,Leaf.049,Leaf.073
+879.17,432.53,1014.1,581.57,267.47,Leaf.049,Leaf.073
+879.89,432.53,1014.1,581.57,267.47,Leaf.049,Leaf.073
+880.0,432.53,1014.1,581.57,267.47,Leaf.049,Leaf.073
+880.62,432.53,1014.1,581.57,267.47,Leaf.049,Leaf.073
+881.73,432.53,1014.1,581.57,267.47,Leaf.049,Leaf.073
+882.5,432.53,1014.1,581.57,267.47,Leaf.049,Leaf.073
+882.85,432.53,983.38,550.84,267.47,Leaf.049,Leaf.069
+883.28,432.53,983.38,550.84,267.47,Leaf.049,Leaf.069
+883.72,432.53,983.38,550.84,267.47,Leaf.049,Leaf.069
+883.98,432.53,983.38,550.84,267.47,Leaf.049,Leaf.069
+884.25,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+884.5,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+884.75,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+885.0,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+885.48,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+886.21,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+886.36,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+886.51,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+887.5,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+888.82,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+890.0,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+891.14,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+891.95,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+892.5,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+892.76,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+893.25,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+893.74,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+893.76,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+893.79,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+893.92,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+894.05,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+894.16,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+894.27,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+894.28,442.18,983.38,541.19,257.82,Leaf.051,Leaf.069
+894.28,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+894.78,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+895.0,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+895.27,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+896.01,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+896.76,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+897.43,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+897.5,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+898.1,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+898.35,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+898.6,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+898.74,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+898.88,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+899.03,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+899.18,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+899.27,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+899.36,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+899.5,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+899.64,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+899.89,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+900.0,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+900.13,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+900.32,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+900.52,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+900.61,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+900.7,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+900.77,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+900.85,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+901.22,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+901.58,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+902.04,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+902.49,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+902.5,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+902.6,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+902.71,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+902.91,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+903.11,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+904.53,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+905.0,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+905.95,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+906.32,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+906.7,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+906.81,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+906.92,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+907.1,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+907.29,449.63,983.38,533.75,250.37,Leaf.026,Leaf.069
+907.5,442.33,983.38,541.04,257.67,Leaf.027,Leaf.069
+907.68,442.33,983.38,541.04,257.67,Leaf.027,Leaf.069
+908.07,442.33,983.38,541.04,257.67,Leaf.027,Leaf.069
+908.16,442.33,983.38,541.04,257.67,Leaf.027,Leaf.069
+908.25,442.33,983.38,541.04,257.67,Leaf.027,Leaf.069
+908.39,442.33,983.38,541.04,257.67,Leaf.027,Leaf.069
+908.53,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+908.88,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+909.23,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+909.24,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+909.26,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+909.37,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+909.47,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+909.49,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+909.51,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+910.0,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+911.04,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+912.5,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+912.58,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+912.89,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+913.2,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+913.47,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+913.74,442.33,954.06,511.73,254.06,Leaf.027,Leaf.067
+914.2,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+914.66,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+915.0,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+915.93,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+917.2,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+917.5,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+918.03,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+918.85,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+918.89,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+918.94,426.43,954.06,527.63,254.06,Leaf.028,Leaf.067
+919.17,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+919.4,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+920.0,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+920.78,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+922.16,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+922.47,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+922.5,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+922.78,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+922.86,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+922.93,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+923.58,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+924.23,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+925.0,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+925.34,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+926.44,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+927.2,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+927.5,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+927.96,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.06,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.16,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.2,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.25,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.27,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.28,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.39,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.5,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.59,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.67,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+928.85,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+929.03,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+929.15,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+929.27,425.97,954.06,528.09,254.06,Leaf.029,Leaf.067
+929.75,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+930.0,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+930.24,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+930.42,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+930.6,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+930.89,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+931.18,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+931.47,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+931.76,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+932.5,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+932.54,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+933.32,399.97,954.06,554.09,254.06,Leaf.033,Leaf.067
+933.48,399.97,961.03,561.07,261.03,Leaf.033,Leaf.065
+933.65,399.97,961.03,561.07,261.03,Leaf.033,Leaf.065
+934.32,399.97,961.03,561.07,261.03,Leaf.033,Leaf.065
+935.0,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+935.0,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+935.51,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.02,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.05,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.09,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.11,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.14,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.24,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.34,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.43,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+936.51,399.97,951.09,551.13,251.09,Leaf.033,Leaf.064
+937.39,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+937.5,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+938.28,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+938.48,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+938.67,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+938.72,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+938.76,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+938.86,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+938.97,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+939.0,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+939.03,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+939.13,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+939.23,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+940.0,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+940.12,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+941.02,396.68,951.09,554.41,251.09,Leaf.034,Leaf.064
+941.51,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+942.01,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+942.09,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+942.17,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+942.5,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+942.74,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+943.31,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+943.35,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+943.38,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+943.55,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+943.72,392.0,951.09,559.09,251.09,Leaf.035,Leaf.064
+943.81,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+943.89,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+943.94,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+943.99,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+944.7,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+945.0,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+945.4,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+946.2,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+947.0,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+947.5,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+948.64,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+950.0,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+950.28,4.0,951.09,947.09,251.09,Toe kick,Leaf.064
+952.5,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+952.65,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+955.0,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+955.01,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+956.17,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+957.34,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+957.5,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+958.07,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+958.8,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+959.73,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+960.0,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+960.65,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+961.36,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+962.08,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+962.5,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+963.29,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+964.51,4.0,969.52,965.52,269.52,Toe kick,Leaf.063
+965.0,4.0,985.22,981.22,285.22,Toe kick,Leaf.061
+967.01,4.0,985.22,981.22,285.22,Toe kick,Leaf.061
+967.5,4.0,985.22,981.22,285.22,Toe kick,Leaf.061
+969.5,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+970.0,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+970.25,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+971.0,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+972.0,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+972.5,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+972.99,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+973.35,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+973.71,30.5,985.22,954.72,285.22,Column foot.003,Leaf.061
+975.0,30.5,993.32,962.82,293.32,Column foot.003,Leaf.060
+975.85,30.5,993.32,962.82,293.32,Column foot.003,Leaf.060
+977.5,30.5,993.32,962.82,293.32,Column foot.003,Leaf.060
+978.0,30.5,993.32,962.82,293.32,Column foot.003,Leaf.060
+978.33,30.5,993.32,962.82,293.32,Column foot.003,Leaf.060
+978.66,30.5,993.32,962.82,293.32,Column foot.003,Leaf.060
+978.71,30.5,1008.49,977.99,308.49,Column foot.003,Leaf.058
+978.75,79.0,1008.49,929.49,308.49,Quiet niche,Leaf.058
+979.44,79.0,1008.49,929.49,308.49,Quiet niche,Leaf.058
+980.0,79.0,1008.49,929.49,308.49,Quiet niche,Leaf.058
+980.13,79.0,1008.49,929.49,308.49,Quiet niche,Leaf.058
+981.14,79.0,1013.09,934.09,313.09,Quiet niche,Leaf.057
+982.15,408.15,991.85,583.7,291.85,Sconce,Sconce.001
+982.5,408.15,991.85,583.7,291.85,Sconce,Sconce.001
+983.9,408.15,991.85,583.7,291.85,Sconce,Sconce.001
+985.0,408.15,991.85,583.7,291.85,Sconce,Sconce.001
+985.65,408.15,991.85,583.7,291.85,Sconce,Sconce.001
+986.85,408.15,991.85,583.7,291.85,Sconce,Sconce.001
+987.5,408.15,991.85,583.7,291.85,Sconce,Sconce.001
+988.05,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+988.06,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+988.06,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+988.48,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+988.9,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+989.13,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+989.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+989.6,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+989.85,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+990.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+992.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+994.25,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+995.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+997.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+998.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+999.2,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+999.75,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+999.8,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+999.85,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1000.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1000.05,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1000.25,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1001.3,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1002.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1002.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1005.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1007.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1007.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1010.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1011.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1012.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1013.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1015.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1015.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1017.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1020.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1020.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1022.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1024.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1025.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1026.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1027.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1028.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1028.68,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1029.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1029.75,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1030.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1030.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1032.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1034.08,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1035.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1037.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1037.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1039.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1040.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1041.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1042.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1045.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1046.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1047.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1050.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1050.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1052.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1052.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1054.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1055.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1057.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1059.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1060.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1062.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1063.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1065.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1065.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1067.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1067.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1070.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1072.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1072.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1075.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1076.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1077.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1078.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1080.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1080.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1082.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1085.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1085.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1087.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1089.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1090.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1091.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1092.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1093.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1095.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1097.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1098.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1100.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1102.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1102.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1104.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1105.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1106.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1107.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1110.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1111.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1112.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1115.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1115.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1116.97,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1117.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1118.3,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1118.83,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1119.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1119.93,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1120.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1120.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1121.82,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1122.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1123.15,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1125.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1125.9,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1127.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1128.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1130.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1130.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1132.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1132.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1135.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1137.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1137.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1140.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1141.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1142.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1143.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1145.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1145.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1147.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1148.3,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1150.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1151.25,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1151.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1151.75,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1152.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1155.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1155.2,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1157.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1158.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1160.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1160.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1162.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1162.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1165.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1165.92,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1167.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1169.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1170.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1170.25,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1171.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1171.32,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1171.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1172.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1173.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1175.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1175.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1176.68,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1177.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1178.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1180.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1181.33,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1182.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1184.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1185.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1186.27,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1187.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1187.9,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1188.12,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1188.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1190.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1190.02,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1191.7,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1192.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1194.67,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1195.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1197.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1197.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1198.12,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1198.6,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1199.18,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1199.75,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1200.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1200.25,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1200.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1200.45,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1200.9,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1201.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1202.23,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1202.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1203.1,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1204.2,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1205.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1205.3,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1207.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1207.98,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1210.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1210.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1212.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1214.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1215.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1217.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1219.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1220.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1222.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1223.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1225.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1225.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1227.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1227.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1228.18,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1229.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1229.75,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1230.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1230.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1232.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1233.58,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1235.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1236.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1237.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1238.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1240.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1240.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1242.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1245.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1245.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1247.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1249.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1250.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1251.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1252.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1253.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1255.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1257.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1258.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1260.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1262.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1262.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1264.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1265.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1266.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1267.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1270.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1271.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1272.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1275.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1275.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1277.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1277.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1279.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1280.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1282.02,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1282.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1284.7,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1285.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1285.7,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1286.7,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1287.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1287.67,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1288.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1288.96,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1289.27,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1289.93,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1290.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1290.6,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1291.47,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1292.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1292.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1292.67,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1293.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1294.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1295.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1295.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1296.54,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1297.5,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1298.09,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1298.49,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1298.9,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1300.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1300.1,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1301.3,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1301.48,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1301.65,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1302.0,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1302.35,409.7,990.3,580.6,290.3,Recess trim,Recess trim.001
+1302.5,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1303.85,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1305.0,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1305.35,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1305.96,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1306.58,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1307.5,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1310.0,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1310.61,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1312.5,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1314.65,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1315.0,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1315.08,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1315.51,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1316.02,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1316.52,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1317.44,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1317.5,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1318.35,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1319.76,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1320.0,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1321.17,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1321.78,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1322.38,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1322.43,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1322.48,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1322.5,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1322.62,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1322.75,286.3,1093.77,807.47,393.77,Garden base.001,Leaf cloud.308
+1323.5,286.3,1093.77,807.47,393.77,Garden base.001,Leaf cloud.308
+1324.25,286.3,1093.77,807.47,393.77,Garden base.001,Leaf cloud.308
+1324.4,286.3,1093.77,807.47,393.77,Garden base.001,Leaf cloud.308
+1324.55,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1324.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1324.75,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1325.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1325.8,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1326.86,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1327.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1329.24,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1330.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1331.63,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1331.64,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1331.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1332.26,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1332.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1332.86,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1333.37,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1333.89,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1334.62,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1335.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1335.35,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1336.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1336.66,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1337.15,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1337.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1337.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1337.86,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1338.07,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1339.34,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1340.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1340.61,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1342.19,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1342.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1343.76,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1343.96,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1344.15,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1344.4,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1344.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1344.66,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1344.68,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1344.76,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1344.85,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1345.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1345.27,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1345.68,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1345.81,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1345.94,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1346.26,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1346.58,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1346.59,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1346.61,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1347.39,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1347.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1348.17,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1348.26,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1348.35,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1348.88,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1349.41,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1350.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1350.51,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1351.62,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1351.66,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1351.7,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1352.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1352.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1353.61,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1353.75,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1353.89,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1354.18,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1354.47,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1355.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1355.51,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1356.54,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1357.09,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1357.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1357.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1358.75,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1359.86,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1359.94,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1360.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1360.03,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1360.69,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1361.35,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1361.73,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1362.1,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1362.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1363.77,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1365.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1365.44,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1366.58,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1367.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1367.72,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1368.24,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1368.76,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1369.71,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1370.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1370.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1370.87,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1371.1,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1372.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1372.72,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1374.35,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1375.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1375.68,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1377.01,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1377.18,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1377.34,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1377.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1378.52,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1379.69,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1380.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1381.67,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1382.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1383.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1384.66,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1385.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1385.66,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1386.51,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1387.35,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1387.38,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1387.42,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1387.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1390.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1391.4,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1392.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1395.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1395.37,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1396.01,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1396.65,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1397.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1398.2,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1399.75,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1400.0,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1400.25,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1400.3,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1400.35,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1401.89,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1402.5,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1403.44,286.3,1089.28,802.98,389.28,Garden base.001,Leaf cloud.306
+1403.59,286.3,1091.86,805.56,391.86,Garden base.001,Leaf cloud.309
+1403.74,286.3,1091.86,805.56,391.86,Garden base.001,Leaf cloud.309
+1403.86,286.3,1091.86,805.56,391.86,Garden base.001,Leaf cloud.309
+1403.98,286.3,1091.86,805.56,391.86,Garden base.001,Leaf cloud.309
+1404.18,286.3,1091.86,805.56,391.86,Garden base.001,Leaf cloud.309
+1404.39,286.3,1091.86,805.56,391.86,Garden base.001,Leaf cloud.309
+1404.89,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1405.0,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1405.4,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1406.7,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1407.5,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1408.01,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1408.65,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1409.3,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1409.47,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1409.65,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1409.79,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1409.92,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1410.0,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1410.3,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1410.68,286.3,1097.36,811.06,397.36,Garden base.001,Leaf cloud.307
+1410.99,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1411.3,286.3,1117.7,831.4,413.7,Garden base.001,Garden base.002
+1412.33,83.05,1117.7,1034.65,417.7,Acoustic batten.032,Garden base.002
+1412.5,83.05,1117.7,1034.65,417.7,Acoustic batten.032,Garden base.002
+1413.35,83.05,1117.7,1034.65,417.7,Acoustic batten.032,Garden base.002
+1413.53,79.0,1117.7,1038.7,417.7,Quiet niche.002,Garden base.002
+1413.7,79.0,1117.7,1038.7,417.7,Quiet niche.002,Garden base.002
+1415.0,79.0,1117.7,1038.7,417.7,Quiet niche.002,Garden base.002
+1415.65,79.0,1117.7,1038.7,417.7,Quiet niche.002,Garden base.002
+1417.5,79.0,1117.7,1038.7,417.7,Quiet niche.002,Garden base.002
+1417.6,79.0,1117.7,1038.7,417.7,Quiet niche.002,Garden base.002
+1418.6,79.0,1117.7,1038.7,417.7,Quiet niche.002,Garden base.002
+1419.6,79.0,1117.7,1038.7,417.7,Quiet niche.002,Garden base.002
+1420.0,79.0,1321.0,1242.0,621.0,Quiet niche.002,Quiet niche.005
+1421.12,79.0,1321.0,1242.0,621.0,Quiet niche.002,Quiet niche.005
+1422.5,79.0,1321.0,1242.0,621.0,Quiet niche.002,Quiet niche.005
+1422.65,83.05,1316.95,1233.9,616.95,Acoustic batten.033,Acoustic batten.072
+1424.5,83.05,1316.95,1233.9,616.95,Acoustic batten.033,Acoustic batten.072
+1425.0,83.05,1316.95,1233.9,616.95,Acoustic batten.033,Acoustic batten.072
+1426.35,83.05,1316.95,1233.9,616.95,Acoustic batten.033,Acoustic batten.072
+1427.5,79.0,1321.0,1242.0,621.0,Quiet niche.002,Quiet niche.005
+1429.71,79.0,1321.0,1242.0,621.0,Quiet niche.002,Quiet niche.005
+1430.0,79.0,1321.0,1242.0,621.0,Quiet niche.002,Quiet niche.005
+1432.5,79.0,1321.0,1242.0,621.0,Quiet niche.002,Quiet niche.005
+1433.07,79.0,1076.46,997.46,376.46,Quiet niche.002,Leaf.125
+1433.13,79.0,1076.46,997.46,376.46,Quiet niche.002,Leaf.125
+1433.18,79.0,1063.84,984.84,363.84,Quiet niche.002,Leaf.122
+1434.41,79.0,1063.84,984.84,363.84,Quiet niche.002,Leaf.122
+1435.0,79.0,1063.84,984.84,363.84,Quiet niche.002,Leaf.122
+1435.65,83.05,1063.84,980.79,363.84,Acoustic batten.034,Leaf.122
+1437.5,83.05,1063.84,980.79,363.84,Acoustic batten.034,Leaf.122
+1439.35,83.05,1063.84,980.79,363.84,Acoustic batten.034,Leaf.122
+1439.36,79.0,1063.84,984.84,363.84,Quiet niche.002,Leaf.122
+1439.37,337.71,1063.84,726.13,362.29,Leaf.097,Leaf.122
+1440.0,337.71,1063.84,726.13,362.29,Leaf.097,Leaf.122
+1440.65,337.71,1063.84,726.13,362.29,Leaf.097,Leaf.122
+1441.94,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1442.5,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1443.11,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1444.29,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1445.0,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1446.47,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1447.5,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1448.65,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1448.85,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1449.05,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1450.0,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1450.7,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1452.35,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1452.5,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1452.86,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1453.37,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1453.96,337.71,1047.94,710.23,347.94,Leaf.097,Leaf.121
+1454.55,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1454.66,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1454.77,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1455.0,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1455.75,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1456.74,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1457.5,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1457.83,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1458.92,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1459.21,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1459.5,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1459.62,342.87,1047.94,705.07,347.94,Leaf.098,Leaf.121
+1459.75,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1460.0,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1460.07,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1460.39,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1460.64,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1460.89,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1461.11,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1461.33,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1461.43,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1461.54,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1461.59,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1461.65,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1461.71,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1461.77,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1462.5,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1462.94,363.71,1047.94,684.22,336.29,Leaf.101,Leaf.121
+1464.12,369.81,1047.94,678.13,330.19,Leaf.102,Leaf.121
+1464.37,369.81,1047.94,678.13,330.19,Leaf.102,Leaf.121
+1464.62,369.81,1047.94,678.13,330.19,Leaf.102,Leaf.121
+1464.99,369.81,1047.94,678.13,330.19,Leaf.102,Leaf.121
+1465.0,369.81,1047.94,678.13,330.19,Leaf.102,Leaf.121
+1465.35,369.81,1047.94,678.13,330.19,Leaf.102,Leaf.121
+1465.63,369.81,1047.94,678.13,330.19,Leaf.102,Leaf.121
+1465.91,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1466.56,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1467.2,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1467.27,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1467.34,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1467.5,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1467.88,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1468.42,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1468.55,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1468.67,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1468.86,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1469.05,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1470.0,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1470.51,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1471.97,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.01,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.06,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.14,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.21,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.3,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.38,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.5,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.63,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1472.89,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1473.13,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1473.38,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1473.87,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1474.37,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1474.51,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1474.65,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1474.79,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1474.93,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1475.0,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1475.28,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1475.63,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1475.97,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1476.31,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1476.45,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1476.6,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1476.65,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1476.7,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1476.91,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1477.11,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1477.13,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1477.14,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1477.5,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1477.51,369.81,1034.95,665.14,330.19,Leaf.102,Leaf.118
+1477.89,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1478.01,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1478.14,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1478.25,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1478.35,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1478.39,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1478.43,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1478.98,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1479.54,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1479.54,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1479.55,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1479.62,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1479.68,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1479.83,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1479.98,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.0,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.02,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.05,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.18,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.32,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.33,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.34,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.34,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.35,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.4,369.81,1028.0,658.2,328.0,Leaf.102,Leaf.116
+1480.45,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1480.59,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1480.74,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1480.76,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1480.79,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1480.97,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1481.15,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1481.23,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1481.32,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1481.47,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1481.63,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1481.8,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1481.97,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1482.36,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1482.5,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1482.75,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1482.83,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1482.9,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1482.94,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1482.98,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1483.24,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1483.51,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1483.6,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1483.68,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1483.9,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.11,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.12,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.12,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.23,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.34,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.39,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.45,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.52,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.6,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.76,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1484.91,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1485.0,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1485.04,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1485.16,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1485.41,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1485.66,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1486.31,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1486.96,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.26,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.5,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.55,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.6,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.65,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.67,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.7,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.81,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1487.93,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1488.21,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1488.49,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1488.84,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1489.19,384.54,1028.0,643.46,315.46,Leaf.078,Leaf.116
+1489.67,368.88,1028.0,659.13,328.0,Leaf.080,Leaf.116
+1490.0,368.88,1028.0,659.13,328.0,Leaf.080,Leaf.116
+1490.14,371.14,1028.0,656.86,328.0,Leaf.081,Leaf.116
+1490.38,371.14,1028.0,656.86,328.0,Leaf.081,Leaf.116
+1490.62,371.14,1028.0,656.86,328.0,Leaf.081,Leaf.116
+1490.64,371.14,1055.88,684.74,328.86,Leaf.081,Leaf.115
+1490.66,371.14,1055.88,684.74,328.86,Leaf.081,Leaf.115
+1490.99,371.14,1055.88,684.74,328.86,Leaf.081,Leaf.115
+1491.33,371.14,1055.88,684.74,328.86,Leaf.081,Leaf.115
+1491.33,371.14,1055.88,684.74,328.86,Leaf.081,Leaf.115
+1491.34,371.14,1055.88,684.74,328.86,Leaf.081,Leaf.115
+1491.34,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1491.35,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1491.49,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1491.62,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1491.87,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.11,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.2,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.29,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.5,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.56,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.83,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.85,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.88,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.89,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1492.91,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1493.32,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1493.73,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1493.9,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1494.07,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1494.57,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1495.0,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1495.06,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1495.64,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1496.21,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1496.51,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1496.81,371.14,1057.96,686.82,328.86,Leaf.081,Leaf.114
+1497.0,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1497.18,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1497.22,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1497.25,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1497.5,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1498.62,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1500.0,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1500.73,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1501.47,371.14,1062.36,691.22,328.86,Leaf.081,Leaf.113
+1502.03,371.14,1067.75,696.61,328.86,Leaf.081,Leaf.112
+1502.5,371.14,1067.75,696.61,328.86,Leaf.081,Leaf.112
+1502.59,371.14,1067.75,696.61,328.86,Leaf.081,Leaf.112
+1502.73,371.14,1067.75,696.61,328.86,Leaf.081,Leaf.112
+1502.88,371.14,1067.75,696.61,328.86,Leaf.081,Leaf.112
+1503.17,371.14,1067.75,696.61,328.86,Leaf.081,Leaf.112
+1503.47,371.14,1067.75,696.61,328.86,Leaf.081,Leaf.112
+1503.48,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1503.49,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1503.74,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1503.98,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1504.43,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1504.89,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1505.0,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1505.04,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1505.2,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1506.0,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1506.81,371.14,1067.9,696.76,328.86,Leaf.081,Leaf.111
+1506.87,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1506.93,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1507.5,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1509.21,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1510.0,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1511.5,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1512.11,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1512.5,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1512.72,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1513.17,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1513.61,371.14,1076.99,705.85,328.86,Leaf.081,Leaf.109
+1513.7,371.14,1080.18,709.04,328.86,Leaf.081,Leaf.107
+1513.8,371.14,1080.18,709.04,328.86,Leaf.081,Leaf.107
+1513.86,371.14,1080.18,709.04,328.86,Leaf.081,Leaf.107
+1513.92,371.14,1080.18,709.04,328.86,Leaf.081,Leaf.107
+1515.0,371.14,1396.0,1024.86,328.86,Leaf.081,Toe kick.001
+1515.49,371.14,1396.0,1024.86,328.86,Leaf.081,Toe kick.001
+1517.07,371.14,1396.0,1024.86,328.86,Leaf.081,Toe kick.001
+1517.5,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001
+1520.0,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001
+1521.23,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001
+1522.5,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001
+1525.0,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001
+1525.4,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001
+1527.5,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001
+1527.7,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001
+1530.0,355.35,1396.0,1040.65,344.65,Leaf.083,Toe kick.001

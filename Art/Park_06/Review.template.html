@@ -1,0 +1,104 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A 座 12 层 · 跟着订单走 | KingofDelivery</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ecece6;color:#1b3232;font:15px/1.65 system-ui,"PingFang SC","Microsoft Yahei",sans-serif}
+main{width:min(1580px,94%);margin:auto;padding:24px 0}header,.row,.bar,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+header{padding-bottom:14px;border-bottom:1px solid #bcc5be}small,footer,nav,button,aside p{font-size:13px}
+small{letter-spacing:1.4px;font-weight:650}header b{font-size:20px;letter-spacing:.5px}header b span{color:#b8562f}
+h1{margin:0;font-size:clamp(21px,2.15vw,34px);letter-spacing:.01em}h2{font-size:16px;margin:0}
+.layout{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(310px,1fr);gap:24px;margin:20px 0 15px}
+article{min-width:0}button{font-family:inherit;font-weight:560;cursor:pointer;color:inherit;border:1px solid #bcc5be;border-radius:5px;padding:8px 13px;background:transparent;transition:background .14s}
+button:hover{background:#d9e1d9}button:focus-visible,[tabindex]:focus-visible{outline:3px solid #dd763e;outline-offset:1px}
+button.on{background:#164d48;color:#fff;border-color:#164d48}button:disabled{cursor:default;opacity:.4;background:transparent}
+.label{color:#a9512c;letter-spacing:.12em;font:600 14px/1.6 ui-monospace,monospace}
+figure{margin:13px 0 12px;background:#112925;border-radius:6px;overflow:hidden;position:relative}
+#pic{display:block;width:100%;aspect-ratio:5/3;object-fit:contain;cursor:zoom-in}
+.cap{display:flex;justify-content:space-between;padding:6px 14px;gap:8px;background:#11312e;color:#e1e7e4;font-size:12px}
+#leave{display:none}.zoom{position:fixed;z-index:4;inset:0;display:grid;place-items:center;margin:0;border-radius:0;background:#080f0e}
+.zoom #pic{cursor:zoom-out;height:100dvh;max-width:100vw}.zoom #leave{position:absolute;right:13px;top:13px;display:block;background:#fff}.zoom .cap{display:none}
+#description{margin:0 0 12px;font-size:16px;min-height:3.3em}nav{justify-content:flex-start}
+aside{padding:18px;background:#fcfcf8;border:1px solid #d7dbd4;border-radius:8px;align-self:start}
+aside p{margin:5px 0 10px;color:#4e625f}#map{width:100%;display:block;max-height:340px;margin:7px 0}
+#map text{fill:#284842;font-size:14px;font-weight:560;text-anchor:middle;pointer-events:none}
+#map rect{fill:#e5ebe5;stroke:#bbc9bd}#map .walk{fill:#f7f2e8}#map .garden{fill:#c1d5c2}
+#map [data-go]{cursor:pointer}#map [data-go]:hover rect,#map .now rect{fill:#f3d2af;stroke:#bd6334}
+#route{fill:none;stroke:#ce6632;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6 5;pointer-events:none}
+#spot{pointer-events:none}#choices{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#choices button{text-align:left;display:flex;gap:9px;align-items:center;padding:8px;white-space:nowrap;font-size:13px}
+#choices span{font:12px ui-monospace,monospace;opacity:.72}hr{border:none;border-top:1px solid #d8ddd7;margin:14px 0}
+footer{padding-top:13px;color:#506461;border-top:1px solid #bcc5be}
+@media(max-width:940px){.layout{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:16px}hr{display:none}}
+@media(max-width:680px){main{width:94%;padding:15px 0}header{gap:2px}header b{font-size:16px}small{font-size:11px}.layout{gap:15px;margin-top:13px}aside{display:block;padding:14px}hr{display:block}.cap{padding:6px 8px;font-size:11px}button{padding:7px 9px}#description{font-size:14px}#map{max-height:250px}nav{gap:6px}figure{margin-top:9px}footer{font-size:12px}}
+</style></head>
+<body><main>
+<header><b>KingofDelivery <span> / </span> A 座 12 层</b><small>P06　多租户标准层　·　玩家视角</small></header>
+<div class="layout"><article>
+<div class="row"><div><div class="label" id="index"></div><h1 id="title"></h1></div><div class="bar"><button id="day">10:00 日间</button><button id="night">21:30 夜间</button></div></div>
+<figure id="photo"><img id="pic" tabindex="0" role="button" title="点击切换大图"><div class="cap"><span id="meta"></span><span>点击放大　↗</span></div><button id="leave">退出大图 ×</button></figure>
+<p id="description" aria-live="polite"></p>
+<nav><button id="prev">← 上一站</button><button id="next" class="on">下一站 →</button><span>方向键切换 · Esc 退出大图</span></nav>
+</article>
+<aside>
+<div><div class="row"><h2>从电梯厅出发</h2><small style="color:#9e4d28" id="distance"></small></div>
+<svg id="map" viewBox="0 0 426 311" role="group" aria-label="点选房间查看机位，橙色虚线标出配送路径，深绿色表示视线方向">
+<g data-go="Turn"><rect x="36" y="9" width="108" height="144" rx="3"/><text x="90" y="57">电梯厅</text></g>
+<g data-go="East"><rect class="walk" x="108" y="153" width="306" height="36"/></g>
+<g data-go="South"><rect class="walk" x="72" y="153" width="36" height="147"/></g>
+<g data-go="Pantry"><rect x="16.2" y="217.8" width="54" height="72"/><text x="43" y="245">茶水</text><text x="43" y="264">间</text></g>
+<g data-go="Meeting"><rect x="109.8" y="215.1" width="108" height="72"/><text x="164" y="243">1207</text><text x="164" y="268">会议室</text></g>
+<g data-go="Entry"><rect class="garden" x="110" y="190.5" width="108" height="23"/><text x="164" y="207" style="font-size:12px">绿植窗</text></g>
+<g data-go="East"><rect x="145.8" y="45" width="64.8" height="108"/><text x="178" y="96">1208</text><text x="178" y="116">办公</text></g>
+<g data-go="Tenants"><rect x="210.6" y="45" width="64.8" height="108"/><text x="243" y="96">1209</text><text x="243" y="116">洽谈</text></g>
+<g data-go="Tenants"><rect x="275.4" y="45" width="66.6" height="108"/><text x="309" y="96">1210</text><text x="309" y="116">展示</text></g>
+<rect x="342" y="45" width="72" height="108"/><text x="378" y="96">1206</text><text x="378" y="116">工作室</text>
+<text x="320" y="245">北 ↑　东 →</text><path stroke="#7e8c88" stroke-width="2" d="M275 269v7h90v-7"/><text x="320" y="270" style="font-size:12px">5 m</text>
+<polyline id="route"/><g id="spot"><path d="M0 0L41 -19Q51 0 41 19Z" fill="#17675c" opacity=".35"/><circle r="7" fill="#174d48" stroke="#fff" stroke-width="2"/></g>
+</svg>
+<p id="guide"></p></div>
+<hr><div><div class="row" style="margin-bottom:10px"><h2>机位选择</h2><small>11 站 / 13 张</small></div><div id="choices"></div></div>
+</aside></div>
+<footer><span>Blender Cycles · 视高 153 厘米 · 路线示意仅绘制本轮样段</span><span>东廊和南廊可切换昼夜 · 1208–1210 暂为闭门展示</span></footer>
+</main>
+<script>
+const data=/*DATA*/;
+const views=[
+['Turn','出梯分叉','从电梯厅出来','去 1206 在分叉左转。送 037 则顺着吊牌直行，走到木饰面门口再向左转。','037'],
+['East','东廊','东廊 · 先看门面，再认门号','左手第一家是 1208。墨绿钢板、门边的收件槽和磨旧的脚垫把它与后两间区分开。右侧的绿植窗同时借给会议室一面景。','036'],
+['Tenants','租户细部','从洽谈室走向材料展间','1209 用胡桃木竖肋和半透屏风遮住洽谈区。相邻的 1210 换成浅石材门楣与深色门套，样片朝向走廊。','036'],
+['South','南廊','南廊 · 两个相邻的入口','顺着走廊看向长凳，左边木框是 1207，右边浅绿门框通向共享茶水间。两扇门错开一米。','037'],
+['Entry','1207 门口','到达 1207','从门侧读会议状态。门向内开 96°，从走廊转进房间，交付位置留在会议桌的近端。','037'],
+['Meeting','会议室','1207 · 一场暂停的评审会','椅背上还搭着外套。桌面从手边的保温杯、便签延伸到样卡和店铺模型，百叶后是走廊的绿植窗。','037'],
+['Review','桌面近看','把 037 放在这里','七色样卡和 1∶25 的店铺剖面模型在桌上展开。靠门一端预留了 34 × 22 厘米的落位，纸袋和双杯托已分别试放，画面保留空位。','037'],
+['Reverse','回看入口','从桌尾回看入口','从会议桌另一端确认回程方向。走廊侧保留百叶和绿植，减少过路人对会议桌的直视。','037'],
+['Break','茶水间门口','从会议室转向茶水间','出门后向左前方走。下一个入口在走廊对面，门扇向内打开，避开迎面经过的同事。','Tea'],
+['Pantry','茶水间','共享茶水间 · 午休之前','浅木柜和青绿砖把公共区与会议室区分开。冰箱顶上的纸杯箱已经拆封，窗边高脚凳收进吧台，给去水槽的人让路。','Tea'],
+['Coffee','台面近看','刚泡好的一杯茶','接水盘上有倒扣的杯子，茶包线搭在杯沿，外袋还没来得及扔。把水迹集中在水槽边，给咖啡机留出操作面。','Tea']
+];
+const q=id=>document.getElementById(id),two=n=>String(n).padStart(2,'0');
+let n=1,night=false;
+const guides={'036':['26.06 m 到门','东廊通往 1206，途中经过三间租户。'],'037':['12.60 m 到门','送 037 到 1207。走到桌前站位共 14.67 m。'],Tea:['13.60 m 到门','茶水间在南廊西侧。走到水槽共 16.15 m。']};
+const px=(x,y)=>[(x+1700)*.18,(-y-1950)*.18];
+function show(i,atNight=false){
+ n=(i+views.length)%views.length;
+ const [id,name,title,copy,run]=views[n], available=!!data.photos[id+'_Night'];
+ night=atNight&&available;
+ q('title').textContent=title;q('index').textContent='12F　/　'+two(n+1)+' — 11';
+ q('pic').src=data.photos[id+'_'+(night?'Night':'Day')];q('pic').alt=title+(night?' 夜间':' 日间');
+ q('night').disabled=!available;
+ for(const b of ['day','night']){const active=b==='night'?night:!night;q(b).classList.toggle('on',active);q(b).setAttribute('aria-pressed',String(active))}
+ q('description').textContent=night?(id==='East'?'公共通道仍然亮着。三家租户按各自的试灯计划切换，留意玻璃上的倒影和门号的对比。':'1207 的室内灯已熄，茶水间和公共走廊仍有照明。留意两个入口的明暗差，以及靠近房门时还能否看清门号。'):copy;
+ q('distance').textContent=guides[run][0];q('guide').textContent=guides[run][1]+' 点平面切换机位，绿色扇形标出视线。';
+ q('route').setAttribute('points',data.routes[run].map(p=>px(...p).join(',')).join(' '));
+ const [x,y,z,tx,ty]=data.cameras[id],[a,b]=px(x,y);
+ q('spot').setAttribute('transform','translate('+a+' '+b+') rotate('+Math.atan2(y-ty,tx-x)*180/Math.PI+')');
+ q('meta').textContent=(night?'21:30':'10:00')+'　/　视高 1.53 m　/　'+name;
+ Array.from(q('choices').children).forEach((el,j)=>{el.classList.toggle('on',j===n);el.setAttribute('aria-pressed',String(j===n))});
+ document.querySelectorAll('[data-go]').forEach(el=>el.classList.toggle('now',el.dataset.go===id));
+}
+views.forEach((v,i)=>{const btn=document.createElement('button');btn.innerHTML='<span>'+two(i+1)+'</span>'+v[1];btn.onclick=()=>show(i,night);q('choices').append(btn)});
+document.querySelectorAll('[data-go]').forEach(el=>{const i=views.findIndex(v=>v[0]===el.dataset.go);el.setAttribute('role','button');el.setAttribute('tabindex','0');el.setAttribute('aria-label',views[i][1]);el.onclick=()=>show(i,night);el.onkeydown=e=>{if(e.key==='Enter')el.onclick()}});
+q('next').onclick=()=>show(n+1,night);q('prev').onclick=()=>show(n-1,night);
+q('night').onclick=()=>show(n,true);q('day').onclick=()=>show(n);
+q('pic').onclick=()=>q('photo').classList.toggle('zoom');q('leave').onclick=()=>q('photo').classList.remove('zoom');
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')q('next').click();if(e.key==='ArrowLeft')q('prev').click();if(e.key==='Escape')q('leave').click();if(e.key==='Enter'&&e.target===q('pic'))q('pic').click()});
+show(1);
+</script></body></html>
