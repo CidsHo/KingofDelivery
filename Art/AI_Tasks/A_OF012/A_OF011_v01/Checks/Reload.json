@@ -1,0 +1,53 @@
+[
+  {
+    "scene": "A_OF011_v01",
+    "missing": [],
+    "count": 1848,
+    "switches_verified": 13,
+    "floor_tile_count": 16,
+    "sill_min_max_cm": [
+      [
+        -1290.0,
+        -2809.9998,
+        4670.0001
+      ],
+      [
+        -1109.9999,
+        -2799.9998,
+        4679.9999
+      ]
+    ],
+    "top_delta_cm": 0.0,
+    "meeting_sign_cm": [
+      -1100.0,
+      -3191.0,
+      4838.0
+    ]
+  },
+  {
+    "scene": "A_OF011_v01_Spine",
+    "missing": [],
+    "count": 80,
+    "switches_verified": 2,
+    "floor_tile_count": 16,
+    "sill_min_max_cm": [
+      [
+        10.0,
+        800.0,
+        -10.0
+      ],
+      [
+        190.0,
+        810.0,
+        0.0
+      ]
+    ],
+    "top_delta_cm": 0.0
+  },
+  {
+    "scene": "A_OF011_v01_LobbyStudy",
+    "missing": [],
+    "count": 403,
+    "gate_gap_cm": 143.6
+  }
+]

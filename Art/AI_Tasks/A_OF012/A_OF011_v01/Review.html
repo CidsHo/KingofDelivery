@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A11 · 从电梯到工作室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ee;color:#16393b;font:15px/1.65 system-ui,sans-serif}main{max-width:1200px;padding:30px 4vw 55px;margin:auto}header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-size:12px;letter-spacing:2px;border-bottom:1px solid #acb8b5;padding-bottom:13px;font-weight:700}h1{font-size:clamp(25px,4vw,43px);font-weight:600;letter-spacing:-1px;margin:20px 0 14px}h2{margin:0;font-size:18px}button,a{font:inherit;color:inherit}button{cursor:pointer;border:1px solid #a8b9b4;padding:7px 15px;border-radius:5px;background:transparent}button[aria-pressed=true]{color:white;background:#124946;border-color:#124946}button:hover{border-color:#136b60}nav{justify-content:start;gap:6px;margin-bottom:14px}nav button{font-size:14px}.line{margin:12px 0}.photo{display:grid;place-items:center;aspect-ratio:16/9;background:#e9e8e2}.photo img{display:block;width:100%;max-height:65vh;object-fit:contain}#notes{margin:4px 0 18px}#views{display:flex;gap:6px;flex-wrap:wrap}#views button{padding:6px 13px}#sample{background:#174f50;position:relative;margin:18px auto;width:min(100%,660px)}#sample img{position:absolute;width:100%;height:100%;top:0;left:0}#board{padding:20px 0}input{accent-color:#167062}footer{border-top:1px solid #acb8b5;margin-top:26px;padding-top:15px;font-size:13px}footer a{margin-right:22px}[hidden]{display:none!important}@media(max-width:700px){main{padding:18px}.photo{aspect-ratio:auto}button,nav button{font-size:13px;padding:5px 9px}}
+</style><main>
+<header><span>KING OF DELIVERY　 /　 A_OF011　 P1</span><span>12F　·　P04 B　 /　 P05</span></header>
+<h1>从电梯到工作室</h1><nav id="nav"></nav>
+<section id="viewer"><a class="photo" id="link" target="_blank"><img id="shot"></a>
+<div class="line"><h2 id="title"></h2><div id="views"></div></div><p id="notes"></p></section>
+<section id="board" hidden><div class="line"><select id="pick" aria-label="标识"></select><span><label><input type="checkbox" checked id="data"> 编号</label>　<label><input type="checkbox" checked id="copy"> 中英文字</label>　<label><input type="checkbox" checked id="icon"> 图形</label></span></div><div id="sample"></div><p>取消文字与编号可检查 N01 底板。此处以纯色衬底查看透明贴图，实际反射以场景为准。</p></section>
+<footer><a href="RETURN.md">交付回执</a><a href="Checks/Sweep.csv">逐度扫掠</a><a href="Checks/Routes.csv">路线余量</a><a href="Checks/Light.csv">时段读数</a><a href="Bindings.json">图层绑定</a>　← → 切换同组视角</footer></main>
+<script>
+const groups=[
+['门扇','1206　正视开门','门向室内开启。45° 时按当前路线无法携直径 60 厘米的通行圆通过。90° 时最小剩余间隙约 10.05 厘米。',[['FrontClosed','0°'],['FrontHalf','45°'],['Front','90°']]],
+['东窗','1206　P04 原机位','门套遮挡了部分门扇，正视组可补看铰链侧。',[['Closed','0°'],['Half','45°'],['Open','90°']]],
+['夜间','21:30　公共照明保持不变','前两张沿用相同机位和曝光。1206 熄灯时门禁指示灯也随租户熄灭，门牌仍受公共灯光照明。第三张为东廊夜景。',[['Night','1206 开灯'],['Off','仅关 1206'],['NightEast','东廊']]],
+['出梯路线','12F　视高 153 厘米','朝南看，左转向东去 1206，直行去 1207。到东窗前再向左转入工作室。',[['Exit','出梯'],['Original','原 Eye 2'],['South','厅南口'],['Fork','分叉'],['East','东廊'],['Corner','左转入室']]],
+['共墙','1207 与茶水间','门位沿用 P0。两侧只设置一套门和门框，室内是净空检查样段。',[['North','回望'],['Approach','接近'],['Read','闭门'],['Meeting','1207 开门'],['Pantry','茶水间']]],
+['首层','A 座　复核样段','按 P02 的闸机与候梯相机重建，非 OF_013 完整源场景。中间通道净宽 143.6 厘米。',[['Gate','过闸'],['Wait','候梯'],['Stop','候梯点']]],
+['图纸','园区坐标与门扇扫掠','北向上，长度单位为厘米。橙色扫掠带按每 1° 的把手包围盒投影合并。',[['Plan','总图'],['Sweep','门扇']]],
+['双语图层']];
+const el=id=>document.getElementById(id);let g=0,i=0;
+function buttons(id,titles,active,fn){el(id).replaceChildren(...titles.map((t,j)=>{let b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',active===j);b.onclick=()=>fn(j);return b}))}
+function show(j,k=0){g=j;i=k;let a=groups[g];buttons('nav',groups.map(x=>x[0]),g,j=>show(j));el('viewer').hidden=!a[3];el('board').hidden=!!a[3];if(!a[3])return;buttons('views',a[3].map(x=>x[1]),i,k=>show(g,k));el('title').textContent=a[1];el('notes').textContent=a[2];el('shot').alt=a[1]+a[3][i][1];el('link').href=el('shot').src='Previews/A_OF011_v01_'+a[3][i][0]+(g===6?'.svg':'.jpg')}
+document.onkeydown=e=>{let a=groups[g][3];if(a&&['ArrowLeft','ArrowRight'].includes(e.key))show(g,(i+(e.key==='ArrowLeft'?-1:1)+a.length)%a.length)}
+let opts={Fork:['分叉',202,34],Turn:['东端左转',100,26],Map:['目录',120,145],Studio:['工作室',33,15],Meeting:['会议室',33,15],Office:['办公室',33,15],Level:['层显',42,11]};
+for(let [k,[name]] of Object.entries(opts))el('pick').add(new Option(name,k));
+function draw(){const k=el('pick').value,a=opts[k],s=el('sample');s.style.aspectRatio=a[1]+'/'+a[2];s.style.maxWidth=k==='Map'?'400px':'820px';s.replaceChildren();for(const [id,layer] of [['icon','Icon'],['copy','Text'],['data','Data']])if(el(id).checked&&(layer==='Data'||layer==='Text'&&k!=='Level'||layer==='Icon'&&['Fork','Turn','Map'].includes(k))){let im=new Image();im.src='Textures/T_A11_'+k+'_'+layer+'.png';im.alt=layer;s.append(im)}}
+for(const id of ['icon','data','copy','pick'])el(id).onchange=draw;show(0);draw()
+</script></html>

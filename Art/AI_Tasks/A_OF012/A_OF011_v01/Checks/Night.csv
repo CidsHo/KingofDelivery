@@ -1,0 +1,5 @@
+ROI,Left,Top,Right,Bottom,Night,Off,Delta
+Threshold interior,556,211,639,453,48.9,11.91,-36.99
+Public wall,194,176,300,339,160.4,159.95,-0.45
+Room sign,343,263,444,310,69.84,69.57,-0.28
+Turn,827,123,909,153,43.52,43.11,-0.41

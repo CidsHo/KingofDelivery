@@ -1,0 +1,43 @@
+Mode,Zone,Object,P05,Measured,Pass
+Night,A12_Hall,Practical,13.7088,13.7088,True
+Night,A12_Hall,Practical.001,13.7088,13.7088,True
+Night,A12_Hall,Practical.002,13.7088,13.7088,True
+Night,A12_Hall,Practical.003,13.7088,13.7088,True
+Night,A12_Hall,Practical.004,23.011202,23.011202,True
+Night,A12_Hall,Practical.005,23.011202,23.011202,True
+Night,A12_Hall,Practical.006,23.011202,23.011202,True
+Night,A12_Hall,Practical.007,23.011202,23.011202,True
+Night,A12_Hall,Practical.008,23.011202,23.011202,True
+Night,A12_Hall,Practical.009,20.5632,20.5632,True
+Night,A12_Hall,Practical.010,20.5632,20.5632,True
+Night,A12_Hall,Practical.011,20.5632,20.5632,True
+Night,A12_Hall,Practical.012,20.5632,20.5632,True
+Night,A12_Hall,Practical.013,20.5632,20.5632,True
+Night,A12_Hall,Practical.014,20.5632,20.5632,True
+Night,A12_Hall,Practical.015,20.5632,20.5632,True
+Night,A12_Hall,Practical.016,20.5632,20.5632,True
+Night,A12_1206,Practical.024,67.0,67.0,True
+Night,A12_Hall,P05 P04 glow A12_Hall,2.304,2.304,True
+Night,A12_1206,P05 P04 glow A12_1206,3.2,3.2,True
+Night,A12_1206,A12_1206 lamp,53.0,53.0,True
+Off,A12_Hall,Practical,13.7088,13.7088,True
+Off,A12_Hall,Practical.001,13.7088,13.7088,True
+Off,A12_Hall,Practical.002,13.7088,13.7088,True
+Off,A12_Hall,Practical.003,13.7088,13.7088,True
+Off,A12_Hall,Practical.004,23.011202,23.011202,True
+Off,A12_Hall,Practical.005,23.011202,23.011202,True
+Off,A12_Hall,Practical.006,23.011202,23.011202,True
+Off,A12_Hall,Practical.007,23.011202,23.011202,True
+Off,A12_Hall,Practical.008,23.011202,23.011202,True
+Off,A12_Hall,Practical.009,20.5632,20.5632,True
+Off,A12_Hall,Practical.010,20.5632,20.5632,True
+Off,A12_Hall,Practical.011,20.5632,20.5632,True
+Off,A12_Hall,Practical.012,20.5632,20.5632,True
+Off,A12_Hall,Practical.013,20.5632,20.5632,True
+Off,A12_Hall,Practical.014,20.5632,20.5632,True
+Off,A12_Hall,Practical.015,20.5632,20.5632,True
+Off,A12_Hall,Practical.016,20.5632,20.5632,True
+Off,A12_1206,Practical.024,0.0,0.0,True
+Off,A12_Hall,P05 P04 glow A12_Hall,2.304,2.304,True
+Off,A12_1206,P05 P04 glow A12_1206,0.0,0.0,True
+Off,A12_1206,A12_1206 lamp,0.0,0.0,True
