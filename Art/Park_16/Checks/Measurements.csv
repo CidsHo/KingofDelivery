@@ -1,0 +1,11 @@
+test,result,evidence
+before_after_static_passages,pass,Park_16/Checks/Compare.csv
+floor_headroom,pass,Park_16/Checks/Vertical.csv
+static_fit,pass,Park_16/Checks/Passing.csv
+linked_instances,pass,Park_16/Checks/Usage.csv
+FBX_reimport,pass,Components/FBX_Check.csv
+GLB_and_kit_reimport,pass,Park_16/Checks/Exchange.csv
+material_slots,pass,Components/Slots.csv
+micro_contact,partial,Park_16/RETURN.md
+UE5.9_character_and_performance,pending,Park_16/RETURN.md
+scene_links,pass,Park_16/Checks/Scenes.csv

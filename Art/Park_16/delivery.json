@@ -1,0 +1,15 @@
+{
+  "task": "Park_16_B1",
+  "scene": "Park_16/Scenes/B1.blend",
+  "registries": ["Components/Registry.csv"],
+  "instances": "Park_16/Data/Instances.csv",
+  "measurements": "Park_16/Checks/Measurements.csv",
+  "views": [
+    "Park_16/Views/Bouquet_Day.png", "Park_16/Views/Shelf_Day.png",
+    "Park_16/Views/FlowerFit_Day.png", "Park_16/Views/Flowerhall_Day.png",
+    "Park_16/Views/Bookroom_Day.png", "Park_16/Views/ReaderFit_Day.png",
+    "Park_16/Views/Old_Bouquet_Day.png", "Park_16/Views/Old_Shelf_Day.png",
+    "Park_16/Views/Old_Lane_Day.png", "Park_16/Views/Lane_Day.png",
+    "Park_16/Views/Flowerhall_Night.png", "Park_16/Views/Binding_Day.png"
+  ]
+}

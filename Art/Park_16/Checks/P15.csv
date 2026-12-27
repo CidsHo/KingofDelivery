@@ -1,0 +1,11 @@
+zone,axis,from_m,to_m,centre_m,edge_L,edge_R,clear_m,centred_m,target_m,left_limit,right_limit
+Concourse,Y,-35,-6,-18.72,-20.4984,-16.9516,3.5468,3.5368,3.2,P15 Market Personal menu frames and heading signs,P15 Market Personal menu frames and heading signs
+Flowers_entry,X,-21.872,-21.152,-17.53,-18.588,-16.472,2.116,2.116,2.2,P15 Market Unit bloom frame,P15 Market Unit bloom frame
+Flowers_pass,X,-23.53,-21.157,-17.53,-18.588,-16.718,1.87,1.624,2.2,P15 Market Unit bloom frame,P15 Market Unit bloom signature
+Flowers_turn,X,-23.36,-21.56,-17.53,-18.588,-16.718,1.87,1.624,1.8,P15 Market Unit bloom frame,P15 Market Unit bloom signature
+Flowers_staff,Y,-20.87,-18.03,-23.825,-23.825,-23.825,0.0,0.0,0.95,P15 Market Unit bloom counter,P15 Market Unit bloom counter
+Books_entry,X,-16.356,-15.314,-30.64,-31.698,-29.582,2.116,2.116,2.2,P15 Market Unit book frame,P15 Market Unit book frame
+Books_cross,X,-16.24,-7.35,-30.64,-31.407,-29.742,1.665,1.534,2.2,P15 Market Unit book frame,P15 Market Unit book frame
+Books_transverse,Y,-35.03,-26.35,-11.851,-11.851,-11.851,0.0,0.0,1.45,P15 Market Unit book signature,P15 Market Unit book signature
+Books_turn,X,-12.84,-11.04,-30.64,-32.896,-25.4025,7.4935,4.512,1.8,P15 Market Unit book signature,P15 Market Unit book frame
+Books_rear,X,-8.993,-7.31,-30.64,-31.407,-29.742,1.665,1.534,2.2,P15 Market Unit book frame,P15 Market Unit book frame

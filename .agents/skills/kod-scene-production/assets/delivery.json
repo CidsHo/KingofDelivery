@@ -1,0 +1,8 @@
+{
+ "task":"SH_B105_v01",
+ "scene":"AI_Tasks/SH_B105/SH_B105_v01/Scenes/Shop.blend",
+ "registries":["Components/Registry.csv"],
+ "instances":"AI_Tasks/SH_B105/SH_B105_v01/Instances.csv",
+ "measurements":"AI_Tasks/SH_B105/SH_B105_v01/Measurements.csv",
+ "views":["AI_Tasks/SH_B105/SH_B105_v01/Views/Entry.png","AI_Tasks/SH_B105/SH_B105_v01/Views/Fit.png"]
+}

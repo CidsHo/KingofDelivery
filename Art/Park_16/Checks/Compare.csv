@@ -1,0 +1,11 @@
+zone,before_m,after_m,centered_m,target_m,floor_samples,headroom_m
+Concourse,3.5468,4.3245,3.695,3.2,873,3.8921
+Flowers_entry,2.116,4.011,4.011,2.2,27,2.77
+Flowers_pass,1.87,2.4239,2.4,2.2,75,2.7692
+Flowers_turn,1.87,2.4239,2.4,1.8,60,2.7692
+Flowers_staff,0.0,1.194,1.151,0.95,90,3.626
+Books_entry,2.116,3.861,3.861,2.2,36,2.7692
+Books_cross,1.665,2.488,2.488,2.2,270,2.6242
+Books_transverse,0.0,1.645,1.607,1.45,264,3.626
+Books_turn,7.4935,3.603,3.603,1.8,60,3.413
+Books_rear,1.665,2.488,2.488,2.2,54,2.631

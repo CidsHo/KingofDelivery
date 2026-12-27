@@ -1,5 +1,9 @@
 # KingofDelivery 并行美术任务
 
+**[P16 · 拾叶花房和纸间书屋](../Park_16/README.md)**　新场景可领取 [SH_B105 通勤咖啡店](SH_B105/TASK.md)，目前由发包人决定分配。先读[实物与角色标准](../ProductionStandards.md)及[公共库](../Components/README.md)。A 至 D 的回传和下一项检查见[整合表](../District/Work.md)。技能在项目根目录的 `.agents/skills/kod-scene-production/`。
+
+<!-- END P16 -->
+
 **[P15 · 地下直连与公共层](../Park_15/README.md)**　[A、C 已接手，B 已首交 S03，D 续作待接收](../District/Work.md)。用 Inspect/Junction.blend 配合 Park_15/Blocks 六个库检查站台、内街、地下车库和架空阳台。全程坐标见[路径表](../Park_15/Checks/Paths.csv)。已开工的分件保留原版基准，交回时补充 P15 接口复核结果。
 
 **[P14 · 公共空间更新](../Park_14/README.md)**　户外试拼从 Park_14/Inspect/Visit.blend 开始，连同同级 Blocks 下三个库一起下载。沿用 A、B、C、D 的现有任务，D 可对照[站口词条](../Park_14/Type/Copy.csv)复核公共导视和独立关字。

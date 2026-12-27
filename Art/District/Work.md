@@ -1,5 +1,21 @@
 # 首期园区 · 整合分工和交接
 
+## P16 · 2026-12-28　分包回传快照
+
+按仓库 d80bebb 及此前的回执核对。各组源件以仓库版本为准，云端小包含当前场景依赖。合并范围与分包自身报告分开登记。
+
+|组别和回执|已收到|本轮使用或下次复核|
+|---|---|---|
+|[A · OF_013 v02](https://github.com/CidsHo/KingofDelivery/blob/7282164/Art/AI_Tasks/A_OF012/A_OF013_v02/RETURN.md)|闸机、软包、轿厢、室内绿植|待比对办公大堂与 12F 候梯口。先用持袋人模检查对向会车及开门扫掠。|
+|[B · SH003 v03](https://github.com/CidsHo/KingofDelivery/blob/7282164/Art/AI_Tasks/B_SH003/B_SH003_v03/RETURN.md)|S03 双订单、C01 可换陈列|本轮引入三款 C01 器皿。复查 120 模块接口与库存差异，保留旧架。|
+|[C · Delivery v03](https://github.com/CidsHo/KingofDelivery/blob/d80bebb/Art/AI_Tasks/C_Delivery/C_Delivery_v03/RETURN.md)|新增四件近景模型和可调提绳|本轮仍引用 v02 Lite 杯袋。新近景件待复核。正式手骨挂点、抓取和手臂摆动待测。|
+|[D · Signs v02](https://github.com/CidsHo/KingofDelivery/blob/7282164/Art/AI_Tasks/D_Signs/D_Signs_v02/RETURN.md)|1207 分体门牌、站口灯箱和双语复查|待装到原墙检查滑块、背面、夜间和关字。|
+|[新工单 SH_B105](../AI_Tasks/SH_B105/TASK.md)|已准备提示词、技能和起步现场|由发包人分配。尚无领取人，不计完工。|
+
+A 至 D 均有提交。此处不代填签收，不代表整组资产已装进总场。下一轮公共空间先排 12F 电梯至 1206/1207 转角，再排茶水间和办公工位。
+
+<!-- END P16 -->
+
 **P15 · 2026-12-28**　整合组交付[联通场景及分件](../Park_15/README.md)。[A](../AI_Tasks/A_OF012/STATUS.md) 已接 OF_013，[B](../AI_Tasks/B_SH003/STATUS.md) 已[首交 S03 双订单](https://github.com/CidsHo/KingofDelivery/blob/80b1427/Art/AI_Tasks/B_SH003/B_SH003_v03/RETURN.md)，与本期 South 路线起点相符，待单独装配复核，C01 仍在制作，[C](../AI_Tasks/C_Delivery/STATUS.md) 已接包装 v02。[D](../AI_Tasks/D_Signs/STATUS.md) 补齐首轮归档核验，第二轮仍待接收。沿用各组已读基准，增加 P15 候梯、背面、持物、转向和双语灯箱复核位置。
 
 **P14 · 2026-12-28**　整合组在[原总装](../Park_13/README.md)基础上交付[站体与景观](../Park_14/README.md)、入库用静态分件、6 条相机路线和全区复查。地面、车站和绿地同步替换。A、B、C、D 各组未见新回执，沿用原任务编号。将新增站名、出口与关字样例补充到 D 组现有任务中。

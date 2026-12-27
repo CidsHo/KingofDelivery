@@ -1,0 +1,11 @@
+zone,axis,from_m,to_m,centre_m,edge_L,edge_R,clear_m,centred_m,target_m,left_limit,right_limit
+Concourse,Y,-35,-6,-18.72,-20.5675,-16.243,4.3245,3.695,3.2,P15 Market Personal menu frames and heading signs,P15 Market Shop spill and receiving trolleys
+Flowers_entry,X,-21.872,-21.152,-17.53,-19.5355,-15.5245,4.011,4.011,2.2,P15 Market 16 F construction,P15 Market 16 F construction
+Flowers_pass,X,-23.53,-21.157,-17.53,-18.73,-16.3061,2.4239,2.4,2.2,F_Service_Enamel_0008,F_Cut_Sun_0003
+Flowers_turn,X,-23.36,-21.56,-17.53,-18.73,-16.3061,2.4239,2.4,1.8,F_Service_Enamel_0008,F_Cut_Sun_0003
+Flowers_staff,Y,-20.87,-18.03,-23.825,-24.4435,-23.2495,1.194,1.151,0.95,F_Service_Enamel_0001,F_Service_Enamel_0007
+Books_entry,X,-16.356,-15.314,-30.64,-32.5705,-28.7095,3.861,3.861,2.2,P15 Market 16 B construction,P15 Market 16 B construction
+Books_cross,X,-16.24,-7.35,-30.64,-31.884,-29.396,2.488,2.488,2.2,P15 Market 16 B construction,P15 Market 16 B construction
+Books_transverse,Y,-35.03,-26.35,-11.851,-12.6545,-11.0095,1.645,1.607,1.45,B_Desk172_0001,B_Desk172_0002
+Books_turn,X,-12.84,-11.04,-30.64,-32.4415,-28.8385,3.603,3.603,1.8,B_Desk172_0003,B_Desk172_0001
+Books_rear,X,-8.993,-7.31,-30.64,-31.884,-29.396,2.488,2.488,2.2,P15 Market 16 B construction,P15 Market 16 B construction

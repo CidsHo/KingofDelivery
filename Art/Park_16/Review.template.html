@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B1 两店复核 · KingofDelivery</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#182f29;background:#f4f3ec;font:16px/1.7 'Microsoft YaHei','PingFang SC',system-ui,sans-serif}
+header{background:#123c34;color:#f9f5e9;padding:22px 0}
+.wrap{width:min(1420px,94%);margin:auto}
+header .wrap,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,2.5vw,36px);font-weight:600;letter-spacing:.035em}
+h2{font-size:24px;line-height:1.4}small,.meta{font:600 12px/1.55 ui-monospace,monospace;letter-spacing:.1em;color:#d5bd88}
+header p{font-size:13px;color:#d0ddd2}
+nav,.control{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+nav{padding:18px 0}button{font:inherit;border:1px solid #aabaaf;background:transparent;padding:7px 14px;border-radius:3px;color:#22483e;font-size:14px;cursor:pointer;white-space:nowrap}
+button[aria-pressed=true],button:hover{color:#fff;background:#235343;border-color:#235343}
+.grid{display:grid;grid-template-columns:minmax(0,2.65fr) minmax(260px,1fr);gap:25px;align-items:start}
+#stage{display:grid;position:relative;overflow:hidden;user-select:none;isolation:isolate;--split:32%;background:#eee8da}
+#stage img{object-fit:contain;width:100%;grid-area:1/1;pointer-events:none}
+#base{clip-path:inset(0 calc(100% - var(--split)) 0 0);position:absolute;inset:0;height:100%}
+#cut{position:absolute;left:var(--split);top:0;bottom:0;width:2px;background:white;box-shadow:0 0 5px #0005}
+#cut:after{content:'↔';background:#fff;width:36px;line-height:36px;text-align:center;border-radius:50%;position:absolute;left:-17px;top:46%;font-weight:bold;font-size:21px}
+#range{position:absolute;inset:0;margin:0;width:100%;height:100%;appearance:none;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#range::-webkit-slider-thumb{appearance:none;width:1px;height:2000px}
+#stage:focus-within{outline:2px solid #bd7a31}
+#caption{margin-top:9px}
+#caption span{font-size:13px;color:#40574e}
+main aside{border-top:3px solid #174839;padding:16px 3px}
+#info{margin-top:14px;line-height:1.9}
+.desc{font-size:14px;color:#4b6257}
+dl{margin:24px 0 13px}dl div{display:flex;justify-content:space-between;gap:6px;align-items:baseline;border-top:1px solid #cdd3c5;padding:11px 0}
+dt{font-size:14px}dd{font-size:18px;font-weight:600;margin:0;font-variant-numeric:tabular-nums;text-align:right}
+footer{margin:24px auto;padding:15px 0;border-top:1px solid #bfcabe;font-size:13px;color:#566a60}
+[hidden]{display:none!important}
+@media(max-width:850px){.grid{display:block}aside{margin-top:15px}header{padding:14px 0}nav{flex-wrap:nowrap;overflow-x:auto}button{padding:6px 10px}header p{display:none}.row{gap:8px}}
+</style>
+<header><div class="wrap"><div><small>KING OF DELIVERY　/　P16　•　B1</small><h1>从内街走进花店与书店</h1></div><p>场景实拍　·　米制　·　Blender 4.3.2　/　Cycles</p></div></header>
+<main class="wrap">
+<nav aria-label="复核位置" id="tabs"></nav>
+<div class="grid">
+<section><div id="stage"><img id="newer" alt=""><img id="base" alt=""><div id="cut"></div><input type="range" min="0" max="100" value="32" id="range" aria-label="拖动比较两张实拍"></div>
+<div class="row" id="caption"><span id="shot"></span><div class="control" id="control"><button id="left"></button><button id="split">拖动对照</button><button id="right"></button></div></div>
+</section>
+<aside><h2 id="headline"></h2><p id="info"></p><dl id="spec"></dl><p id="note" class="desc"></p></aside></div>
+<footer>相机均使用 36 mm 传感器宽度。对照图保持原机位和焦距，采样数与像素数可能不同。静态净空结果只覆盖标注区域。角色为测量代理，游戏内动画、碰撞、材质与性能待 UE 5.9 实测。</footer>
+</main>
+<script>
+const frames=__FRAMES__;
+const entries=[
+['花束','Bouquet_Day','Old_Bouquet_Day','P15','P16','1.53 m  /  36 mm','花束从桶底开始长','把桶、包装和切枝分开。层叠卷瓣、不同开度、跳出轮廓的配叶和错落的花头，来自枝条与花瓣自身的几何。',['切枝类型|7 种 + 包扎变体','展台高度|42 / 68 / 86 cm','供货状态|散卖 · 包扎 · 售空'],'看花瓣边缘、露出的切茎和桶口厚度。花叶没有逐片做物理碰撞，极近距离仍需人工整理。'],
+['书架','Shelf_Day','Old_Shelf_Day','P15','P16','1.53 m  /  32 mm','把同一套书留在一起','连续册集中，散本分组。让翻看过的书稍微探出，末本斜靠，平放的书露出书芯和封面。',['书架|14 组','近景母件|16 种','单册摆放|1,823 本'],'轻量版共用单材质和 16 个中景网格。此处是近景源模型，书脊只用几何装饰。'],
+['拿袋错身','FlowerFit_Day','Flowerhall_Day','空场','有人','1.53 m  /  23 mm','两人同时进出花店','把持袋者、对向顾客与操作员放回场景，柜前和工作区分别测量。',['门口净开|4.01 m','柜前连续净宽|2.42 m','该站位两人间隔|0.45 m'],'柜后约 1.19 m，按单人备货。打开或关闭 16 Fit 集合可以复核。'],
+['两店平面','Fit','','','','同一比例  /  向上为入店','沿整段量净宽','浅绿部分是通行试摆带，圆圈表示转身测试位置。先保持外墙、后墙和楼板，再调整门与货架。',['持袋试排带|0.95 m','两人试排带|2.20 m','转身圆直径|1.80 m'],'采用网格三角面保守投影和地面、净高抽样。该组数值为项目试摆假设。'],
+['书店入口','ReaderFit_Day','','','','1.53 m  /  22 mm','进出和选书分开','两侧停留和结账，中央直通另一条商场通道。入口摆放两名测量人模，店内还有一位停留读者。',['入口净宽|3.86 m','贯通连续净宽|2.49 m','该站位两人间隔|0.44 m'],'后门和前门都向橱窗一侧收起。当前验的是全开位置。'],
+['书店内部','Bookroom_Day','','','','1.53 m  /  24 mm','从前场看向后门','两排展桌之间保留横向穿行路径。翻阅册、桌灯、未收杯子和下层存书单独摆放。',['租区宽度|10.62 m','租区进深|8.49 m','横向连续净宽|1.65 m'],'横走道比贯通主通道窄，按单向绕行与选书安排。'],
+['公共内街','Lane_Day','Old_Lane_Day','P15','P16','1.53 m  /  22 mm','把店外陈列让给行人','西侧内街复查范围从 Y −35 m 到 −6 m。腾出门前位置，保留消防设施。',['旧连续净宽|3.55 m','新连续净宽|4.32 m','以旧轴线居中的净宽|3.70 m'],'连续净宽取整段的共同可通行区间。沿旧中线向两边等宽展开时，可用宽度会小一些。'],
+['营业昼夜','Flowerhall_Night','Flowerhall_Day','10:15','21:30','1.53 m  /  23 mm','地下店铺的营业照明','保持机位和曝光。地下商铺白天与晚间都在营业，门口的暖光跟随项目时钟变化。',['白天帧|615','夜间帧|1290','时钟|0 – 1440'],'观察入口暖光和橱窗反射。这是地下营业时段的局部变化，未模拟闭店。'],
+['装帧近景','Binding_Day','','','','1.46 m  /  54 mm','近看书背和层板','把书衣、书芯、头尾、脊线与装饰分别处理。搁板有边条、灯槽和调节孔。',['近景展开|983,896 面','中景展开|95,894 面','中景材质|1 个'],'这里只计算书本的三角面。离线网格统计不能代表目标设备的实测帧时间。']
+];
+const el=id=>document.getElementById(id);
+let tab=0;
+function set(v){el('range').value=v;el('stage').style.setProperty('--split',v+'%');el('cut').hidden=v==0||v==100}
+function select(i){
+ tab=i;
+ let [title,front,behind,left,right,shot,heading,body,stats,note]=entries[i]
+ el('newer').src=frames[front];el('newer').alt=title+' '+right;
+ let pair=!!behind
+ el('control').hidden=el('range').hidden=el('base').hidden=!pair
+ if(pair){el('base').src=frames[behind];el('base').alt=title+' '+left}
+ el('left').textContent=left;el('right').textContent=right
+ el('shot').textContent=shot+(pair?'　·　左 '+left+'　/　右 '+right:'')
+ el('headline').textContent=heading;el('info').textContent=body
+ el('spec').innerHTML=stats.map(s=>'<div><dt>'+s.split('|')[0]+'</dt><dd>'+s.split('|')[1]+'</dd></div>').join('')
+ el('note').textContent=note
+ Array.from(el('tabs').children).forEach((n,t)=>n.setAttribute('aria-pressed',String(t===i)))
+ set(behind&&i!==2?30:0)
+}
+entries.forEach(([name],i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>select(i);el('tabs').appendChild(btn)})
+el('left').onclick=()=>set(100);el('right').onclick=()=>set(0);el('split').onclick=()=>set(50);el('range').oninput=e=>set(e.target.value);
+select(0)
+</script></html>

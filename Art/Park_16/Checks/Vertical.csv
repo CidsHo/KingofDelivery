@@ -1,0 +1,11 @@
+zone,floor_points,floor_low_m,floor_high_m,overhead_m
+Concourse,873,0.0,0.0049,3.8921
+Flowers_entry,27,0.0,0.012,2.77
+Flowers_pass,75,0.0,0.0128,2.7692
+Flowers_turn,60,0.006,0.0128,2.7692
+Flowers_staff,90,0.006,0.006,3.626
+Books_entry,36,0.0,0.0128,2.7692
+Books_cross,270,0.0,0.0128,2.6242
+Books_transverse,264,0.006,0.006,3.626
+Books_turn,60,0.006,0.006,3.413
+Books_rear,54,0.0,0.006,2.631
