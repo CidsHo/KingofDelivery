@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云庭园 · 沿街细节 / KingofDelivery 23</title>
+<style>
+:root{color-scheme:light;--ink:#183635;--soft:#566860;--sheet:#faf9f4;--paper:#f1f0e8;--line:#d5d9cd;--red:#a44222;--dash:#dadfd5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--sheet);font:15px/1.65 "PingFang SC","Microsoft Yahei","Noto Sans CJK SC",system-ui,sans-serif}button,select{font:inherit;color:inherit;cursor:pointer;background:none;border:0;border-radius:4px}button:hover{background:#e1e9e0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #cb7148;outline-offset:2px}
+main,header,footer{width:min(1280px,92%);margin:auto}header,nav,.line,.label,.legend,.info,.play,.modes{display:flex;align-items:center}header{height:70px;justify-content:space-between;border-bottom:1px solid var(--line)}.brand,.mono,.label,.sub,.index{font:600 12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.06em}.brand{font-size:14px;letter-spacing:.03em}.brand em{font-style:normal;color:var(--red);margin-left:9px}nav{gap:22px;font-size:14px}.mast{display:flex;justify-content:space-between;align-items:end;margin:28px 0 20px;gap:20px}h1,h2,h3,p{margin:0}h1,h2{font-weight:620;letter-spacing:-.032em;line-height:1.25}h1{font-size:clamp(29px,3.2vw,48px)}h2{font-size:clamp(23px,2.1vw,36px)}h3{font-size:21px;font-weight:630}.label{color:var(--red);gap:11px;margin-bottom:10px;letter-spacing:.14em}.label:before{content:"";width:27px;height:2px;background:currentColor}p{color:var(--soft);font-size:14px;max-width:58ch;line-height:1.8}.intro{max-width:35em}
+.gallery,.map{display:grid;gap:26px;grid-template-columns:minmax(0,3.1fr) minmax(257px,1fr)}.canvas{position:relative;background:#212b29;aspect-ratio:5/3;overflow:hidden;border-radius:7px;isolation:isolate}.canvas img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}#after{clip-path:inset(0 0 0 var(--cut,100%))}#bar{position:absolute;background:#fffae9;width:2px;inset:0 auto 0 var(--cut,50%);box-shadow:0 0 5px #0005}#bar:after{content:'‹  ›';position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);height:36px;width:36px;border-radius:50%;background:#fffae9;color:#263831;text-align:center;font:600 21px/34px Arial}#wipe{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0}#stamp{position:absolute;bottom:15px;left:15px;color:#fff;background:#102722be;padding:6px 11px;border-radius:3px;pointer-events:none;font-size:12px}#zoom{position:absolute;right:14px;top:14px;color:white;background:#102722bd;border:1px solid #fff5;font-size:13px;padding:5px 12px}
+.view{min-width:0}.rail{display:flex;flex-direction:column;align-items:flex-start;padding:18px 0 0;gap:13px}.index{color:var(--red)}.modes{padding:4px;background:#e9ede5;gap:3px;max-width:100%;border-radius:6px}.modes button{font-size:13px;font-weight:550;padding:6px 12px}.modes button[aria-pressed=true],button.primary{background:var(--ink);color:white}.modes button:disabled{opacity:.3;cursor:default}.line{justify-content:space-between;gap:10px;flex-wrap:wrap}.arrows{display:flex;gap:6px}.arrows button{display:grid;place-items:center;border:1px solid #cbd4ca;min-width:42px;height:37px;font:18px Arial}.rail .line{width:100%;border-top:1px solid var(--line);padding-top:16px;margin-top:auto}.rail p{min-height:4em}.rail a{font-size:14px;color:#2a6c60;font-weight:550}#strip{display:flex;gap:10px;overflow:auto;padding:14px 1px 10px;scrollbar-width:thin;scrollbar-color:#bdc6b9 transparent}#strip button{text-align:left;padding:0 0 3px;min-width:123px;max-width:123px;position:relative;overflow:hidden;border-radius:4px 4px 0 0;color:var(--soft);border-bottom:3px solid transparent}
+#strip img{width:100%;height:68px;object-fit:cover;display:block;border-radius:3px}#strip span{display:block;font-size:12px;padding:4px 3px 0;white-space:nowrap}#strip button[aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--red)}#strip i{position:absolute;top:4px;right:4px;background:#132820bd;color:white;font:11px/18px Arial;border-radius:4px;padding:0 4px}.section{margin-top:48px;border-top:1px solid var(--line);padding-top:24px}.section h2{margin:0 0 18px}.map{grid-template-columns:minmax(0,2.45fr) minmax(278px,1fr)}.mapframe{align-self:start;background:#e9e7dd;border-radius:7px;overflow:hidden}#plan{display:block;width:100%;height:auto;user-select:none}#plan text{pointer-events:none}#plan [data-key]{cursor:pointer}#plan [data-key]:hover{fill:var(--red)}.panel{padding-top:8px}.panel select{width:100%;border:1px solid #c7cfc2;padding:10px 11px;color:#183d33;background:#fffefa;font-weight:550;margin:7px 0 13px}.panel label{font-size:13px;font-weight:bold}.info{gap:10px;flex-wrap:wrap}.info button{padding:4px 8px;font-size:13px;border:1px solid var(--line)}.big{font-weight:600;font-size:clamp(40px,4vw,57px);line-height:1.28;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.big small{font-weight:400;font-size:19px;margin-left:6px}.play{gap:11px;margin:12px 0}.primary{padding:7px 14px;white-space:nowrap;font-size:14px}.play input{accent-color:var(--red);width:100%;min-width:0}.panel hr{height:1px;border:0;background:var(--line);margin:19px 0}.legend{gap:14px;flex-wrap:wrap;font-size:12px;padding:10px 0 0}.legend i{display:inline-block;width:10px;height:10px;background:var(--c);margin-right:5px;border-radius:2px}.sub{font-size:11px;color:#587369;word-break:break-word;letter-spacing:0}.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:27px}.meta h3{font-size:17px;margin-bottom:7px}footer{margin:38px auto 0;border-top:1px solid var(--line);padding:24px 0 40px;color:var(--soft);font-size:12px}
+.canvas:fullscreen{border-radius:0;background:black}.canvas:fullscreen img{object-fit:contain}.canvas.large{position:fixed;inset:0;z-index:20;border-radius:0;aspect-ratio:auto}.canvas.large img{object-fit:contain}
+@media(max-width:930px){.gallery{grid-template-columns:1fr;gap:10px}.rail{display:grid;grid-template-columns:1fr auto;padding-top:0;gap:8px}.rail .line,.rail p{grid-column:1/-1}.rail .line{padding-top:6px}.rail .index{display:none}.rail p{min-height:auto;max-width:100%}.map{grid-template-columns:1.65fr 1fr;gap:18px}.panel{padding-top:0}.intro{max-width:47%}.section{margin-top:32px}}
+@media(max-width:710px){header{height:55px}nav{gap:12px;font-size:13px}.brand{font-size:12px}.mast{display:block;margin:19px 0 15px}.intro{margin-top:9px;max-width:100%}p{font-size:13px}.rail{display:flex;gap:8px}.rail h3{font-size:20px}.rail .modes{order:-1;margin:1px 0}.map,.meta{grid-template-columns:1fr;gap:15px}.modes button{padding:5px 10px}#strip button{min-width:100px}#strip img{height:55px}.legend{gap:9px}.section{margin-top:25px;padding-top:21px}.line .mono{font-size:11px}.panel hr{margin:15px 0}.panel .info{gap:6px}#stamp{bottom:9px;left:9px;padding:3px 7px;font-size:11px}#zoom{right:7px;top:7px;padding:3px 8px;font-size:11px}}
+.modes{flex-wrap:wrap}.modes button{padding:7px 9px}.modes button:disabled{cursor:default;opacity:.46}#stamp{pointer-events:none}.rail{min-width:0}</style>
+<header><a class="brand" href="#top">KingofDelivery <em>P23</em></a><nav><a href="#photos">街景</a><a href="#routes">路线</a><a href="#notes">制作记录</a></nav></header>
+<main id="top"><div class="mast" id="photos"><div><div class="label">YUNTING / 01</div><h1>云庭园沿街细节</h1></div><p class="intro">选择「对照」拖动分界线，左边是上一版，右边是本次细化。带 ◐ 的机位还可以查看夜景。</p></div>
+<section class="gallery"><div class="view"><div id="canvas" class="canvas"><img id="before" alt=""><img id="after" alt=""><div id="bar" hidden></div><input id="wipe" aria-label="左 P22 原版与右 P23 新版分界线" type="range" min="0" max="100" value="50" hidden><div id="stamp" class="mono"></div><button id="zoom">放大</button></div></div>
+<aside class="rail"><div class="index" id="count"></div><h3 id="title"></h3><div class="modes"><button data-m="0">P23 新版</button><button data-m="1">P22 原版</button><button data-m="2">对照</button><button data-m="3">夜景</button></div><p id="desc"></p><a href="#routes" id="here">查看这条路线 ↘</a><div class="line"><span id="camera" class="mono"></span><div class="arrows"><button id="prev" title="上一个机位" aria-label="上一个机位">←</button><button id="next" title="下一个机位" aria-label="下一个机位">→</button></div></div></aside>
+</section><div id="strip" aria-label="机位列表"></div>
+<section id="routes" class="section"><div class="label">WALK / 02</div><h2>从街区走到 A 座</h2><div class="map"><div><div class="mapframe">__MAP__</div>
+<div class="legend"><span><i style="--c:#17383c"></i>核心区</span><span><i style="--c:#568475"></i>住宅</span><span><i style="--c:#506d85"></i>办公</span><span><i style="--c:#c68c60"></i>商铺</span><span><i style="--c:#256184"></i>公交</span><span><i style="--c:#b53d19"></i>步行路线</span><span><i style="--c:#c0c6c1"></i>外景楼</span></div></div>
+<div class="panel"><label for="pick">选择起点，或点选图中楼栋和服务点</label><select id="pick"></select><div class="info"><button data-start="Desk">东庭</button><button data-start="Cafe">南街</button><button data-start="Garden">西里</button><button data-start="Parcel">北园</button><button data-start="S03 counter">取餐台</button></div>
+<hr><div class="big"><span id="meters"></span><small>米</small></div><p id="routeName"></p><div class="play"><button class="primary" id="go">演示</button><input aria-label="路线进度" id="scrub" type="range" min="0" max="1000" value="0"></div><div class="line"><span id="elapsed" class="mono"></span><span class="mono">A 座办公门口</span></div>
+<hr><div class="info"><button id="near">定位最窄处</button><span id="margin" class="mono"></span></div>
+<p id="hint"></p>
+<hr><p>地图演示到西南办公门口。进入大堂后沿内廊乘梯，出梯走到 1206 交付位。可在总装选中下方相机，调节 Walk_m 检查完整路径。</p><div class="sub" id="walkname"></div></div></div></section>
+<section id="notes" class="section"><div class="label">SCENE / 03</div><h2>交付边界</h2><div class="meta">
+<div><h3>街边的七种生意</h3><p>咖啡、果蔬、花卉、书屋、单车、驿站和商务服务分别布置。新机位只展示新版。旧机位保留了原来的位置、焦距与拍摄时间，材质、光照与曝光随版本调整。</p></div>
+<div><h3>可重复摆放的细节</h3><p>总装使用了 87 种本批组件。店招、站表和营业时间独立出图。邻近的 11 处门廊、4 处公交站和 15 处街铺后立面一起更新。</p></div>
+<div><h3>怎么看这组图</h3><p>使用 Blender 总装分区渲染并降噪，省去部分远景和室内物件。地图展示静态几何检查过的室外路线。实际碰撞、导航、光照与帧率还需在 UE 中验证。</p></div>
+</div></section></main><footer class="mono">KINGOFDELIVERY　 /　 ART P23　 /　 BLENDER 4.3.2　 /　 CYCLES</footer>
+<script>
+const frames=__FRAMES__,paths=__ROUTES__,names=__NAMES__;
+const $=s=>document.getElementById(s), $$=s=>[...document.querySelectorAll(s)];
+let current=0,mode=0,timer=0,run=0,total=0;
+for(let i=0;i<frames.length;i++){
+ const a=frames[i],b=document.createElement('button');b.innerHTML='<img alt="" src="'+a.day+'"><span>'+a.short+'</span>'+(a.night?'<i>◐</i>':'');b.onclick=()=>show(i);$('strip').append(b)
+}
+function light(m){
+ const f=frames[current];
+ mode=((m===1||m===2)&&!f.prev || m===3&&!f.night)?0:m;
+ const split=mode===2, first=mode===1||split?f.prev:mode===3?f.night:f.day;
+ if($('before').getAttribute('src')!==first)$('before').src=first;
+ if($('after').getAttribute('src')!==f.day)$('after').src=f.day;
+ $('desc').textContent=f.desc+(mode===3?' 本机位检查夜间照明。店内仍保留展示状态，未按营业时间切换。':'');
+ $('before').alt=f.title+[' 本版',' 原版',' 原版',' 夜间'][mode];$('after').alt=f.title+' 本版';
+ $('wipe').hidden=$('bar').hidden=$('after').hidden=!split;
+ $('canvas').style.setProperty('--cut',(split?$('wipe').value:100)+'%');
+ $('stamp').textContent=['P23　/　10:15','P22　/　10:15','P22　←　│　→　P23','P23　/　21:30'][mode];
+ $$('[data-m]').forEach((b,i)=>{b.disabled=!!(i===3?!f.night:i>0&&!f.prev);b.setAttribute('aria-pressed',String(mode===i))})
+}
+function show(i){
+ current=(i+frames.length)%frames.length;const f=frames[current];
+
+ $('title').textContent=f.title;$('desc').textContent=f.desc;$('count').textContent=(current+1+'').padStart(2,'0')+' / '+frames.length+'　'+f.sector;
+ $('camera').textContent=f.key==='District'?'区域鸟瞰':'眼高 1.53 m　/　'+f.lens+' mm';
+ $('here').textContent='从'+names[f.start].replace(/^[A-Z][0-9]{2}  /,'')+'走到 A 座 ↘';
+ $$('#strip button').forEach((b,j)=>b.setAttribute('aria-pressed',String(current===j)));
+ const t=$('strip').children[current];$('strip').scrollLeft=t.offsetLeft-$('strip').offsetLeft-$('strip').clientWidth*.4;light(mode);select(f.start)
+}
+$('wipe').oninput=()=>light(2);$$('[data-m]').forEach((b,i)=>b.onclick=()=>light(i));$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1);
+$('zoom').onclick=()=>{let big=$('canvas').classList.toggle('large');$('zoom').textContent=big?'收起':'放大';document.body.style.overflow=big?'hidden':''};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('canvas').classList.contains('large'))$('zoom').click();if(/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1)});
+for(const [id,t] of Object.entries(names))$('pick').add(new Option(t,id));
+function stop(){cancelAnimationFrame(timer);timer=0;$('go').textContent='演示'}
+function select(k){
+ stop();$('pick').value=k;const s=paths[k],line=s.p.map(([x,y])=>x+','+(-y)).join(' ');
+ ['base','line','done'].forEach(n=>$('route'+n).setAttribute('points',line));total=$('routeline').getTotalLength();
+ run=s.d;$('meters').textContent=run.toFixed(1);$('routeName').textContent=names[k]+' → A 座西南门';$('walkname').textContent='P22 Walk '+k;
+ $('margin').textContent='余量 '+(100*s.clear).toFixed(1)+' cm';
+ $('hint').textContent='从起点走 '+s.near.toFixed(1)+' 米时最靠近障碍物。按直径 70 厘米的测试体估算侧向余量，未计脚下台阶和动态物件。';
+ $('near').onclick=()=>{stop();progress(s.near/run)};
+ $('scrub').value=0;progress(0)
+}
+function progress(v){
+ const p=$('routeline').getPointAtLength(total*v);$('runner').setAttribute('cx',p.x);$('runner').setAttribute('cy',p.y);
+ $('routedone').setAttribute('stroke-dasharray',(v*total)+' '+(total+.2));$('elapsed').textContent=(v*run).toFixed(1)+' m';$('scrub').value=Math.round(1000*v)
+}
+$('scrub').oninput=()=>{stop();progress($('scrub').value/1000)};$('pick').onchange=e=>select(e.target.value);
+$('go').onclick=()=>{if(timer)return stop();let at=Number($('scrub').value)/1000;if(at>=1)at=0;const start=performance.now();$('go').textContent='暂停';
+ function tick(t){const f=Math.min(1,at+(t-start)/Math.max(4500,run*54));progress(f);if(f===1)stop();else timer=requestAnimationFrame(tick)}timer=requestAnimationFrame(tick)};
+$$('[data-start]').forEach(b=>b.onclick=()=>select(b.dataset.start));$('plan').onclick=e=>{if(e.target.dataset.key)select(e.target.dataset.key)};
+$('here').onclick=()=>select(frames[current].start);show(0);
+</script></html>

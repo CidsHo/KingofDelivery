@@ -1,0 +1,88 @@
+﻿Name,Category,Width_m,Depth_m,Height_m,Faces,Instances,Source
+SM_P23_Air slot,01 Street,1.164,0.1615,1.106,156,22,KingofDelivery
+SM_P23_Bottle 0,02 Merchandise,0.0775,0.0775,0.1727,236,21,KingofDelivery
+SM_P23_Bottle 1,02 Merchandise,0.0954,0.0954,0.2245,236,23,KingofDelivery
+SM_P23_Bottle 2,02 Merchandise,0.0775,0.0775,0.2764,236,23,KingofDelivery
+SM_P23_Bottle 3,02 Merchandise,0.0954,0.0954,0.1727,236,21,KingofDelivery
+SM_P23_Condenser,01 Street,1.0708,0.4006,0.638,1320,131,KingofDelivery
+SM_P23_Cover,01 Street,0.7516,0.7516,0.017,2166,16,KingofDelivery
+SM_P23_Dosing grinder,02 Merchandise,0.274,0.347,0.665,1055,1,KingofDelivery
+SM_P23_Gully,01 Street,0.406,0.677,0.0275,224,88,KingofDelivery
+SM_P23_Intercom,01 Street,0.411,0.276,0.6095,286,22,KingofDelivery
+SM_P23_Leaf 0,02 Merchandise,0.0682,0.1061,0.0135,20,121,KingofDelivery
+SM_P23_Leaf 1,02 Merchandise,0.0451,0.1369,0.0135,20,127,KingofDelivery
+SM_P23_Leaf 2,02 Merchandise,0.0507,0.1093,0.0135,20,116,KingofDelivery
+SM_P23_Leaf 3,02 Merchandise,0.0677,0.1086,0.0135,20,137,KingofDelivery
+SM_P23_Leaf 4,02 Merchandise,0.0666,0.1382,0.0135,20,119,KingofDelivery
+SM_P23_Lidded cup 0,02 Merchandise,0.094,0.094,0.1385,486,3,KingofDelivery
+SM_P23_Lidded cup 1,02 Merchandise,0.094,0.094,0.1385,486,3,KingofDelivery
+SM_P23_Lidded cup 2,02 Merchandise,0.094,0.094,0.1385,486,4,KingofDelivery
+SM_P23_Lidded cup 3,02 Merchandise,0.094,0.094,0.1385,486,2,KingofDelivery
+SM_P23_Pinch pouch 0,02 Merchandise,0.134,0.099,0.211,60,21,KingofDelivery
+SM_P23_Pinch pouch 1,02 Merchandise,0.134,0.099,0.211,60,21,KingofDelivery
+SM_P23_Pinch pouch 2,02 Merchandise,0.134,0.099,0.211,60,23,KingofDelivery
+SM_P23_Pinch pouch 3,02 Merchandise,0.134,0.099,0.211,60,20,KingofDelivery
+SM_P23_Pinch pouch 4,02 Merchandise,0.134,0.099,0.211,60,16,KingofDelivery
+SM_P23_Potting stand,02 Merchandise,1.14,0.4395,0.86,132,2,KingofDelivery
+SM_P23_Ribbed pot 0,02 Merchandise,0.3167,0.3167,0.304,517,26,KingofDelivery
+SM_P23_Ribbed pot 1,02 Merchandise,0.4161,0.4161,0.474,517,15,KingofDelivery
+SM_P23_Ribbed pot 2,02 Merchandise,0.5154,0.5154,0.627,517,2,KingofDelivery
+SM_P23_Rose 0,02 Merchandise,0.0736,0.0741,0.0727,352,20,KingofDelivery
+SM_P23_Rose 1,02 Merchandise,0.074,0.0744,0.0727,352,34,KingofDelivery
+SM_P23_Rose 2,02 Merchandise,0.0744,0.0741,0.0727,352,45,KingofDelivery
+SM_P23_Rose 3,02 Merchandise,0.0743,0.0743,0.0727,352,27,KingofDelivery
+SM_P23_Spine 0,02 Merchandise,0.042,0.169,0.223,48,85,KingofDelivery
+SM_P23_Spine 1,02 Merchandise,0.042,0.169,0.223,48,112,KingofDelivery
+SM_P23_Spine 2,02 Merchandise,0.042,0.169,0.223,48,107,KingofDelivery
+SM_P23_Spine 3,02 Merchandise,0.042,0.169,0.223,48,90,KingofDelivery
+SM_P23_Spine 4,02 Merchandise,0.042,0.169,0.223,48,118,KingofDelivery
+SM_P23_Spine 5,02 Merchandise,0.042,0.169,0.223,48,114,KingofDelivery
+SM_P23_Spine 6,02 Merchandise,0.042,0.169,0.223,48,97,KingofDelivery
+SM_P23_Supply louver,01 Street,0.856,0.2325,1.04,144,6,KingofDelivery
+SM_P23_Tactile panel,01 Street,0.3938,0.1568,0.008,112,28,KingofDelivery
+SM_P23_Takeout 0,02 Merchandise,0.269,0.1795,0.3488,538,4,KingofDelivery
+SM_P23_Takeout 1,02 Merchandise,0.269,0.1795,0.3818,538,3,KingofDelivery
+SM_P23_Takeout 2,02 Merchandise,0.269,0.1795,0.3158,538,3,KingofDelivery
+SM_P23_Timber baffle,01 Street,0.601,0.288,2.839,240,70,KingofDelivery
+SM_P23_Two tier case,02 Merchandise,1.59,0.594,0.512,491,1,KingofDelivery
+SM_P23_bananas_2,04 Produce,0.1337,0.2229,0.1789,6500,18,bananas
+SM_P23_binder_notebook_0,03 Equipment,0.3653,0.2,0.0178,4600,3,binder_notebook
+SM_P23_cardboard_box_01,03 Equipment,0.3872,0.5159,0.3418,9500,49,cardboard_box_01
+SM_P23_carrot_cake,04 Produce,0.2251,0.2254,0.0975,4600,2,carrot_cake
+SM_P23_croissant,04 Produce,0.2,0.0755,0.062,1990,6,croissant
+SM_P23_flower_heliophila_2,05 Planting,0.343,0.2738,0.2697,9499,73,flower_heliophila
+SM_P23_flower_ursinia_0,05 Planting,0.4254,0.3433,0.1642,10631,31,flower_ursinia
+SM_P23_flower_ursinia_1,05 Planting,0.2772,0.2598,0.1313,5806,46,flower_ursinia
+SM_P23_flower_ursinia_2,05 Planting,0.261,0.1986,0.1496,4257,34,flower_ursinia
+SM_P23_food_apple_01,04 Produce,0.0976,0.0959,0.0854,4600,60,food_apple_01
+SM_P23_grass_medium_01_0,05 Planting,0.3171,0.3266,0.1467,4600,56,grass_medium_01
+SM_P23_hamburger_buns_0,04 Produce,0.1042,0.1138,0.0633,3888,2,hamburger_buns
+SM_P23_hamburger_buns_1,04 Produce,0.1108,0.1059,0.0578,3950,2,hamburger_buns
+SM_P23_hamburger_buns_2,04 Produce,0.1074,0.0982,0.0573,3750,2,hamburger_buns
+SM_P23_lemon,04 Produce,0.0687,0.0683,0.0954,4012,30,lemon
+SM_P23_metal_toolbox,03 Equipment,0.4,0.2705,0.3047,9499,1,metal_toolbox
+SM_P23_office_notepads_4,03 Equipment,0.1956,0.1123,0.0,120,4,office_notepads
+SM_P23_office_notepads_7,03 Equipment,0.0718,0.0718,0.022,12,7,office_notepads
+SM_P23_office_notepads_8,03 Equipment,0.2233,0.3073,0.01,12,2,office_notepads
+SM_P23_periwinkle_plant_0,05 Planting,0.2608,0.3207,0.3972,6499,99,periwinkle_plant
+SM_P23_periwinkle_plant_1,05 Planting,0.2311,0.2248,0.4107,6499,36,periwinkle_plant
+SM_P23_periwinkle_plant_2,05 Planting,0.1675,0.1466,0.3002,5338,41,periwinkle_plant
+SM_P23_periwinkle_plant_3,05 Planting,0.1558,0.1842,0.265,4108,44,periwinkle_plant
+SM_P23_periwinkle_plant_4,05 Planting,0.1111,0.1409,0.2058,3078,14,periwinkle_plant
+SM_P23_plastic_crate_01,03 Equipment,0.2992,0.4127,0.2642,6500,7,plastic_crate_01
+SM_P23_plastic_crate_02,03 Equipment,0.5055,0.4055,0.2541,5840,12,plastic_crate_02
+SM_P23_potted_plant_01,05 Planting,0.5854,0.6335,1.3501,18500,17,potted_plant_01
+SM_P23_potted_plant_02,05 Planting,0.7008,0.6564,0.8417,18500,52,potted_plant_02
+SM_P23_potted_plant_04,05 Planting,0.1679,0.1848,0.2675,8929,15,potted_plant_04
+SM_P23_shrub_02_0,05 Planting,1.312,1.641,1.689,7590,101,shrub_02
+SM_P23_shrub_02_1,05 Planting,1.1102,1.2799,1.5063,5242,105,shrub_02
+SM_P23_shrub_02_2,05 Planting,1.7668,2.2851,1.3148,9234,100,shrub_02
+SM_P23_shrub_02_3,05 Planting,1.0802,1.098,1.2292,5188,75,shrub_02
+SM_P23_shrub_03_1,05 Planting,0.1843,0.1226,0.3525,2134,53,shrub_03
+SM_P23_spray_paint_bottles_0,03 Equipment,0.0656,0.0656,0.2286,2520,57,spray_paint_bottles
+SM_P23_spray_paint_bottles_1,03 Equipment,0.0656,0.0656,0.2286,2520,39,spray_paint_bottles
+SM_P23_strawberry_chocolate_cake,04 Produce,0.2434,0.2403,0.079,4599,2,strawberry_chocolate_cake
+SM_P23_sweet_potato,04 Produce,0.0581,0.061,0.1005,2042,30,sweet_potato
+SM_P23_trashbag,03 Equipment,0.5281,0.4629,0.575,4482,2,trashbag
+SM_P23_utility_box_02,03 Equipment,0.92,0.432,1.1203,4600,4,utility_box_02
+SM_P23_watering_can_metal_01,03 Equipment,0.191,0.4523,0.1968,4600,2,watering_can_metal_01

@@ -1,0 +1,12 @@
+{
+ "externalImages": [],
+ "cameraCount": 69,
+ "checks": 276,
+ "invalid": [],
+ "misses": [],
+ "largestError": 6.103582685541435e-06,
+ "missingObjects": [],
+ "wrongLinks": [],
+ "camera": "P23 West",
+ "linkedLibraries": 21
+}

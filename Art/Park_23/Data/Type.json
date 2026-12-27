@@ -1,0 +1,182 @@
+{
+ "MapNorth": [
+  "北园路",
+  "NORTH GARDENS",
+  "216",
+  "18514c"
+ ],
+ "MapEast": [
+  "科创东街",
+  "EAST CAMPUS",
+  "325",
+  "225060"
+ ],
+ "MapWest": [
+  "文林西路",
+  "WEST GARDENS",
+  "216",
+  "18514c"
+ ],
+ "MapSouth": [
+  "南街市集",
+  "SOUTH MARKET",
+  "325",
+  "83452e"
+ ],
+ "North": [
+  "云庭花园",
+  "YUNTING GARDENS",
+  "北",
+  "21473f"
+ ],
+ "South": [
+  "南里市集",
+  "SOUTH MARKET",
+  "S",
+  "87432d"
+ ],
+ "West": [
+  "文林里",
+  "WENLIN COURT",
+  "W",
+  "794937"
+ ],
+ "East": [
+  "云科中心",
+  "YUNKE BUSINESS PARK",
+  "E",
+  "193d49"
+ ],
+ "Cafe": [
+  "松间咖啡",
+  "PINE COFFEE",
+  "07",
+  "274437"
+ ],
+ "Parcel": [
+  "邻里驿站",
+  "PARCEL SERVICE",
+  "01",
+  "354f48"
+ ],
+ "Garden": [
+  "花木集",
+  "FLOWER MARKET",
+  "02",
+  "38523a"
+ ],
+ "Fresh": [
+  "果蔬铺",
+  "GREENGROCER",
+  "03",
+  "885227"
+ ],
+ "Ride": [
+  "单车服务",
+  "BIKE SERVICE",
+  "04",
+  "234556"
+ ],
+ "Read": [
+  "街角书屋",
+  "READING ROOM",
+  "05",
+  "7b402b"
+ ],
+ "Desk": [
+  "商务服务",
+  "BUSINESS SERVICES",
+  "06",
+  "284255"
+ ],
+ "Sport": [
+  "社区球场",
+  "NEIGHBOURHOOD COURT",
+  "08",
+  "2a5860"
+ ],
+ "Depot": [
+  "后勤通道",
+  "DELIVERIES",
+  "S",
+  "485051"
+ ],
+ "Play": [
+  "童趣园",
+  "PLAY GARDEN",
+  "09",
+  "874a22"
+ ],
+ "Bike": [
+  "骑行停放",
+  "CYCLE PARKING",
+  "P",
+  "2c5253"
+ ],
+ "H01": [
+  "云庭花园",
+  "YUNTING GARDENS",
+  "01",
+  "294f46"
+ ],
+ "H02": [
+  "云庭花园",
+  "YUNTING GARDENS",
+  "02",
+  "294f46"
+ ],
+ "H03": [
+  "云庭花园",
+  "YUNTING GARDENS",
+  "03",
+  "294f46"
+ ],
+ "H04": [
+  "文林里",
+  "WENLIN COURT",
+  "04",
+  "6d4236"
+ ],
+ "H05": [
+  "文林里",
+  "WENLIN COURT",
+  "05",
+  "6d4236"
+ ],
+ "H06": [
+  "文林里",
+  "WENLIN COURT",
+  "06",
+  "6d4236"
+ ],
+ "H07": [
+  "南庭公寓",
+  "SOUTH RESIDENCES",
+  "07",
+  "4c5257"
+ ],
+ "H08": [
+  "南庭公寓",
+  "SOUTH RESIDENCES",
+  "08",
+  "4c5257"
+ ],
+ "W01": [
+  "云科中心",
+  "YUNKE BUSINESS PARK",
+  "W1",
+  "223944"
+ ],
+ "W02": [
+  "云科中心",
+  "YUNKE BUSINESS PARK",
+  "W2",
+  "223944"
+ ],
+ "W03": [
+  "云科中心",
+  "YUNKE BUSINESS PARK",
+  "W3",
+  "223944"
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "SM_P23_bananas_2": {
+  "mesh": "SM_P23_bananas_2_LOD1",
+  "base": 6500,
+  "lod1": 2846,
+  "instances": 18,
+  "uv": 1,
+  "boundsMaxRatio": 0.003163,
+  "materials": 1
+ },
+ "SM_P23_carrot_cake": {
+  "mesh": "SM_P23_carrot_cake_LOD1",
+  "base": 4600,
+  "lod1": 2013,
+  "instances": 2,
+  "uv": 1,
+  "boundsMaxRatio": 0.008613,
+  "materials": 1
+ },
+ "SM_P23_croissant": {
+  "mesh": "SM_P23_croissant_LOD1",
+  "base": 1990,
+  "lod1": 870,
+  "instances": 6,
+  "uv": 1,
+  "boundsMaxRatio": 0.00227,
+  "materials": 1
+ },
+ "SM_P23_food_apple_01": {
+  "mesh": "SM_P23_food_apple_01_LOD1",
+  "base": 4600,
+  "lod1": 2014,
+  "instances": 60,
+  "uv": 1,
+  "boundsMaxRatio": 0.000603,
+  "materials": 1
+ },
+ "SM_P23_hamburger_buns_0": {
+  "mesh": "SM_P23_hamburger_buns_0_LOD1",
+  "base": 3888,
+  "lod1": 1702,
+  "instances": 2,
+  "uv": 1,
+  "boundsMaxRatio": 0.0005,
+  "materials": 1
+ },
+ "SM_P23_hamburger_buns_1": {
+  "mesh": "SM_P23_hamburger_buns_1_LOD1",
+  "base": 3950,
+  "lod1": 1730,
+  "instances": 2,
+  "uv": 1,
+  "boundsMaxRatio": 0.000701,
+  "materials": 1
+ },
+ "SM_P23_hamburger_buns_2": {
+  "mesh": "SM_P23_hamburger_buns_2_LOD1",
+  "base": 3750,
+  "lod1": 1641,
+  "instances": 2,
+  "uv": 1,
+  "boundsMaxRatio": 0.000574,
+  "materials": 1
+ },
+ "SM_P23_lemon": {
+  "mesh": "SM_P23_lemon_LOD1",
+  "base": 4012,
+  "lod1": 1757,
+  "instances": 30,
+  "uv": 1,
+  "boundsMaxRatio": 0.001012,
+  "materials": 1
+ },
+ "SM_P23_strawberry_chocolate_cake": {
+  "mesh": "SM_P23_strawberry_chocolate_cake_LOD1",
+  "base": 4599,
+  "lod1": 2014,
+  "instances": 2,
+  "uv": 1,
+  "boundsMaxRatio": 0.006954,
+  "materials": 1
+ },
+ "SM_P23_sweet_potato": {
+  "mesh": "SM_P23_sweet_potato_LOD1",
+  "base": 2042,
+  "lod1": 894,
+  "instances": 30,
+  "uv": 1,
+  "boundsMaxRatio": 0.001741,
+  "materials": 1
+ },
+ "SM_P23_binder_notebook_0": {
+  "mesh": "SM_P23_binder_notebook_0_LOD1",
+  "base": 4600,
+  "lod1": 2014,
+  "instances": 3,
+  "uv": 1,
+  "boundsMaxRatio": 0.003276,
+  "materials": 1
+ },
+ "SM_P23_cardboard_box_01": {
+  "mesh": "SM_P23_cardboard_box_01_LOD1",
+  "base": 9500,
+  "lod1": 4160,
+  "instances": 49,
+  "uv": 1,
+  "boundsMaxRatio": 0.000952,
+  "materials": 1
+ },
+ "SM_P23_metal_toolbox": {
+  "mesh": "SM_P23_metal_toolbox_LOD1",
+  "base": 9499,
+  "lod1": 4159,
+  "instances": 1,
+  "uv": 1,
+  "boundsMaxRatio": 5.6e-05,
+  "materials": 1
+ },
+ "SM_P23_plastic_crate_01": {
+  "mesh": "SM_P23_plastic_crate_01_LOD1",
+  "base": 6500,
+  "lod1": 2847,
+  "instances": 7,
+  "uv": 1,
+  "boundsMaxRatio": 0.024615,
+  "materials": 1
+ },
+ "SM_P23_plastic_crate_02": {
+  "mesh": "SM_P23_plastic_crate_02_LOD1",
+  "base": 5840,
+  "lod1": 2557,
+  "instances": 12,
+  "uv": 1,
+  "boundsMaxRatio": 5.9e-05,
+  "materials": 1
+ },
+ "SM_P23_spray_paint_bottles_0": {
+  "mesh": "SM_P23_spray_paint_bottles_0_LOD1",
+  "base": 2520,
+  "lod1": 1102,
+  "instances": 57,
+  "uv": 1,
+  "boundsMaxRatio": 0.000947,
+  "materials": 1
+ },
+ "SM_P23_spray_paint_bottles_1": {
+  "mesh": "SM_P23_spray_paint_bottles_1_LOD1",
+  "base": 2520,
+  "lod1": 1102,
+  "instances": 39,
+  "uv": 1,
+  "boundsMaxRatio": 0.000947,
+  "materials": 1
+ },
+ "SM_P23_trashbag": {
+  "mesh": "SM_P23_trashbag_LOD1",
+  "base": 4482,
+  "lod1": 1963,
+  "instances": 2,
+  "uv": 1,
+  "boundsMaxRatio": 0.007255,
+  "materials": 1
+ },
+ "SM_P23_utility_box_02": {
+  "mesh": "SM_P23_utility_box_02_LOD1",
+  "base": 4600,
+  "lod1": 2014,
+  "instances": 4,
+  "uv": 1,
+  "boundsMaxRatio": 0.002672,
+  "materials": 1
+ },
+ "SM_P23_watering_can_metal_01": {
+  "mesh": "SM_P23_watering_can_metal_01_LOD1",
+  "base": 4600,
+  "lod1": 2014,
+  "instances": 2,
+  "uv": 1,
+  "boundsMaxRatio": 0.002011,
+  "materials": 1
+ },
+ "SM_P23_flower_heliophila_2": {
+  "mesh": "SM_P23_flower_heliophila_2_LOD1",
+  "base": 9499,
+  "lod1": 3224,
+  "instances": 73,
+  "uv": 1,
+  "boundsMaxRatio": 0.004566,
+  "materials": 1
+ },
+ "SM_P23_flower_ursinia_0": {
+  "mesh": "SM_P23_flower_ursinia_0_LOD1",
+  "base": 10631,
+  "lod1": 3614,
+  "instances": 31,
+  "uv": 1,
+  "boundsMaxRatio": 0.001554,
+  "materials": 1
+ },
+ "SM_P23_flower_ursinia_1": {
+  "mesh": "SM_P23_flower_ursinia_1_LOD1",
+  "base": 5806,
+  "lod1": 1974,
+  "instances": 46,
+  "uv": 1,
+  "boundsMaxRatio": 0.00298,
+  "materials": 1
+ },
+ "SM_P23_flower_ursinia_2": {
+  "mesh": "SM_P23_flower_ursinia_2_LOD1",
+  "base": 4257,
+  "lod1": 1447,
+  "instances": 34,
+  "uv": 1,
+  "boundsMaxRatio": 0.001016,
+  "materials": 1
+ },
+ "SM_P23_grass_medium_01_0": {
+  "mesh": "SM_P23_grass_medium_01_0_LOD1",
+  "base": 4600,
+  "lod1": 1564,
+  "instances": 56,
+  "uv": 1,
+  "boundsMaxRatio": 0.005795,
+  "materials": 1
+ },
+ "SM_P23_periwinkle_plant_0": {
+  "mesh": "SM_P23_periwinkle_plant_0_LOD1",
+  "base": 6499,
+  "lod1": 2209,
+  "instances": 99,
+  "uv": 2,
+  "boundsMaxRatio": 0.006755,
+  "materials": 1
+ },
+ "SM_P23_periwinkle_plant_1": {
+  "mesh": "SM_P23_periwinkle_plant_1_LOD1",
+  "base": 6499,
+  "lod1": 2209,
+  "instances": 36,
+  "uv": 2,
+  "boundsMaxRatio": 1.9e-05,
+  "materials": 1
+ },
+ "SM_P23_periwinkle_plant_2": {
+  "mesh": "SM_P23_periwinkle_plant_2_LOD1",
+  "base": 5338,
+  "lod1": 1813,
+  "instances": 41,
+  "uv": 2,
+  "boundsMaxRatio": 4.1e-05,
+  "materials": 1
+ },
+ "SM_P23_periwinkle_plant_3": {
+  "mesh": "SM_P23_periwinkle_plant_3_LOD1",
+  "base": 4108,
+  "lod1": 1395,
+  "instances": 44,
+  "uv": 2,
+  "boundsMaxRatio": 7.5e-05,
+  "materials": 1
+ },
+ "SM_P23_periwinkle_plant_4": {
+  "mesh": "SM_P23_periwinkle_plant_4_LOD1",
+  "base": 3078,
+  "lod1": 1046,
+  "instances": 14,
+  "uv": 2,
+  "boundsMaxRatio": 0.00017,
+  "materials": 1
+ },
+ "SM_P23_potted_plant_01": {
+  "mesh": "SM_P23_potted_plant_01_LOD1",
+  "base": 18500,
+  "lod1": 6289,
+  "instances": 17,
+  "uv": 1,
+  "boundsMaxRatio": 0.032552,
+  "materials": 2
+ },
+ "SM_P23_potted_plant_02": {
+  "mesh": "SM_P23_potted_plant_02_LOD1",
+  "base": 18500,
+  "lod1": 6290,
+  "instances": 52,
+  "uv": 1,
+  "boundsMaxRatio": 0.005168,
+  "materials": 2
+ },
+ "SM_P23_potted_plant_04": {
+  "mesh": "SM_P23_potted_plant_04_LOD1",
+  "base": 8929,
+  "lod1": 3035,
+  "instances": 15,
+  "uv": 1,
+  "boundsMaxRatio": 0.001631,
+  "materials": 1
+ },
+ "SM_P23_shrub_02_0": {
+  "mesh": "SM_P23_shrub_02_0_LOD1",
+  "base": 7590,
+  "lod1": 2580,
+  "instances": 101,
+  "uv": 1,
+  "boundsMaxRatio": 0.007224,
+  "materials": 1
+ },
+ "SM_P23_shrub_02_1": {
+  "mesh": "SM_P23_shrub_02_1_LOD1",
+  "base": 5242,
+  "lod1": 1782,
+  "instances": 105,
+  "uv": 1,
+  "boundsMaxRatio": 0.000622,
+  "materials": 1
+ },
+ "SM_P23_shrub_02_2": {
+  "mesh": "SM_P23_shrub_02_2_LOD1",
+  "base": 9234,
+  "lod1": 3139,
+  "instances": 100,
+  "uv": 1,
+  "boundsMaxRatio": 2.5e-05,
+  "materials": 1
+ },
+ "SM_P23_shrub_02_3": {
+  "mesh": "SM_P23_shrub_02_3_LOD1",
+  "base": 5188,
+  "lod1": 1763,
+  "instances": 75,
+  "uv": 1,
+  "boundsMaxRatio": 0.008517,
+  "materials": 1
+ },
+ "SM_P23_shrub_03_1": {
+  "mesh": "SM_P23_shrub_03_1_LOD1",
+  "base": 2134,
+  "lod1": 724,
+  "instances": 53,
+  "uv": 1,
+  "boundsMaxRatio": 8e-06,
+  "materials": 1
+ }
+}

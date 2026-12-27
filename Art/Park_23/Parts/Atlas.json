@@ -1,0 +1,611 @@
+[
+ {
+  "id": "SM_P23_Air slot",
+  "x": 0,
+  "y": 0,
+  "triangles": 312,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Bottle 0",
+  "x": 1,
+  "y": 0,
+  "triangles": 656,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Bottle 1",
+  "x": 2,
+  "y": 0,
+  "triangles": 656,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Bottle 2",
+  "x": 3,
+  "y": 0,
+  "triangles": 656,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Bottle 3",
+  "x": 4,
+  "y": 0,
+  "triangles": 656,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Condenser",
+  "x": 5,
+  "y": 0,
+  "triangles": 2724,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Cover",
+  "x": 6,
+  "y": 0,
+  "triangles": 5088,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Dosing grinder",
+  "x": 7,
+  "y": 0,
+  "triangles": 2808,
+  "materials": 6
+ },
+ {
+  "id": "SM_P23_Gully",
+  "x": 8,
+  "y": 0,
+  "triangles": 512,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Intercom",
+  "x": 9,
+  "y": 0,
+  "triangles": 664,
+  "materials": 6
+ },
+ {
+  "id": "SM_P23_Leaf 0",
+  "x": 0,
+  "y": 1,
+  "triangles": 40,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Leaf 1",
+  "x": 1,
+  "y": 1,
+  "triangles": 40,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Leaf 2",
+  "x": 2,
+  "y": 1,
+  "triangles": 40,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Leaf 3",
+  "x": 3,
+  "y": 1,
+  "triangles": 40,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Leaf 4",
+  "x": 4,
+  "y": 1,
+  "triangles": 40,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Lidded cup 0",
+  "x": 5,
+  "y": 1,
+  "triangles": 972,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Lidded cup 1",
+  "x": 6,
+  "y": 1,
+  "triangles": 972,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Lidded cup 2",
+  "x": 7,
+  "y": 1,
+  "triangles": 972,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Lidded cup 3",
+  "x": 8,
+  "y": 1,
+  "triangles": 972,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Pinch pouch 0",
+  "x": 9,
+  "y": 1,
+  "triangles": 124,
+  "materials": 5
+ },
+ {
+  "id": "SM_P23_Pinch pouch 1",
+  "x": 0,
+  "y": 2,
+  "triangles": 124,
+  "materials": 5
+ },
+ {
+  "id": "SM_P23_Pinch pouch 2",
+  "x": 1,
+  "y": 2,
+  "triangles": 124,
+  "materials": 5
+ },
+ {
+  "id": "SM_P23_Pinch pouch 3",
+  "x": 2,
+  "y": 2,
+  "triangles": 124,
+  "materials": 5
+ },
+ {
+  "id": "SM_P23_Pinch pouch 4",
+  "x": 3,
+  "y": 2,
+  "triangles": 124,
+  "materials": 5
+ },
+ {
+  "id": "SM_P23_Potting stand",
+  "x": 4,
+  "y": 2,
+  "triangles": 264,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Ribbed pot 0",
+  "x": 5,
+  "y": 2,
+  "triangles": 1180,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Ribbed pot 1",
+  "x": 6,
+  "y": 2,
+  "triangles": 1180,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Ribbed pot 2",
+  "x": 7,
+  "y": 2,
+  "triangles": 1180,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Rose 0",
+  "x": 8,
+  "y": 2,
+  "triangles": 704,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Rose 1",
+  "x": 9,
+  "y": 2,
+  "triangles": 704,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Rose 2",
+  "x": 0,
+  "y": 3,
+  "triangles": 704,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Rose 3",
+  "x": 1,
+  "y": 3,
+  "triangles": 704,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_Spine 0",
+  "x": 2,
+  "y": 3,
+  "triangles": 96,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Spine 1",
+  "x": 3,
+  "y": 3,
+  "triangles": 96,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Spine 2",
+  "x": 4,
+  "y": 3,
+  "triangles": 96,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Spine 3",
+  "x": 5,
+  "y": 3,
+  "triangles": 96,
+  "materials": 4
+ },
+ {
+  "id": "SM_P23_Spine 4",
+  "x": 6,
+  "y": 3,
+  "triangles": 96,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Spine 5",
+  "x": 7,
+  "y": 3,
+  "triangles": 96,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Spine 6",
+  "x": 8,
+  "y": 3,
+  "triangles": 96,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Supply louver",
+  "x": 9,
+  "y": 3,
+  "triangles": 288,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Tactile panel",
+  "x": 0,
+  "y": 4,
+  "triangles": 352,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_Takeout 0",
+  "x": 1,
+  "y": 4,
+  "triangles": 1588,
+  "materials": 5
+ },
+ {
+  "id": "SM_P23_Takeout 1",
+  "x": 2,
+  "y": 4,
+  "triangles": 1588,
+  "materials": 5
+ },
+ {
+  "id": "SM_P23_Takeout 2",
+  "x": 3,
+  "y": 4,
+  "triangles": 1588,
+  "materials": 5
+ },
+ {
+  "id": "SM_P23_Timber baffle",
+  "x": 4,
+  "y": 4,
+  "triangles": 672,
+  "materials": 3
+ },
+ {
+  "id": "SM_P23_Two tier case",
+  "x": 5,
+  "y": 4,
+  "triangles": 1598,
+  "materials": 7
+ },
+ {
+  "id": "SM_P23_bananas_2",
+  "x": 6,
+  "y": 4,
+  "triangles": 6500,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_binder_notebook_0",
+  "x": 7,
+  "y": 4,
+  "triangles": 4600,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_cardboard_box_01",
+  "x": 8,
+  "y": 4,
+  "triangles": 9500,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_carrot_cake",
+  "x": 9,
+  "y": 4,
+  "triangles": 4600,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_croissant",
+  "x": 0,
+  "y": 5,
+  "triangles": 1990,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_flower_heliophila_2",
+  "x": 1,
+  "y": 5,
+  "triangles": 9499,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_flower_ursinia_0",
+  "x": 2,
+  "y": 5,
+  "triangles": 10631,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_flower_ursinia_1",
+  "x": 3,
+  "y": 5,
+  "triangles": 5806,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_flower_ursinia_2",
+  "x": 4,
+  "y": 5,
+  "triangles": 4257,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_food_apple_01",
+  "x": 5,
+  "y": 5,
+  "triangles": 4600,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_grass_medium_01_0",
+  "x": 6,
+  "y": 5,
+  "triangles": 4600,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_hamburger_buns_0",
+  "x": 7,
+  "y": 5,
+  "triangles": 3888,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_hamburger_buns_1",
+  "x": 8,
+  "y": 5,
+  "triangles": 3950,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_hamburger_buns_2",
+  "x": 9,
+  "y": 5,
+  "triangles": 3750,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_lemon",
+  "x": 0,
+  "y": 6,
+  "triangles": 4012,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_metal_toolbox",
+  "x": 1,
+  "y": 6,
+  "triangles": 9499,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_office_notepads_4",
+  "x": 2,
+  "y": 6,
+  "triangles": 120,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_office_notepads_7",
+  "x": 3,
+  "y": 6,
+  "triangles": 12,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_office_notepads_8",
+  "x": 4,
+  "y": 6,
+  "triangles": 12,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_periwinkle_plant_0",
+  "x": 5,
+  "y": 6,
+  "triangles": 6499,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_periwinkle_plant_1",
+  "x": 6,
+  "y": 6,
+  "triangles": 6499,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_periwinkle_plant_2",
+  "x": 7,
+  "y": 6,
+  "triangles": 5338,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_periwinkle_plant_3",
+  "x": 8,
+  "y": 6,
+  "triangles": 4108,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_periwinkle_plant_4",
+  "x": 9,
+  "y": 6,
+  "triangles": 3078,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_plastic_crate_01",
+  "x": 0,
+  "y": 7,
+  "triangles": 6500,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_plastic_crate_02",
+  "x": 1,
+  "y": 7,
+  "triangles": 5840,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_potted_plant_01",
+  "x": 2,
+  "y": 7,
+  "triangles": 18500,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_potted_plant_02",
+  "x": 3,
+  "y": 7,
+  "triangles": 18500,
+  "materials": 2
+ },
+ {
+  "id": "SM_P23_potted_plant_04",
+  "x": 4,
+  "y": 7,
+  "triangles": 8929,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_shrub_02_0",
+  "x": 5,
+  "y": 7,
+  "triangles": 7590,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_shrub_02_1",
+  "x": 6,
+  "y": 7,
+  "triangles": 5242,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_shrub_02_2",
+  "x": 7,
+  "y": 7,
+  "triangles": 9234,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_shrub_02_3",
+  "x": 8,
+  "y": 7,
+  "triangles": 5188,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_shrub_03_1",
+  "x": 9,
+  "y": 7,
+  "triangles": 2134,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_spray_paint_bottles_0",
+  "x": 0,
+  "y": 8,
+  "triangles": 2520,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_spray_paint_bottles_1",
+  "x": 1,
+  "y": 8,
+  "triangles": 2520,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_strawberry_chocolate_cake",
+  "x": 2,
+  "y": 8,
+  "triangles": 4599,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_sweet_potato",
+  "x": 3,
+  "y": 8,
+  "triangles": 2042,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_trashbag",
+  "x": 4,
+  "y": 8,
+  "triangles": 4482,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_utility_box_02",
+  "x": 5,
+  "y": 8,
+  "triangles": 4600,
+  "materials": 1
+ },
+ {
+  "id": "SM_P23_watering_can_metal_01",
+  "x": 6,
+  "y": 8,
+  "triangles": 4600,
+  "materials": 1
+ }
+]

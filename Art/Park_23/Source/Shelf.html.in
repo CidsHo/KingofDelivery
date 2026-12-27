@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>云庭园 · 街景组件库 / KingofDelivery 23</title>
+<style>
+*{box-sizing:border-box}body{max-width:1500px;margin:auto;padding:0 4vw 46px;background:#f7f6ef;color:#193b38;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}header,nav,#stats,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{border-bottom:1px solid #b3bfad;padding:22px 0}b,code,small{font:600 13px/1.4 monospace;letter-spacing:.04em}b{color:#a64421}h1{margin:28px 0 6px;font-size:clamp(29px,3vw,44px)}p{font-size:14px;line-height:1.75;color:#52635c;margin:6px 0}nav{margin:23px 0 10px}input,select,button{border:1px solid #b6c0b6;background:#fffefa;border-radius:5px;padding:11px 13px;color:inherit;font-size:14px;min-width:0;cursor:pointer}input{flex:1 0 210px;cursor:text}select{flex:1}button:hover,button:focus{background:#e6ebe1}#stats{color:#566e61;font-size:13px;margin:16px 0}#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:17px 14px}#list button{padding:0;overflow:hidden;text-align:left}.preview{background-image:url(data:image/jpeg;base64,__ATLAS__);background-size:1000% 900%;aspect-ratio:1;background-position:var(--x) var(--y)}.tile{padding:12px}strong{font-size:16px}code{display:block;overflow-wrap:anywhere;letter-spacing:0;color:#60706b;font-size:12px;margin-top:7px;min-height:33px}.dim{color:#55665e;font-size:12px}dialog{color:inherit;max-width:min(96vw,730px);padding:0;border:0;border-radius:10px;box-shadow:0 12px 90px #0003;background:#fbfbf5}dialog::backdrop{background:#092321b0}.full{display:grid;grid-template-columns:44% 56%;align-items:center}.full .preview{width:100%}.detail{padding:24px;min-width:0}h2{margin:10px 0 2px}#close{padding:5px 10px}.detail p{margin-top:12px}hr{border:none;border-bottom:1px solid #c3c9bf}#clear{background:#183c35;color:white}#empty{font-weight:600;margin:20px 0}@media(max-width:645px){#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}strong{font-size:14px}.tile{padding:9px}.line{gap:2px}input{flex-basis:100%}select{min-width:43%}.full{display:block}.full .preview{width:min(50vw,225px);margin:auto}.detail{padding:16px}dialog{width:91vw}.detail p{font-size:13px}header{padding:18px 0}}
+</style>
+<header><strong>KingofDelivery　<b>P23</b></strong><small>ART　/　YUNTING</small></header>
+<h1>街景组件库</h1><p>点击组件查看源文件、用在哪里和基础三角面数。缩略图按各自轮廓缩放，尺寸按宽 × 深 × 高列出，单位为毫米。</p>
+<nav><input aria-label="搜索组件" id="q" type="search" placeholder="搜索中文名、编号或来源"><select id="cat" aria-label="分类"><option value="">全部分类</option></select><select id="place" aria-label="摆放区域"><option value="">全部区域</option></select><select id="sort" aria-label="排序"><option value="id">按组件名</option><option value="count">使用次数从多到少</option><option value="triangles">单件三角面从多到少</option><option value="cost">展开三角面从多到少</option></select><button id="clear">重置</button></nav>
+<div id="stats"><span id="n" aria-live="polite"></span><span>展开面数只用于筛查高成本资产</span></div>
+<div id="list"></div><div id="empty" hidden>没有匹配的组件，可清除筛选后再搜索。</div>
+<dialog id="pop"><div class="full"><div id="thumb" class="preview"></div><div class="detail"><div class="line"><b id="kind"></b><button id="close">关闭</button></div><h2 id="title"></h2><code id="name"></code><p id="size"></p><p id="where"></p><hr><p id="meta"></p><p id="file"></p></div></div></dialog>
+<script>
+const assets=__ITEMS__, $=s=>document.getElementById(s), out=(k,v)=>$(k).textContent=v;
+for(let v of new Set(assets.map(a=>a.category)))$('cat').add(new Option(v,v));
+for(let v of new Set(assets.flatMap(a=>Object.keys(a.parts))))$('place').add(new Option(v,v));
+function pos(el,a){el.style.setProperty('--x',a.x/9*100+'%');el.style.setProperty('--y',a.y/8*100+'%')}
+function dims(a){return a.size[2]?a.size.join(' × ')+' mm':a.size.slice(0,2).join(' × ')+' mm · 单面'}
+function detail(a){
+ pos($('thumb'),a);out('kind',a.category);out('title',a.title);out('name',a.id);
+ out('size',dims(a)+'　 /　'+a.count+' 次摆放');
+ out('where',Object.entries(a.parts).map(([k,v])=>k+' × '+v).join('　'));
+ out('meta',a.triangles.toLocaleString()+' 个三角面　·　'+a.materials+' 个材质槽。全部摆放展开后约 '+(a.triangles*a.count).toLocaleString()+' 个三角面。'+(a.mid?'中距版本为 '+a.mid.toLocaleString()+' 面，可在 Mid.blend 中找到。':''));
+ out('file','Parts/'+a.file+'　 /　'+(a.src==='KingofDelivery'?'项目制作':'Poly Haven · CC0 · '+a.src));$('pop').showModal()
+}
+$('close').onclick=()=>$('pop').close();
+function update(){
+ let q=$('q').value.toLowerCase().trim(),p=$('place').value,t=$('cat').value,s=$('sort').value;
+ let list=assets.filter(a=>(!t||t===a.category)&&(!p||p in a.parts)&&[a.title,a.id,a.src,a.file,a.category].join(' ').toLowerCase().includes(q));
+ let count=a=>p?a.parts[p]:a.count, score=a=>s==='count'?count(a):s==='cost'?a.triangles*count(a):a.triangles;
+ if(s!=='id')list.sort((a,b)=>score(b)-score(a));
+ $('list').replaceChildren();$('empty').hidden=!!list.length;
+ out('n',list.length+' 种组件　/　'+list.reduce((n,a)=>n+count(a),0).toLocaleString()+' 处摆放');
+ for(let a of list){
+ let o=document.createElement('button');
+ o.innerHTML='<div class="preview"></div><div class="tile"><div class="line"><strong>'+a.title+'</strong><b>× '+count(a)+'</b></div><code>'+a.id+'</code><div class="dim">'+dims(a)+'</div></div>';pos(o.firstChild,a);o.onclick=()=>detail(a);$('list').append(o)
+ }}
+for(let id of ['q','cat','place','sort'])$(id).oninput=update;
+$('clear').onclick=()=>{$('q').value=$('cat').value=$('place').value='';$('sort').selectedIndex=0;update()};update()
+</script></html>

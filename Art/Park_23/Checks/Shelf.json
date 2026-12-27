@@ -1,0 +1,24 @@
+[
+ {
+  "width": 1366,
+  "overflow": false,
+  "thumbWidth": 1920,
+  "cards": 87,
+  "placements": 3445,
+  "uniqueTris": 264774,
+  "expandedTris": 9576877,
+  "groups": 10,
+  "missing": []
+ },
+ {
+  "width": 390,
+  "overflow": false,
+  "thumbWidth": 1920,
+  "cards": 87,
+  "placements": 3445,
+  "uniqueTris": 264774,
+  "expandedTris": 9576877,
+  "groups": 10,
+  "missing": []
+ }
+]
