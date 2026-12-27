@@ -1,0 +1,43 @@
+﻿Asset,Group,Width_m,Depth_m,Height_m,Polygons,Instances,Graphic
+SM_KOD_Agapanthus0,01  Furniture,1.098,1.071,0.819,1038,219,
+SM_KOD_Agapanthus1,01  Furniture,1.111,1.14,0.8,1038,365,
+SM_KOD_Agapanthus2,01  Furniture,1.124,1.156,0.807,1038,176,
+SM_KOD_Apricot,01  Furniture,0.448,0.449,0.833,132,7,
+SM_KOD_Bike port,02  Transit,6.94,2.664,2.684,626,12,
+SM_KOD_Climber,04  Activities,2.12,1.304,1.838,430,1,
+SM_KOD_Coffee table,01  Furniture,1.151,1.151,0.905,354,4,
+SM_KOD_Court Gate,02  Transit,10.16,3.157,3.889,812,4,
+SM_KOD_Drain,01  Furniture,0.352,0.533,0.013,96,82,
+SM_KOD_Fence,02  Transit,2.8,0.138,1.41,144,57,
+SM_KOD_Garden Gate,02  Transit,10.16,3.157,3.889,812,4,
+SM_KOD_Local light,01  Furniture,0.455,1.428,5.38,160,53,
+SM_KOD_Lorry trim,02  Transit,5.319,2.521,1.972,586,1,
+SM_KOD_Low beacon,01  Furniture,0.172,0.172,0.793,136,28,
+SM_KOD_Neighbour 0,05  Frontages,32.215,19.463,42.418,11764,11,
+SM_KOD_Neighbour 1,05  Frontages,35.215,20.463,54.451,17380,6,
+SM_KOD_Neighbour 2,05  Frontages,28.215,18.463,33.959,7588,10,
+SM_KOD_Neighbour 3,05  Frontages,24.889,23.858,56.239,7780,8,
+SM_KOD_Neighbour 4,05  Frontages,25.889,22.858,71.465,9808,7,
+SM_KOD_Neighbour 5,05  Frontages,25.215,18.463,25.901,4840,2,
+SM_KOD_Office Gate,02  Transit,10.16,3.157,3.889,812,3,
+SM_KOD_Pavilion Cafe,03  Street kiosks,7.723,5.934,3.899,4892,1,Cafe
+SM_KOD_Pavilion Desk,03  Street kiosks,7.723,5.934,3.899,2562,1,Desk
+SM_KOD_Pavilion Fresh,03  Street kiosks,7.723,5.934,3.899,4516,1,Fresh
+SM_KOD_Pavilion Garden,03  Street kiosks,7.723,5.934,3.899,5890,1,Garden
+SM_KOD_Pavilion Parcel,03  Street kiosks,7.723,5.934,3.899,2496,1,Parcel
+SM_KOD_Pavilion Read,03  Street kiosks,7.723,5.934,3.899,2520,1,Read
+SM_KOD_Pavilion Ride,03  Street kiosks,7.723,5.934,3.899,3864,1,Ride
+SM_KOD_Play court,04  Activities,32.542,18.262,4.047,6517,1,
+SM_KOD_Rib seat,01  Furniture,2.424,0.581,0.463,214,47,
+SM_KOD_Shutter,03  Street kiosks,4.23,1.053,3.635,494,6,
+SM_KOD_Stock0,01  Furniture,1.166,0.886,0.866,174,2,
+SM_KOD_Stock1,01  Furniture,1.166,0.886,0.808,174,3,
+SM_KOD_Stock2,01  Furniture,1.166,0.886,1.016,192,7,
+SM_KOD_Swing,04  Activities,4.686,2.256,2.535,226,1,
+SM_KOD_Transit shelter,02  Transit,7.306,2.512,3.013,653,4,
+SM_KOD_Vessel0,01  Furniture,0.975,0.808,1.367,250,21,
+SM_KOD_Vessel1,01  Furniture,0.778,0.868,1.41,250,29,
+SM_KOD_Vessel2,01  Furniture,0.992,0.895,1.41,250,24,
+SM_KOD_Willow,01  Furniture,0.448,0.449,0.833,132,7,
+SM_KOD_Works 0,05  Frontages,25.449,17.974,8.76,1455,2,
+SM_KOD_Works 1,05  Frontages,25.449,17.974,8.76,1455,1,

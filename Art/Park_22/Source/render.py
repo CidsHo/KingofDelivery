@@ -1,0 +1,73 @@
+"""Cycles lighting proofs from P22 linked geometry, grouped by the visible sectors."""
+import sys,os,json,shutil,tempfile,subprocess as sub,numpy as np,bpy as b
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]/'Views'
+temp=tempfile.TemporaryDirectory();d=Path(temp.name)
+bin=os.environ.get('OIDN_DENOISE') or shutil.which('oidnDenoise')
+s=b.context.scene
+s.render.engine="CYCLES"
+from mathutils import Vector as V
+s.cycles.use_denoising=False;s.cycles.max_bounces=4
+s.cycles.diffuse_bounces=2;s.cycles.max_bounces=3
+s.render.use_compositing=True;s.use_nodes=True
+s.view_layers[0].cycles.denoising_store_passes=True
+tree=s.node_tree;tree.nodes.clear();rl=tree.nodes.new('CompositorNodeRLayers');node=tree.nodes.new('CompositorNodeComposite');tree.links.new(rl.outputs['Image'],node.inputs[0])
+for tag,channel in [('img','Image'),('alb','Denoising Albedo'),('nrm','Denoising Normal')]:
+ o=tree.nodes.new('CompositorNodeOutputFile')
+ o.base_path=str(d);o.format.file_format='OPEN_EXR';o.format.color_depth='16';o.format.color_mode='RGB';o.file_slots[0].path=tag+'####'
+ tree.links.new(rl.outputs[channel],o.inputs[0])
+def finish(frame,k):
+ cmd=[str(bin),'--threads','2']
+ for tag,mode in [('img','--hdr'),('alb','--alb'),('nrm','--nrm')]:
+  exr=d/(tag+str(frame).zfill(4)+'.exr')
+  im=b.data.images.load(str(exr))
+  w,h=im.size
+  pix=np.empty(w*h*4,dtype='f');im.pixels.foreach_get(pix)
+  p=pix.reshape(h,w,4)[:,:,:3]
+  if tag=='nrm':p[:]=np.clip(p,-1,1)
+  file=d/(tag+'.pfm')
+  with file.open('wb') as f:f.write(f'PF\n{w} {h}\n-1.0\n'.encode());f.write(p.tobytes())
+  b.data.images.remove(im);exr.unlink()
+  cmd.extend([mode,str(file)])
+ dst=d/'out.pfm'
+ sub.run(cmd+['-o',str(dst)],check=True)
+ out=b.data.images.new('Denoised',width=w,height=h,float_buffer=True,alpha=True)
+ p[:]=np.fromfile(dst,dtype='f',offset=dst.stat().st_size-h*w*12).reshape(h,w,3)
+ pix.reshape(h,w,4)[:,:,3]=1
+ out.pixels.foreach_set(pix)
+ out.save_render(str(Path(os.getenv('KOD_OUTPUT',root))/(k+'.png')),scene=s)
+ b.data.images.remove(out)
+s.cycles.transparent_max_bounces=8;s.cycles.sample_clamp_indirect=4
+s.render.use_persistent_data=True;s.render.engine='CYCLES'
+s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGB'
+s.render.resolution_x=960;s.render.resolution_y=540;s.render.resolution_percentage=100
+s.render.use_persistent_data=True;s.cycles.max_bounces=4;s.cycles.sample_clamp_indirect=3
+s.cycles.samples=int(os.getenv('SPP','6'))
+s.render.resolution_percentage=int(os.getenv('SCALE','100'))
+import json
+cfg=json.loads((root.parent/'Data/Cameras.json').read_text())
+wide=os.getenv('WIDE','0')=='1'
+keep=['Level Ground','Level Edge','Level Row','Level Props','Level Old','P21 Office','P22 Neighbourhood','Level B','Level C','Level Gardens']
+if wide:keep+=['P21 Retail','Level Street','Level Sky','Level Motor','Level Mall']
+for co in s.collection.children:co.hide_render=co.name not in keep
+for co in b.data.collections['P21 Office'].children:
+ co.hide_render=co.name.split()[-1] not in ['City','Arrival','Forecourt','Tower','Atrium']
+# Keep the higher floors in the linked scene, omit small interior clutter in distant buildings.
+for co in b.data.collections:
+ if co.name.startswith(('B 21 ','C 21 ','B 20 ','C 20 ','Edge | W01 Lobby','Edge | H07 Lobby')):co.hide_render=True
+ if co.name.startswith('Row | ') and co.name.endswith(('Shop','Lighting')):co.hide_render=True
+if not wide:
+ for co in b.data.collections:
+  if co.name.startswith('P14 Gardens 0') and not co.name.endswith('Controls'):co.hide_render=True
+s.cycles.max_bounces=3;s.cycles.transparent_max_bounces=6;s.cycles.glossy_bounces=2;s.cycles.diffuse_bounces=1
+s.render.resolution_x=1040;s.render.resolution_y=624
+s.cycles.samples=int(os.getenv('SPP',4))
+for name in sys.argv[sys.argv.index('--')+1:]:
+ key=name.split('_')[0];frame=1290 if name.endswith('_N')else 615
+ p,t,lens,shift=cfg[key];s.frame_set(frame)
+ s.camera=s.objects['P22 '+key]
+ if key=='Plan':
+  o=s.camera;ca=o.data;ca.type='ORTHO';ca.ortho_scale=464
+ s.render.resolution_y=832 if key=='Plan' else (700 if key=='District' else 624)
+ s.view_settings.exposure=(.072 if frame<900 else .594)
+ print('CAMERA',name,flush=True);b.ops.render.render();finish(frame,name)

@@ -1,0 +1,470 @@
+{
+ "SM_KOD_Print.005": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.006": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.018": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.019": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.025": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.026": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.027": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.028": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.037": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.038": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.039": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.040": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.010": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.012": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.013": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.014": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.015": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.016": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.017": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.036": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.009": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.029": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.001": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.002": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.003": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.021": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.022": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.023": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.024": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.035": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.031": [
+  1,
+  1
+ ],
+ "SM_KOD_Print": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.008": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.020": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.004": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.007": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.011": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.030": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.032": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.033": [
+  1,
+  1
+ ],
+ "SM_KOD_Print.034": [
+  1,
+  1
+ ],
+ "SM_KOD_22 • Deep streets": [
+  1041,
+  1
+ ],
+ "SM_KOD_22 • Neighbour sidewalks": [
+  4077,
+  1
+ ],
+ "SM_KOD_22 • P22 | East": [
+  9366,
+  1
+ ],
+ "SM_KOD_22 • P22 | North": [
+  1345,
+  1
+ ],
+ "SM_KOD_22 • P22 | South": [
+  1505,
+  1
+ ],
+ "SM_KOD_22 • P22 | Streets": [
+  838,
+  1
+ ],
+ "SM_KOD_22 • P22 | West": [
+  1095,
+  1
+ ],
+ "SM_KOD_22 • Promenade ties": [
+  938,
+  1
+ ],
+ "SM_KOD_22 • Recovered lawns": [
+  134,
+  1
+ ],
+ "SM_KOD_22 • Service walls": [
+  2388,
+  1
+ ],
+ "SM_KOD_Agapanthus0": [
+  1038,
+  219
+ ],
+ "SM_KOD_Agapanthus1": [
+  1038,
+  365
+ ],
+ "SM_KOD_Agapanthus2": [
+  1038,
+  176
+ ],
+ "SM_KOD_Apricot": [
+  132,
+  7
+ ],
+ "SM_KOD_Bike port": [
+  626,
+  12
+ ],
+ "SM_KOD_Climber": [
+  430,
+  1
+ ],
+ "SM_KOD_Coffee table": [
+  354,
+  4
+ ],
+ "Props Compact 1": [
+  1424,
+  11
+ ],
+ "Props Compact 7": [
+  1424,
+  14
+ ],
+ "SM_KOD_Court Gate": [
+  812,
+  4
+ ],
+ "Props Delivery scooter 0": [
+  584,
+  11
+ ],
+ "Props Delivery scooter 1": [
+  584,
+  12
+ ],
+ "Props Delivery trolley": [
+  189,
+  1
+ ],
+ "SM_KOD_Drain": [
+  96,
+  82
+ ],
+ "Props Estate 0": [
+  1436,
+  8
+ ],
+ "Props Estate 4": [
+  1436,
+  7
+ ],
+ "SM_KOD_Fence": [
+  144,
+  57
+ ],
+ "SM_KOD_Garden Gate": [
+  812,
+  4
+ ],
+ "High canopy 0": [
+  6929,
+  58
+ ],
+ "High canopy 1": [
+  6929,
+  55
+ ],
+ "High canopy 2": [
+  6929,
+  61
+ ],
+ "High canopy 3": [
+  6929,
+  65
+ ],
+ "SM_KOD_Local light": [
+  160,
+  53
+ ],
+ "SM_KOD_Lorry trim": [
+  586,
+  1
+ ],
+ "SM_KOD_Low beacon": [
+  136,
+  28
+ ],
+ "SM_KOD_Neighbour 0": [
+  11764,
+  11
+ ],
+ "SM_KOD_Neighbour 1": [
+  17380,
+  6
+ ],
+ "SM_KOD_Neighbour 2": [
+  7588,
+  10
+ ],
+ "SM_KOD_Neighbour 3": [
+  7780,
+  8
+ ],
+ "SM_KOD_Neighbour 4": [
+  9808,
+  7
+ ],
+ "SM_KOD_Neighbour 5": [
+  4840,
+  2
+ ],
+ "SM_KOD_Office Gate": [
+  812,
+  3
+ ],
+ "Props Open lorry": [
+  1598,
+  1
+ ],
+ "P14 Gardens bloom": [
+  396,
+  534
+ ],
+ "P14 Gardens green": [
+  332,
+  1046
+ ],
+ "SM_KOD_Pavilion Cafe": [
+  4892,
+  1
+ ],
+ "SM_KOD_Pavilion Desk": [
+  2562,
+  1
+ ],
+ "SM_KOD_Pavilion Fresh": [
+  4516,
+  1
+ ],
+ "SM_KOD_Pavilion Garden": [
+  5890,
+  1
+ ],
+ "SM_KOD_Pavilion Parcel": [
+  2496,
+  1
+ ],
+ "SM_KOD_Pavilion Read": [
+  2520,
+  1
+ ],
+ "SM_KOD_Pavilion Ride": [
+  3864,
+  1
+ ],
+ "Props Pickup locker": [
+  598,
+  2
+ ],
+ "SM_KOD_Play court": [
+  6517,
+  1
+ ],
+ "SM_KOD_Rib seat": [
+  214,
+  47
+ ],
+ "Props Saloon 0": [
+  1424,
+  8
+ ],
+ "Props Saloon 2": [
+  1424,
+  7
+ ],
+ "Props Saloon 3": [
+  1424,
+  13
+ ],
+ "Props Scooter": [
+  528,
+  19
+ ],
+ "SM_KOD_Shutter": [
+  494,
+  6
+ ],
+ "Props Sorting bins": [
+  468,
+  3
+ ],
+ "SM_KOD_Stock0": [
+  174,
+  2
+ ],
+ "SM_KOD_Stock1": [
+  174,
+  3
+ ],
+ "SM_KOD_Stock2": [
+  192,
+  7
+ ],
+ "Props Sunshade": [
+  532,
+  2
+ ],
+ "SM_KOD_Swing": [
+  226,
+  1
+ ],
+ "Props Teal bicycle": [
+  1364,
+  16
+ ],
+ "SM_KOD_Transit shelter": [
+  653,
+  4
+ ],
+ "Props Van 5": [
+  1426,
+  8
+ ],
+ "SM_KOD_Vessel0": [
+  250,
+  21
+ ],
+ "SM_KOD_Vessel1": [
+  250,
+  29
+ ],
+ "SM_KOD_Vessel2": [
+  250,
+  24
+ ],
+ "SM_KOD_Willow": [
+  132,
+  7
+ ],
+ "SM_KOD_Works 0": [
+  1455,
+  2
+ ],
+ "SM_KOD_Works 1": [
+  1455,
+  1
+ ],
+ "Props Yellow bicycle": [
+  1364,
+  10
+ ]
+}
