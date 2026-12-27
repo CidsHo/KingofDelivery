@@ -2,7 +2,9 @@
 
 [南门街景](Site/Street.jpg) · [片区鸟瞰](Site/Concept.jpg) · [比例总图](Site/Plan.png) · [同尺度立面](Site/Elevation.png) · [12F 平面](Floor/FloorB.png) · [分工](../AI_Tasks/README.md) · [进度](../Progress.md)
 
-![A 座近景意向](Site/Close.jpg)
+**A 座外观方向已确认。** 以下近景是 A 座的主参考。保留通透的首层街铺、薄雨棚、圆角直立塔楼和细竖框。商业层与办公层沿同一道幕墙向上延伸。楼层高度和开间按下方控制尺寸复核。
+
+![A 座外观基准](Site/Close.jpg)
 
 ## 从街上看 A 座
 

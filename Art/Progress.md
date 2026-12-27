@@ -6,7 +6,7 @@
 
 **当前里程碑　[P04 · A 座直立立面和 B 方案多租户样段](Park_04/README.md)**　保留 P03 街坊、取餐店与过街口。A 座首层外扩，二层至屋面用同一条轮廓。12F 选用临东窗的 1206，在东廊沿线试拼三个可换装的租区。
 
-[南门街景](Park_04/Site/Street.jpg) · [近景](Park_04/Site/Close.jpg) · [立面对照](Park_04/Site/Elevation.png) · [分租平面](Park_04/Floor/FloorB.png) · [门位表](Park_04/Floor/Tenants.json) · [上版对照](Park_03/README.md) · [首层送餐路线](Park_02/README.md#玩家路线)
+[南门街景](Park_04/Site/Street.jpg) · [已确认的 A 座外观基准](Park_04/Site/Close.jpg) · [立面对照](Park_04/Site/Elevation.png) · [分租平面](Park_04/Floor/FloorB.png) · [门位表](Park_04/Floor/Tenants.json) · [上版对照](Park_03/README.md) · [首层送餐路线](Park_02/README.md#玩家路线)
 
 |本轮整合|交付与实测|待处理|
 |---|---|---|
@@ -99,6 +99,7 @@
 
 |日期|批次或事件|证据与后续|
 |---|---|---|
+|2026-12-27|A 座外观方向确认|采用 [P04 近景](Park_04/Site/Close.jpg)，已写入[规范 1.3.1](ProductionStandards.md)。下一步用 1206 东窗核对幕墙、隔墙和室内灯光。标准层 B 仍在试拼。|
 |2026-12-27|P04 立面与东廊|[B 方案](Park_04/README.md)进入试拼，更新 A、C、D 任务及生产规范 1.3。|
 |2026-12-27|P03 周边调整|[住宅、商业街及外围办公楼](Park_03/README.md)更新。新增 A 座两张标准层图和路线比较，室内仍按 P02 试装。|
 |2026-12-27|P02 街区复排|将五层商业限制在 A 座，完成 [036 合模与分段试拍](Park_02/README.md)。更新四组任务及生产规范 1.2。|
