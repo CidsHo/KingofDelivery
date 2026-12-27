@@ -1,0 +1,118 @@
+{
+  "missing": [],
+  "cameras_cm": {
+    "Exit": [
+      -2037.9998779296875,
+      -8297.0,
+      153.0
+    ],
+    "Eye | 1": [
+      -2100.0,
+      -8040.0,
+      153.0
+    ],
+    "Eye | 2": [
+      -2037.9998779296875,
+      -8297.0,
+      153.0
+    ],
+    "Ticket view": [
+      -2086.0,
+      -8292.0,
+      153.0
+    ],
+    "Joint": [
+      -2137.0,
+      -8300.0,
+      131.0
+    ],
+    "Door": [
+      -2007.0,
+      -7682.0,
+      145.0
+    ]
+  },
+  "waiting_clearance_m": [
+    0.5258186577257205,
+    0.551928833352302
+  ],
+  "gap_m": 1.4820022583007812,
+  "side_clearance_m": {
+    "36": 0.60540771484375,
+    "37": 0.6210002899169922
+  },
+  "lights": [
+    [
+      "Interior off cumulative",
+      {
+        "S03_Public": 65.0,
+        "S03_Sign": 7.0,
+        "S03_Sun_Window": 520.0,
+        "S03_Sun_Street": 320.0,
+        "S03_Interior_Task": 0.0,
+        "S03_Interior_Panel": 0.0,
+        "S03_Interior_Panel.001": 0.0,
+        "S03_Interior_Panel.002": 0.0
+      },
+      {
+        "Orders": 1.25,
+        "Header": 0.6200000047683716,
+        "LED": 0.0
+      }
+    ],
+    [
+      "Sign off cumulative",
+      {
+        "S03_Public": 65.0,
+        "S03_Sign": 0.0,
+        "S03_Sun_Window": 520.0,
+        "S03_Sun_Street": 320.0,
+        "S03_Interior_Task": 0.0,
+        "S03_Interior_Panel": 0.0,
+        "S03_Interior_Panel.001": 0.0,
+        "S03_Interior_Panel.002": 0.0
+      },
+      {
+        "Orders": 1.25,
+        "Header": 0.0,
+        "LED": 0.0
+      }
+    ],
+    [
+      "PickupScreen off cumulative",
+      {
+        "S03_Public": 65.0,
+        "S03_Sign": 0.0,
+        "S03_Sun_Window": 520.0,
+        "S03_Sun_Street": 320.0,
+        "S03_Interior_Task": 0.0,
+        "S03_Interior_Panel": 0.0,
+        "S03_Interior_Panel.001": 0.0,
+        "S03_Interior_Panel.002": 0.0
+      },
+      {
+        "Orders": 0.0,
+        "Header": 0.0,
+        "LED": 0.0
+      }
+    ],
+    [
+      "Public off cumulative",
+      {
+        "S03_Public": 0.0,
+        "S03_Sign": 0.0,
+        "S03_Sun_Window": 520.0,
+        "S03_Sun_Street": 320.0,
+        "S03_Interior_Task": 0.0,
+        "S03_Interior_Panel": 0.0,
+        "S03_Interior_Panel.001": 0.0,
+        "S03_Interior_Panel.002": 0.0
+      },
+      {
+        "Orders": 0.0,
+        "Header": 0.0,
+        "LED": 0.0
+      }
+    ]
+  ]
+}

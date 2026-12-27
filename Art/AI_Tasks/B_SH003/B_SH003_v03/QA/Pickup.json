@@ -1,0 +1,74 @@
+{
+  "036": {
+    "destination": "1206",
+    "position_m": [
+      -20.365,
+      -83.84,
+      0.98
+    ],
+    "front_world": [
+      0,
+      1,
+      0
+    ],
+    "player_world": [
+      -20.38,
+      -83.3,
+      0.0
+    ],
+    "player_forward": [
+      0,
+      -1,
+      0
+    ],
+    "eye_m": [
+      -20.38,
+      -83.3,
+      1.53
+    ],
+    "ticket_center_m": [
+      -20.425499,
+      -83.763745,
+      1.157996
+    ],
+    "position_object": "P13 Pickup 036",
+    "carry_kind": "Bag",
+    "receipt_attached": true
+  },
+  "037": {
+    "destination": "1207",
+    "position_m": [
+      -20.365,
+      -83.84,
+      0.98
+    ],
+    "front_world": [
+      0,
+      1,
+      0
+    ],
+    "player_world": [
+      -20.38,
+      -83.3,
+      0.0
+    ],
+    "player_forward": [
+      0,
+      -1,
+      0
+    ],
+    "eye_m": [
+      -20.38,
+      -83.3,
+      1.53
+    ],
+    "ticket_center_m": [
+      -20.618999,
+      -83.864764,
+      1.043139
+    ],
+    "position_object": "P13 Pickup 037",
+    "carry_kind": "Tray",
+    "receipt_attached": false
+  }
+}
