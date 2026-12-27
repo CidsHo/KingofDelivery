@@ -47,3 +47,22 @@ blender -b B_SH003_v02.blend -P Source/Render.py -- 60 5 NightExit NightDark
 ~~~
 
 项目内来源为 B 组 v01 店内源件、C 组 v01 包装与纸浆贴图、D 组店徽及整合组 B01 套件。仅作本项目交接。UE 5.9 材质、碰撞、LOD、灯光曲线、纹理流送、交互、显存和帧率由整合组另验。
+
+## C01 陶器店 · 单店试装
+
+[源场景](B_SH003_v02_C01.blend) · [开店](Preview/B_SH003_v02_C01_Front.png) · [进店](Preview/B_SH003_v02_C01_Inside.png) · [落闸](Preview/B_SH003_v02_C01_Closed.png)
+
+按 P02 横街 Plan.svg 与 Entrances.csv 定位，根对象 C01 | Controls 在 (−500,−3600,0)，局部 +Y 进入店铺。开间 800、进深 780 cm，居中门洞 264 cm。暂定顶面 345 cm，外轮廓待评审。沿用项目木色与陶土色，门头为原创陶罐浮雕图标，无新增店名字串。默认开放，选中根对象，Closed 设 1 落闸，设 0 收起。Interior、Sign、Public 分别控制店内、招牌和公共照明。卷帘和灯控相互独立，闭店图特意保留营业照明以核对遮挡。
+
+- 导轨各占 2.9 cm，门口静态净宽 258.2 cm，灯条底高 269 cm。展示岛依控制图留出 264 cm。纵深 397 cm 处两圆台之间约 209 cm，按门心对称可用 208 cm。收银台在进店 564 cm 后，前方留有转身空间。
+- [实际场景检测](QA/C01_Test.json) 覆盖 X=−100、Y=−4000 到 −3150 的 60 cm 宽走带，测试高度 1.4–210 cm。开店时中线入店 450 cm 无候选重叠，闭店时首先命中卷帘。门帘为 30 片 9 cm 高的联动件，收纳动作在罩内简化叠放，未做滚轴动力学或防夹测试。
+- [20 种独立 FBX](C01_Catalog.csv) 包括 120 cm 货架、两侧橱窗、门楣、导轨、帘片、展示岛、三种台座、圆台、收银台、灯具与五款陶器。货架从左前底角定位，陶器从底心定位。模型均保留 UV0，材质参数和程序纹理在 Blender 节点中，移植 UE 需重建。14 组货架共用 Bay120，单独更换时先将实例网格转为单用户。
+- [摆放表](C01_Layout.csv) 使用局部厘米坐标和绕 Z 角度，帘片记录闭合基准。PublicStudy 是前场地面试片，不导出。拼回 P02 时移除重复围护和试片，再与商场地坪、门楣及照明接口核对。开闭和布景测试限这一间，未制作 SH_001。
+- [回读表](QA/C01_FBX.csv) 每件单独导入空场景，核验尺寸、原点、三角面、UV 通道和面法线长度；朝向仍需在引擎内复查。C01 模型为本轮原创，未引入第三方素材。
+
+~~~bash
+blender -b --python-exit-code 1 -P Source/C01.py
+blender -b B_SH003_v02_C01.blend -P Source/Verify.py
+blender -b B_SH003_v02_C01.blend -P Source/Export.py
+blender -b B_SH003_v02_C01.blend -P Source/Render.py -- 70 7 C01_Front C01_Inside C01_Closed
+~~~

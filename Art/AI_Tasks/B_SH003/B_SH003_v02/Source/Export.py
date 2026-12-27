@@ -15,7 +15,7 @@ for o in sorted(obs,key=lambda o:o.name):
  me=tmp.evaluated_get(b.context.evaluated_depsgraph_get()).data
  path='FBX/'+name+'_v02.fbx'
  export=mode=='C01' or 'EntryLeaf' in name
- catalog[name]=[name,*(round(d*100,4) for d in tmp.dimensions),len(me.loop_triangles),len(me.uv_layers),len(me.materials),'/'.join(m.name for m in me.materials),sum(a.data==o.data for a in obs),path if export else 'v01 geometry']
+ catalog[name]=[name,*(round(d*100,4) for d in tmp.dimensions),len(me.loop_triangles),len(me.uv_layers),len(me.materials),'/'.join(m.name for m in me.materials),1 if "EntryLeaf" in name else sum(a.data==o.data for a in obs),path if export else 'v01 geometry']
  if export:
   b.ops.export_scene.fbx(filepath=os.path.abspath(path),use_selection=True,object_types={'MESH'},axis_forward='-Y',axis_up='Z',apply_unit_scale=True,apply_scale_options='FBX_SCALE_UNITS',use_mesh_modifiers=True,mesh_smooth_type='FACE',use_triangles=True,path_mode='RELATIVE',bake_anim=False)
  b.data.objects.remove(tmp,do_unlink=True)

@@ -1,0 +1,60 @@
+{
+  "route_cm": [
+    [
+      [
+        -130,
+        -70
+      ],
+      [
+        -4000,
+        -3150
+      ],
+      [
+        1.4,
+        210
+      ]
+    ]
+  ],
+  "static_triangle_bbox_hits": [
+    []
+  ],
+  "cameras_cm": {
+    "Front": [
+      -100.0,
+      -4070.0,
+      153.0
+    ],
+    "Inside": [
+      -116.00000762939453,
+      -3561.0,
+      153.0
+    ]
+  },
+  "missing": [],
+  "closed_hits": [
+    "SM_KOD_B03_C01_ShutterSlat",
+    "SM_KOD_B03_C01_ShutterSlat.001",
+    "SM_KOD_B03_C01_ShutterSlat.002",
+    "SM_KOD_B03_C01_ShutterSlat.003",
+    "SM_KOD_B03_C01_ShutterSlat.004",
+    "SM_KOD_B03_C01_ShutterSlat.005",
+    "SM_KOD_B03_C01_ShutterSlat.006",
+    "SM_KOD_B03_C01_ShutterSlat.007",
+    "SM_KOD_B03_C01_ShutterSlat.008",
+    "SM_KOD_B03_C01_ShutterSlat.009",
+    "SM_KOD_B03_C01_ShutterSlat.010",
+    "SM_KOD_B03_C01_ShutterSlat.011",
+    "SM_KOD_B03_C01_ShutterSlat.012",
+    "SM_KOD_B03_C01_ShutterSlat.013",
+    "SM_KOD_B03_C01_ShutterSlat.014",
+    "SM_KOD_B03_C01_ShutterSlat.015",
+    "SM_KOD_B03_C01_ShutterSlat.016",
+    "SM_KOD_B03_C01_ShutterSlat.017",
+    "SM_KOD_B03_C01_ShutterSlat.018",
+    "SM_KOD_B03_C01_ShutterSlat.019",
+    "SM_KOD_B03_C01_ShutterSlat.020",
+    "SM_KOD_B03_C01_ShutterSlat.021",
+    "SM_KOD_B03_C01_ShutterSlat.022",
+    "SM_KOD_B03_C01_ShutterSlat.023"
+  ]
+}

@@ -10,8 +10,8 @@ SM_KOD_B03_Dado,1.6,360.0,98.6,2632,1,3,M_B03_Green/M_B03_Oak/M_B03_Pine,1,v01 g
 SM_KOD_B03_Drips,24.8359,20.0093,0.025,3384,1,1,M_B03_Wet,1,v01 geometry
 SM_KOD_B03_EndL,1.5,67.5,84.0,188,1,1,M_B03_Oak,1,v01 geometry
 SM_KOD_B03_EntryFrame,180.0,10.0,220.0,564,1,1,M_B03_Frame,1,v01 geometry
-SM_KOD_B03_EntryLeaf,84.7,16.6,213.8,8052,1,4,M_B03_Frame/M_B03_Glass/M_B03_Steel/M_B03_Touch,2,FBX/SM_KOD_B03_EntryLeaf_v02.fbx
-SM_KOD_B03_EntryLeafR,84.7,16.6,213.8,8052,1,4,M_B03_Frame/M_B03_Glass/M_B03_Steel/M_B03_Touch,2,FBX/SM_KOD_B03_EntryLeafR_v02.fbx
+SM_KOD_B03_EntryLeaf,84.7,16.6,213.8,8052,1,4,M_B03_Frame/M_B03_Glass/M_B03_Steel/M_B03_Touch,1,FBX/SM_KOD_B03_EntryLeaf_v02.fbx
+SM_KOD_B03_EntryLeafR,84.7,16.6,213.8,8052,1,4,M_B03_Frame/M_B03_Glass/M_B03_Steel/M_B03_Touch,1,FBX/SM_KOD_B03_EntryLeafR_v02.fbx
 SM_KOD_B03_Floor200,200.0,200.0,10.0,3196,1,2,M_B03_Joint/M_B03_Tile,6,v01 geometry
 SM_KOD_B03_Grid,400.0,600.0,1.0,3760,1,1,M_B03_Paper,1,v01 geometry
 SM_KOD_B03_HeaderBlank,180.0,7.0,42.0,376,1,2,M_B03_Paper/M_B03_Frame,1,v01 geometry
