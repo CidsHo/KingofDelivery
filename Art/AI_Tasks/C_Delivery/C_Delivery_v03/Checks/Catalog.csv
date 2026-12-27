@@ -1,0 +1,9 @@
+﻿Version,Part,Width_cm,Depth_cm,Height_cm,Tris,OldToNew,Slots,MaterialKeys,UV,MinZ_mm,Front,Up,Pivot_cm,File
+v02,Bag,27.1187,16.1973,38.9702,17310,1.0,4,Bag Kraft Cord Hole,UV0,0.0,-Y,+Z,0.0 0.0 0.0,C_Delivery_v02/FBX/SM_KOD_CDL_Bag_Near_v02.fbx
+v02,Cup,9.5,9.5,15.995,9700,1.0,4,Tea Edge Film Dew,UV0,0.0,-Y,+Z,0.0 0.0 0.0,C_Delivery_v02/FBX/SM_KOD_CDL_Cup_Near_v02.fbx
+v02,Ticket,7.0002,0.9758,11.0009,812,1.0,1,Ticket,UV0,-0.0085,-Y,+Z,0.0 0.0 0.0,C_Delivery_v02/FBX/SM_KOD_CDL_Ticket_Near_v02.fbx
+v02,Tray,24.0,12.0,6.0,5080,1.0,1,Pulp,UV0,0.0,-Y,+Z,0.0 0.0 0.0,C_Delivery_v02/FBX/SM_KOD_CDL_Tray_Near_v02.fbx
+v03,Bag,26.9535,16.1683,38.9345,84986,4.91,4,Bag Kraft Cord Hole,UV0,0.0,-Y,+Z,0.0 0.0 0.0,C_Delivery_v03/FBX/SM_KOD_CDL_Bag_Hero_v03.fbx
+v03,Cup,9.5,9.5,15.9645,34562,3.56,4,Tea Edge Film Dew,UV0,0.0,-Y,+Z,0.0 0.0 0.0,C_Delivery_v03/FBX/SM_KOD_CDL_Cup_Hero_v03.fbx
+v03,Ticket,7.0491,1.5076,11.0134,8424,10.37,1,Ticket,UV0,0.0131,-Y,+Z,0.0 0.0 0.0,C_Delivery_v03/FBX/SM_KOD_CDL_Ticket_Hero_v03.fbx
+v03,Tray,23.9415,11.9897,5.9703,16058,3.16,1,Pulp,UV0,0.0,-Y,+Z,0.0 0.0 0.0,C_Delivery_v03/FBX/SM_KOD_CDL_Tray_Hero_v03.fbx

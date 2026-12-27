@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>半日茶间 · 包装近景对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#143f38;font-family:system-ui,"Noto Sans CJK SC",sans-serif}
+main{width:min(94%,1120px);margin:22px auto 40px}header,.head,.rail,footer,.switches,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid #c9c6b5;padding-bottom:14px;font-size:12px;letter-spacing:.14em;font-weight:650}
+.brand{display:flex;align-items:center;gap:12px}.brand svg{width:38px}h1{font-size:clamp(22px,3vw,30px);font-weight:620;letter-spacing:.03em;margin:19px 0}
+nav,.switches{justify-content:flex-start;flex-wrap:wrap;gap:6px}button,a{color:inherit;font:inherit;cursor:pointer;font-size:14px}button{border:1px solid #c9c6b5;background:none;padding:7px 15px;border-radius:20px}button[aria-pressed=true]{background:#123f37;color:white;border-color:#123f37}
+#viewer{position:relative;margin:0 auto;width:100%;overflow:hidden;aspect-ratio:1600/1024;background:#214e46;--at:38%;user-select:none}
+#viewer img{position:absolute;inset:0;width:100%;height:100%;display:block}
+#old{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+#bar{position:absolute;left:var(--at);width:2px;top:0;bottom:0;background:#fffaed}
+#bar:after{position:absolute;top:49%;left:50%;content:'‹  ›';text-align:center;white-space:pre;line-height:40px;font-size:24px;width:40px;height:40px;background:#fffaed;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 1px 8px #1a1c1726}
+#range{position:absolute;width:100%;height:100%;inset:0;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+#viewer:focus-within{outline:3px solid #ca7043}
+#before,#after{position:absolute;bottom:14px;left:15px;background:#173f39e6;color:white;padding:6px 10px;border-radius:3px;font-size:13px}
+#after{left:auto;right:15px}
+#viewer.single :is(#before,#after,#bar,#range,#old){display:none}
+.rail{padding:13px 0;font-size:14px;line-height:1.7;align-items:baseline}
+.rail a{white-space:nowrap;text-underline-offset:4px}
+footer{border-top:1px solid #c9c6b5;margin-top:20px;padding-top:15px;font-size:12px;color:#53675d;flex-wrap:wrap}
+@media(max-width:790px){.head{display:block;margin-bottom:14px}button{padding:6px 11px;font-size:13px}header{font-size:10px}#bar:after{width:31px;height:31px;line-height:31px}#before,#after{font-size:11px;bottom:6px;padding:4px 6px}#before{left:6px}#after{right:6px}.rail{font-size:13px}}
+</style>
+<main>
+<header><div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="88 52 328 328"><g id="Tea_emblem" transform="translate(252 207) scale(1.36)">
+<path d="M-90 -9 A90 90 0 0 1 90 -9Z" fill="#D85D37"/>
+<path d="M-62 -9 Q-41 -44 -5 -9 M-20 -9 Q15 -74 66 -9" fill="#F7F5EF"/>
+<path d="M-108 4H108Q99 71 32 83H-32Q-99 71 -108 4M-43 94H43V107H-43Z" fill="#174A3C"/>
+<path d="M-79 25 Q-46 48 0 26 T79 25" fill="none" stroke="#F7F5EF" stroke-width="9"/>
+</g></svg>半日茶间　BANRI TEA</div><span>KING OF DELIVERY　/　C　03</span></header>
+<div class="head"><h1>包装近景对照</h1><nav aria-label="同机位对照"></nav></div>
+<figure id="viewer">
+<img id="current" alt="新版包装"><img id="old" alt="对照包装">
+<span id="before"></span><span id="after"></span><div id="bar"></div>
+<input id="range" type="range" min="0" max="100" value="38" aria-label="拖动分隔线查看左右两张图片">
+</figure>
+<div class="rail"><span id="caption"></span><a id="original" target="_blank">查看原图 ↗</a></div>
+<div class="switches" aria-label="近景细节"></div>
+<footer><span>Blender 4.3.2　·　Cycles　/　静态取件试装</span><span>高精度网格　纸袋 84,986　单杯 34,562　杯托 16,058　小票 8,424 三角面</span></footer>
+</main>
+<script>
+const data=[
+['材质对照','Hero','左右拖动，对比同机位下的袋口、两根提绳、袋底折痕和杯托轮廓。','OldHero','v02 近景','v03 高精度'],
+['素模对照','ClayHero','所有分件使用同一灰色材质。拖动查看真实网格的变化。','ClayOldHero','v02 素模','v03 素模'],
+['提绳姿态','Grip','保持袋底和绳孔位置，比较自然偏垂和拎起时的提绳。','Rest','偏垂','收拢'],
+['纸面','Paper','小票单独建模。顶边贴合袋面，右下角略微离开纸面。'],
+['绳孔','Crown','纸张翻边、压孔、绳股和内侧止挡均为几何细节。'],
+['双杯托','Drinks','纸浆托有收腰、压筋和卷沿，两杯糖浆的浓淡与水珠分布不同。'],
+['封膜','Beads','封膜边缘随热压起伏，杯壁有独立的冷凝水珠。'],
+['1 米','1m','相机到目标点 1 米，焦距 47 mm。注意绳股、托沿和杯壁的外观。','Old1m','v02','v03'],
+['3 米','3m','机位放远到 3 米，观察袋口、纸绳和杯托的形状。','Old3m','v02','v03'],
+['6 米','6m','机位放远到 6 米，主要差异集中在外轮廓。','Old6m','v02','v03'],
+['取袋 036','36Eye','B 组 v03 店内试装，视高 153 厘米。票面随袋移走。'],
+['B1 取件','P15B1','P15 地下一层茶铺，提绳自然偏垂。'],
+['持袋转角','P15TurnLook','P15 路点与 A11 走廊，拎起后从 153 厘米视高低头看袋。'],
+['放下纸袋','P15Handoff','1206 原机位与替代柜面。袋底落点、门轴保持不变。'],
+['取杯 037','37Eye','同一机位切换到双杯托，票留在金属座上。']
+];
+const $=s=>document.querySelector(s),pic=k=>'Preview/CDL_v03_'+k+'.png';
+const pane=$('#viewer'),r=$('#range');
+function slide(){pane.style.setProperty('--at',r.value+'%');$('#before').style.opacity=r.value<16?0:1;$('#after').style.opacity=r.value>84?0:1}
+r.oninput=slide;
+function select(i){
+ const [label,key,blurb,prev,a,b]=data[i];
+ pane.classList.toggle('single',!prev);
+ $('#current').src=$('#original').href=pic(key);$('#current').alt=label;
+ $('#old').src=pic(prev||key);$('#old').alt=a||'';
+ $('#before').textContent=a||'';$('#after').textContent=b||'';
+ $('#caption').textContent=blurb;
+ pane.style.aspectRatio=key.endsWith('Eye')?'1200/760':'1600/1024';
+ r.value=i===2?50:38;slide();
+ document.querySelectorAll('button').forEach((el,j)=>el.setAttribute('aria-pressed',i===j))
+}
+data.forEach(([label],i)=>{const button=document.createElement('button');button.textContent=label;button.onclick=()=>select(i);$(i<3?'nav':'.switches').append(button)});
+select(0);
+</script>
+</html>

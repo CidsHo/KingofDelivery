@@ -4,12 +4,12 @@
 
 |项|当前记录|
 |---|---|
-|状态|v03 近景精修中，保留 v01、v02 和 N01。|
+|状态|v03 高精度近景待验收，保留 v01、v02 和 N01。|
 |执行方代号|CDL-Codex|
-|已读任务版本或提交|B01、P04、P05、P06、P07、P13 @ 44c83cf，P15 @ 3f5f8dd|
-|最近进展|两档八件回导、四套票面、S03 双单及 B v03 副本复测通过，附 P07 替代台面试放。|
-|依赖或待协调事项|整合组接入订单与路线，验证完整场景持物、UE 动态抓握和 LOD。|
-|成果路径或合并请求|v02 [母版](C_Delivery_v02/CDL_Assets_v02.blend) · [校样](C_Delivery_v02/Preview/CDL_v02_Proof.png) · [回执](C_Delivery_v02/RETURN.md) · v01 [场景](C_Delivery_v01/C_Delivery_v01.blend) · [完整包](C_Delivery_v01.zip) · [回执](C_Delivery_v01/RETURN.md)|
+|已读任务版本或提交|B01、P04–P07、P13、P15 @ 3f5f8dd，续接 v02 精度与形态反馈。|
+|最近进展|重做四件近景网格。增加提绳形态键、双杯差异、纸浆压筋、卷曲面单和素模对照。FBX 回导及 B v03 店内复测通过。|
+|依赖或待协调事项|整合组复核整条持物路线、UE 动态抓握与 LOD，含票袋深增加约 2.7 毫米。|
+|成果路径或合并请求|v03 [对照图](C_Delivery_v03/Preview/CDL_v03_Compare.png) · [母版](C_Delivery_v03/CDL_Assets_v03.blend) · [回执](C_Delivery_v03/RETURN.md) · v02 [母版](C_Delivery_v02/CDL_Assets_v02.blend) · [校样](C_Delivery_v02/Preview/CDL_v02_Proof.png) · [回执](C_Delivery_v02/RETURN.md) · v01 [场景](C_Delivery_v01/C_Delivery_v01.blend) · [完整包](C_Delivery_v01.zip) · [回执](C_Delivery_v01/RETURN.md)|
 
 ## 交接记录
 
@@ -35,3 +35,5 @@
 2026-12-28　CDL-Codex 随 v02 补交 [P15 三状态记录](C_Delivery_v02/RETURN.md)，覆盖 B1 实柜、A11 出梯转角和 1206 原机位替代台面。
 
 2026-12-28　CDL-Codex 接收近景精度和形态过于规整的反馈，v03 在独立目录修订网格与材质。
+
+2026-12-28　CDL-Codex 提交 [v03 高精度包装](C_Delivery_v03/) 和 [回执](C_Delivery_v03/RETURN.md)，含[离线对照页](C_Delivery_v03/Compare.html)、P15 取放验证与可编辑双姿态。保留 v02 Near / Lite 供中远景使用。

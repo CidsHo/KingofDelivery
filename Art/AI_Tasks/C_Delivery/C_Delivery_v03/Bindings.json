@@ -1,0 +1,66 @@
+{
+  "036_1206": {
+    "display": "036",
+    "room": "1206",
+    "roomKey": "Studio",
+    "text": "Ticket_Text.png",
+    "data": "Ticket_036_1206_Data.png",
+    "base": "Ticket_N01.png",
+    "orderKey": "Shop",
+    "items": [
+      "Item.Oolong",
+      "Item.BrownSugar"
+    ],
+    "note": "Order.Options",
+    "mode": "Bag",
+    "receipt": "attached"
+  },
+  "036_0906": {
+    "display": "036",
+    "room": "0906",
+    "roomKey": "Studio",
+    "text": "Ticket_Text.png",
+    "data": "Ticket_036_0906_Data.png",
+    "base": "Ticket_N01.png",
+    "orderKey": "Shop",
+    "items": [
+      "Item.Oolong",
+      "Item.BrownSugar"
+    ],
+    "note": "Order.Options",
+    "mode": "Bag",
+    "receipt": "attached"
+  },
+  "037_1207": {
+    "display": "037",
+    "room": "1207",
+    "roomKey": "Meeting",
+    "text": "Ticket_Text.png",
+    "data": "Ticket_037_1207_Data.png",
+    "base": "Ticket_N01.png",
+    "orderKey": "Alternate",
+    "items": [
+      "Item.Oolong",
+      "Item.BrownSugar"
+    ],
+    "note": "Order.Options",
+    "mode": "Tray",
+    "receipt": "counter"
+  },
+  "037_0907": {
+    "display": "037",
+    "room": "0907",
+    "roomKey": "Meeting",
+    "text": "Ticket_Text.png",
+    "data": "Ticket_037_0907_Data.png",
+    "base": "Ticket_N01.png",
+    "orderKey": "Alternate",
+    "items": [
+      "Item.Oolong",
+      "Item.BrownSugar"
+    ],
+    "note": "Order.Options",
+    "mode": "Tray",
+    "receipt": "counter"
+  }
+}

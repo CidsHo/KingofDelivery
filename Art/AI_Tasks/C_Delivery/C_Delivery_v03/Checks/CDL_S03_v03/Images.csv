@@ -1,0 +1,9 @@
+Order,Role,Texture,Width,Height,PackedBytes
+036,Display,B01_Orders_Data,960,480,13028
+036,TicketText,Ticket_Text.png,700,1100,59913
+036,TicketData,Ticket_036_1206_Data.png,700,1100,25650
+036,Icon,Ticket_N01.png,700,1100,14401
+037,Display,P13 Orders_037_Data,960,480,11089
+037,TicketText,Ticket_Text.png,700,1100,59913
+037,TicketData,Ticket_037_1207_Data.png,700,1100,21820
+037,Icon,Ticket_N01.png,700,1100,14401

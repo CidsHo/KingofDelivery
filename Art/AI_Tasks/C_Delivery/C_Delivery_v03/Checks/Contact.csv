@@ -1,0 +1,5 @@
+﻿A,B,ContactPairs,NonSeatPairs,BottomPoints,Supported,MaxGap_mm
+Bag,Ticket,0,0,0,0,
+Tray,Cup1,291,0,288,288,0.0
+Tray,Cup2,292,0,288,288,0.0
+Cup1,Cup2,0,0,0,0,
