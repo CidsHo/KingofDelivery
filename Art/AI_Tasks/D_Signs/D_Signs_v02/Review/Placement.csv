@@ -1,0 +1,1126 @@
+﻿Stage,Object,Table,Key,Language,Sample,X_cm,Y_cm,Z_cm,RZ_rad,Size_cm,Note
+Park_14,P14 Rail full zh,Copy,full,zh,云庭园站,-1093.7,390.0,334.8,-1.5707964,65.0,
+Park_14,P14 Rail full en,Copy,full,en,Yunting Park Station,-1093.7,390.0,301.65,-1.5707964,35.1,
+Park_14,P14 Rail six en,Copy,six,en,6,-1095.1,587.2,322.0,-1.5707964,112.0,
+Park_14,P14 Rail A en,Copy,A,en,A,-1095.1,192.8,322.0,-1.5707964,112.0,
+Park_14,P14 Rail A en.001,Copy,A,en,A,-1077.5,105.4,257.5,-1.5707964,86.5,
+Park_14,P14 Rail A en.002,Copy,A,en,A,-1048.5,105.4,257.5,1.5707964,86.5,
+Park_14,P14 Rail full zh.001,Copy,full,zh,云庭园站,2773.7,1110.0,334.8,1.5707964,65.0,
+Park_14,P14 Rail full en.001,Copy,full,en,Yunting Park Station,2773.7,1110.0,301.65,1.5707964,35.1,
+Park_14,P14 Rail six en.001,Copy,six,en,6,2775.1,912.8,322.0,1.5707964,112.0,
+Park_14,P14 Rail B en,Copy,B,en,B,2775.1,1307.2,322.0,1.5707964,112.0,
+Park_14,P14 Rail B en.001,Copy,B,en,B,2728.5,1394.6,257.5,-1.5707964,86.5,
+Park_14,P14 Rail B en.002,Copy,B,en,B,2757.5,1394.6,257.5,1.5707964,86.5,
+Park_14,P14 Rail full zh.002,Copy,full,zh,云庭园站,-5873.7,390.0,334.8,-1.5707964,65.0,
+Park_14,P14 Rail full en.002,Copy,full,en,Yunting Park Station,-5873.7,390.0,301.65,-1.5707964,35.1,
+Park_14,P14 Rail six en.002,Copy,six,en,6,-5875.1,587.2,322.0,-1.5707964,112.0,
+Park_14,P14 Rail C en,Copy,C,en,C,-5875.1,192.8,322.0,-1.5707964,112.0,
+Park_14,P14 Rail C en.001,Copy,C,en,C,-5857.5,105.4,257.5,-1.5707964,86.5,
+Park_14,P14 Rail C en.002,Copy,C,en,C,-5828.5,105.4,257.5,1.5707964,86.5,
+Park_14,P14 Rail park zh,Copy,park,zh,云庭园,-5739.0,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en,Copy,park,en,Yunting Park,-5739.0,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.001,Copy,park,zh,云庭园,-4889.9,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.001,Copy,park,en,Yunting Park,-4889.9,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.002,Copy,park,zh,云庭园,-4040.8,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.002,Copy,park,en,Yunting Park,-4040.8,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.003,Copy,park,zh,云庭园,-3191.7,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.003,Copy,park,en,Yunting Park,-3191.7,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.004,Copy,park,zh,云庭园,-2342.6,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.004,Copy,park,en,Yunting Park,-2342.6,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.005,Copy,park,zh,云庭园,-1493.5,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.005,Copy,park,en,Yunting Park,-1493.5,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.006,Copy,park,zh,云庭园,-644.4,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.006,Copy,park,en,Yunting Park,-644.4,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.007,Copy,park,zh,云庭园,204.7,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.007,Copy,park,en,Yunting Park,204.7,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.008,Copy,park,zh,云庭园,1053.8,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.008,Copy,park,en,Yunting Park,1053.8,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.009,Copy,park,zh,云庭园,1902.9,-19.2,-389.728,3.1415927,44.2,
+Park_14,P14 Rail park en.009,Copy,park,en,Yunting Park,1902.9,-19.2,-412.27,3.1415927,23.868,
+Park_14,P14 Rail park zh.010,Copy,park,zh,云庭园,-5739.0,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.010,Copy,park,en,Yunting Park,-5739.0,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.011,Copy,park,zh,云庭园,-4889.9,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.011,Copy,park,en,Yunting Park,-4889.9,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.012,Copy,park,zh,云庭园,-4040.8,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.012,Copy,park,en,Yunting Park,-4040.8,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.013,Copy,park,zh,云庭园,-3191.7,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.013,Copy,park,en,Yunting Park,-3191.7,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.014,Copy,park,zh,云庭园,-2342.6,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.014,Copy,park,en,Yunting Park,-2342.6,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.015,Copy,park,zh,云庭园,-1493.5,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.015,Copy,park,en,Yunting Park,-1493.5,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.016,Copy,park,zh,云庭园,-644.4,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.016,Copy,park,en,Yunting Park,-644.4,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.017,Copy,park,zh,云庭园,204.7,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.017,Copy,park,en,Yunting Park,204.7,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.018,Copy,park,zh,云庭园,1053.8,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.018,Copy,park,en,Yunting Park,1053.8,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail park zh.019,Copy,park,zh,云庭园,1902.9,1509.2,-389.728,0.0,44.2,
+Park_14,P14 Rail park en.019,Copy,park,en,Yunting Park,1902.9,1509.2,-412.27,0.0,23.868,
+Park_14,P14 Rail tix zh,Copy,tix,zh,自助售票,-3106.0,106.7,-340.2,3.1415927,55.0,
+Park_14,P14 Rail tix en,Copy,tix,en,Tickets,-3106.0,106.7,-368.25,3.1415927,29.7,
+Park_14,P14 Rail counter zh,Copy,counter,zh,服务中心,-3671.0,332.1,-328.14,0.0,43.5,
+Park_14,P14 Rail counter en,Copy,counter,en,Information,-3671.0,332.1,-350.325,0.0,23.49,
+Park_14,P14 Rail counter zh.001,Copy,counter,zh,服务中心,781.0,332.1,-328.14,0.0,43.5,
+Park_14,P14 Rail counter en.001,Copy,counter,en,Information,781.0,332.1,-350.325,0.0,23.49,
+Park_14,P14 Rail via zh,Copy,via,zh,站台　6 号线,-1848.0,528.4,-290.992,0.0,71.3,
+Park_14,P14 Rail via en,Copy,via,en,Platforms   Line 6,-1848.0,528.4,-327.355,0.0,38.502,
+Park_14,P14 Rail exit zh,Copy,exit,zh,出站,-1848.0,539.6,-292.384,3.1415927,62.6,
+Park_14,P14 Rail exit en,Copy,exit,en,Way out,-1848.0,539.6,-324.31,3.1415927,33.804,
+Park_14,P14 Rail Cguide zh,Copy,Cguide,zh,C 出口　西街,-4142.4,367.2,-321.152,1.5707964,45.3,
+Park_14,P14 Rail Cguide en,Copy,Cguide,en,Exit C   West Street,-4142.4,367.2,-344.255,1.5707964,24.462,
+Park_14,P14 Rail Aguide zh,Copy,Aguide,zh,A 出口　商场,595.4,367.2,-321.152,-1.5707964,45.3,
+Park_14,P14 Rail Aguide en,Copy,Aguide,en,Exit A   Mall,595.4,367.2,-344.255,-1.5707964,24.462,
+Park_14,P14 Rail Bguide zh,Copy,Bguide,zh,B 出口　东广场,1087.4,1096.2,-321.152,-1.5707964,45.3,
+Park_14,P14 Rail Bguide en,Copy,Bguide,en,Exit B   East Plaza,1087.4,1096.2,-344.255,-1.5707964,24.462,
+Park_14,P14 Rail via zh.001,Copy,via,zh,站台　6 号线,-2205.4,869.3,-292.788,1.5707964,53.2,
+Park_14,P14 Rail via en.001,Copy,via,en,Platforms   Line 6,-2205.4,869.3,-319.92,1.5707964,28.728,
+Park_14,P14 Rail via zh.002,Copy,via,zh,站台　6 号线,-1393.6,869.3,-292.788,-1.5707964,53.2,
+Park_14,P14 Rail via en.002,Copy,via,en,Platforms   Line 6,-1393.6,869.3,-319.92,-1.5707964,28.728,
+Park_14,P14 Rail cross zh,Copy,cross,zh,公共通道,-2694.4,118.1,-308.176,1.5707964,36.4,
+Park_14,P14 Rail cross en,Copy,cross,en,Public passage,-2694.4,118.1,-326.74,1.5707964,19.656,
+Park_14,P14 Rail cross zh.001,Copy,cross,zh,公共通道,-994.4,118.1,-308.176,1.5707964,36.4,
+Park_14,P14 Rail cross en.001,Copy,cross,en,Public passage,-994.4,118.1,-326.74,1.5707964,19.656,
+Park_14,P14 Rail park zh.020,Copy,park,zh,云庭园,-7350.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.020,Copy,park,en,Yunting Park,-7350.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh,Copy,track,zh,请勿倚靠,-7307.9,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en,Copy,track,en,Keep clear,-7307.9,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh,Copy,west,zh,槐荫路,-6708.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en,Copy,west,en,Huaiyin Road,-6708.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.021,Copy,park,zh,云庭园,-6850.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.021,Copy,park,en,Yunting Park,-6850.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh,Copy,next,zh,东桥,-6992.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en,Copy,next,en,East Bridge,-6992.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.022,Copy,park,zh,云庭园,-6350.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.022,Copy,park,en,Yunting Park,-6350.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.001,Copy,track,zh,请勿倚靠,-6307.9,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.001,Copy,track,en,Keep clear,-6307.9,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.001,Copy,west,zh,槐荫路,-5708.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.001,Copy,west,en,Huaiyin Road,-5708.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.023,Copy,park,zh,云庭园,-5850.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.023,Copy,park,en,Yunting Park,-5850.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.001,Copy,next,zh,东桥,-5992.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.001,Copy,next,en,East Bridge,-5992.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.024,Copy,park,zh,云庭园,-5350.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.024,Copy,park,en,Yunting Park,-5350.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.002,Copy,track,zh,请勿倚靠,-5307.9,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.002,Copy,track,en,Keep clear,-5307.9,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.002,Copy,west,zh,槐荫路,-4708.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.002,Copy,west,en,Huaiyin Road,-4708.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.025,Copy,park,zh,云庭园,-4850.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.025,Copy,park,en,Yunting Park,-4850.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.002,Copy,next,zh,东桥,-4992.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.002,Copy,next,en,East Bridge,-4992.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.026,Copy,park,zh,云庭园,-4350.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.026,Copy,park,en,Yunting Park,-4350.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.003,Copy,track,zh,请勿倚靠,-4307.9,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.003,Copy,track,en,Keep clear,-4307.9,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.003,Copy,west,zh,槐荫路,-3708.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.003,Copy,west,en,Huaiyin Road,-3708.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.027,Copy,park,zh,云庭园,-3850.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.027,Copy,park,en,Yunting Park,-3850.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.003,Copy,next,zh,东桥,-3992.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.003,Copy,next,en,East Bridge,-3992.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.028,Copy,park,zh,云庭园,-3350.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.028,Copy,park,en,Yunting Park,-3350.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.004,Copy,track,zh,请勿倚靠,-3307.9,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.004,Copy,track,en,Keep clear,-3307.9,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.004,Copy,west,zh,槐荫路,-2708.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.004,Copy,west,en,Huaiyin Road,-2708.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.029,Copy,park,zh,云庭园,-2850.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.029,Copy,park,en,Yunting Park,-2850.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.004,Copy,next,zh,东桥,-2992.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.004,Copy,next,en,East Bridge,-2992.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.030,Copy,park,zh,云庭园,-2350.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.030,Copy,park,en,Yunting Park,-2350.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.005,Copy,track,zh,请勿倚靠,-2307.9,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.005,Copy,track,en,Keep clear,-2307.9,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.005,Copy,west,zh,槐荫路,-1708.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.005,Copy,west,en,Huaiyin Road,-1708.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.031,Copy,park,zh,云庭园,-1850.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.031,Copy,park,en,Yunting Park,-1850.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.005,Copy,next,zh,东桥,-1992.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.005,Copy,next,en,East Bridge,-1992.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.032,Copy,park,zh,云庭园,-1350.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.032,Copy,park,en,Yunting Park,-1350.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.006,Copy,track,zh,请勿倚靠,-1307.9,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.006,Copy,track,en,Keep clear,-1307.9,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.006,Copy,west,zh,槐荫路,-708.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.006,Copy,west,en,Huaiyin Road,-708.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.033,Copy,park,zh,云庭园,-850.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.033,Copy,park,en,Yunting Park,-850.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.006,Copy,next,zh,东桥,-992.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.006,Copy,next,en,East Bridge,-992.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.034,Copy,park,zh,云庭园,-350.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.034,Copy,park,en,Yunting Park,-350.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.007,Copy,track,zh,请勿倚靠,-307.9,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.007,Copy,track,en,Keep clear,-307.9,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.007,Copy,west,zh,槐荫路,292.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.007,Copy,west,en,Huaiyin Road,292.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.035,Copy,park,zh,云庭园,150.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.035,Copy,park,en,Yunting Park,150.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.007,Copy,next,zh,东桥,8.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.007,Copy,next,en,East Bridge,8.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.036,Copy,park,zh,云庭园,650.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.036,Copy,park,en,Yunting Park,650.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.008,Copy,track,zh,请勿倚靠,692.1,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.008,Copy,track,en,Keep clear,692.1,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.008,Copy,west,zh,槐荫路,1292.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.008,Copy,west,en,Huaiyin Road,1292.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.037,Copy,park,zh,云庭园,1150.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.037,Copy,park,en,Yunting Park,1150.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.008,Copy,next,zh,东桥,1008.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.008,Copy,next,en,East Bridge,1008.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.038,Copy,park,zh,云庭园,1650.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.038,Copy,park,en,Yunting Park,1650.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.009,Copy,track,zh,请勿倚靠,1692.1,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.009,Copy,track,en,Keep clear,1692.1,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.009,Copy,west,zh,槐荫路,2292.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.009,Copy,west,en,Huaiyin Road,2292.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.039,Copy,park,zh,云庭园,2150.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.039,Copy,park,en,Yunting Park,2150.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.009,Copy,next,zh,东桥,2008.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.009,Copy,next,en,East Bridge,2008.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.040,Copy,park,zh,云庭园,2650.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.040,Copy,park,en,Yunting Park,2650.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.010,Copy,track,zh,请勿倚靠,2692.1,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.010,Copy,track,en,Keep clear,2692.1,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.010,Copy,west,zh,槐荫路,3292.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.010,Copy,west,en,Huaiyin Road,3292.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.041,Copy,park,zh,云庭园,3150.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.041,Copy,park,en,Yunting Park,3150.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.010,Copy,next,zh,东桥,3008.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.010,Copy,next,en,East Bridge,3008.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.042,Copy,park,zh,云庭园,3650.0,301.4,-857.5,3.1415927,85.0,
+Park_14,P14 Rail park en.042,Copy,park,en,Yunting Park,3650.0,301.4,-900.85,3.1415927,45.9,
+Park_14,P14 Rail track zh.011,Copy,track,zh,请勿倚靠,3692.1,291.1,-1089.592,3.1415927,13.8,
+Park_14,P14 Rail track en.011,Copy,track,en,Keep clear,3692.1,291.1,-1096.63,3.1415927,7.452,
+Park_14,P14 Rail west zh.011,Copy,west,zh,槐荫路,4292.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail west en.011,Copy,west,en,Huaiyin Road,4292.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.043,Copy,park,zh,云庭园,4150.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail park en.043,Copy,park,en,Yunting Park,4150.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail next zh.011,Copy,next,zh,东桥,4008.0,303.6,-836.652,3.1415927,30.3,
+Park_14,P14 Rail next en.011,Copy,next,en,East Bridge,4008.0,303.6,-852.105,3.1415927,16.362,
+Park_14,P14 Rail park zh.044,Copy,park,zh,云庭园,-7350.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.044,Copy,park,en,Yunting Park,-7350.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.012,Copy,track,zh,请勿倚靠,-7307.9,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.012,Copy,track,en,Keep clear,-7307.9,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.012,Copy,west,zh,槐荫路,-6992.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.012,Copy,west,en,Huaiyin Road,-6992.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.045,Copy,park,zh,云庭园,-6850.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.045,Copy,park,en,Yunting Park,-6850.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.012,Copy,next,zh,东桥,-6708.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.012,Copy,next,en,East Bridge,-6708.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.046,Copy,park,zh,云庭园,-6350.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.046,Copy,park,en,Yunting Park,-6350.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.013,Copy,track,zh,请勿倚靠,-6307.9,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.013,Copy,track,en,Keep clear,-6307.9,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.013,Copy,west,zh,槐荫路,-5992.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.013,Copy,west,en,Huaiyin Road,-5992.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.047,Copy,park,zh,云庭园,-5850.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.047,Copy,park,en,Yunting Park,-5850.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.013,Copy,next,zh,东桥,-5708.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.013,Copy,next,en,East Bridge,-5708.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.048,Copy,park,zh,云庭园,-5350.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.048,Copy,park,en,Yunting Park,-5350.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.014,Copy,track,zh,请勿倚靠,-5307.9,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.014,Copy,track,en,Keep clear,-5307.9,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.014,Copy,west,zh,槐荫路,-4992.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.014,Copy,west,en,Huaiyin Road,-4992.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.049,Copy,park,zh,云庭园,-4850.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.049,Copy,park,en,Yunting Park,-4850.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.014,Copy,next,zh,东桥,-4708.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.014,Copy,next,en,East Bridge,-4708.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.050,Copy,park,zh,云庭园,-4350.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.050,Copy,park,en,Yunting Park,-4350.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.015,Copy,track,zh,请勿倚靠,-4307.9,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.015,Copy,track,en,Keep clear,-4307.9,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.015,Copy,west,zh,槐荫路,-3992.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.015,Copy,west,en,Huaiyin Road,-3992.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.051,Copy,park,zh,云庭园,-3850.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.051,Copy,park,en,Yunting Park,-3850.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.015,Copy,next,zh,东桥,-3708.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.015,Copy,next,en,East Bridge,-3708.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.052,Copy,park,zh,云庭园,-3350.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.052,Copy,park,en,Yunting Park,-3350.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.016,Copy,track,zh,请勿倚靠,-3307.9,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.016,Copy,track,en,Keep clear,-3307.9,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.016,Copy,west,zh,槐荫路,-2992.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.016,Copy,west,en,Huaiyin Road,-2992.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.053,Copy,park,zh,云庭园,-2850.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.053,Copy,park,en,Yunting Park,-2850.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.016,Copy,next,zh,东桥,-2708.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.016,Copy,next,en,East Bridge,-2708.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.054,Copy,park,zh,云庭园,-2350.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.054,Copy,park,en,Yunting Park,-2350.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.017,Copy,track,zh,请勿倚靠,-2307.9,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.017,Copy,track,en,Keep clear,-2307.9,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.017,Copy,west,zh,槐荫路,-1992.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.017,Copy,west,en,Huaiyin Road,-1992.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.055,Copy,park,zh,云庭园,-1850.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.055,Copy,park,en,Yunting Park,-1850.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.017,Copy,next,zh,东桥,-1708.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.017,Copy,next,en,East Bridge,-1708.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.056,Copy,park,zh,云庭园,-1350.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.056,Copy,park,en,Yunting Park,-1350.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.018,Copy,track,zh,请勿倚靠,-1307.9,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.018,Copy,track,en,Keep clear,-1307.9,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.018,Copy,west,zh,槐荫路,-992.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.018,Copy,west,en,Huaiyin Road,-992.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.057,Copy,park,zh,云庭园,-850.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.057,Copy,park,en,Yunting Park,-850.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.018,Copy,next,zh,东桥,-708.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.018,Copy,next,en,East Bridge,-708.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.058,Copy,park,zh,云庭园,-350.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.058,Copy,park,en,Yunting Park,-350.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.019,Copy,track,zh,请勿倚靠,-307.9,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.019,Copy,track,en,Keep clear,-307.9,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.019,Copy,west,zh,槐荫路,8.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.019,Copy,west,en,Huaiyin Road,8.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.059,Copy,park,zh,云庭园,150.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.059,Copy,park,en,Yunting Park,150.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.019,Copy,next,zh,东桥,292.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.019,Copy,next,en,East Bridge,292.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.060,Copy,park,zh,云庭园,650.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.060,Copy,park,en,Yunting Park,650.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.020,Copy,track,zh,请勿倚靠,692.1,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.020,Copy,track,en,Keep clear,692.1,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.020,Copy,west,zh,槐荫路,1008.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.020,Copy,west,en,Huaiyin Road,1008.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.061,Copy,park,zh,云庭园,1150.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.061,Copy,park,en,Yunting Park,1150.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.020,Copy,next,zh,东桥,1292.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.020,Copy,next,en,East Bridge,1292.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.062,Copy,park,zh,云庭园,1650.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.062,Copy,park,en,Yunting Park,1650.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.021,Copy,track,zh,请勿倚靠,1692.1,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.021,Copy,track,en,Keep clear,1692.1,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.021,Copy,west,zh,槐荫路,2008.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.021,Copy,west,en,Huaiyin Road,2008.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.063,Copy,park,zh,云庭园,2150.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.063,Copy,park,en,Yunting Park,2150.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.021,Copy,next,zh,东桥,2292.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.021,Copy,next,en,East Bridge,2292.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.064,Copy,park,zh,云庭园,2650.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.064,Copy,park,en,Yunting Park,2650.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.022,Copy,track,zh,请勿倚靠,2692.1,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.022,Copy,track,en,Keep clear,2692.1,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.022,Copy,west,zh,槐荫路,3008.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.022,Copy,west,en,Huaiyin Road,3008.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.065,Copy,park,zh,云庭园,3150.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.065,Copy,park,en,Yunting Park,3150.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.022,Copy,next,zh,东桥,3292.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.022,Copy,next,en,East Bridge,3292.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.066,Copy,park,zh,云庭园,3650.0,1198.6,-857.5,0.0,85.0,
+Park_14,P14 Rail park en.066,Copy,park,en,Yunting Park,3650.0,1198.6,-900.85,0.0,45.9,
+Park_14,P14 Rail track zh.023,Copy,track,zh,请勿倚靠,3692.1,1208.9,-1089.592,0.0,13.8,
+Park_14,P14 Rail track en.023,Copy,track,en,Keep clear,3692.1,1208.9,-1096.63,0.0,7.452,
+Park_14,P14 Rail west zh.023,Copy,west,zh,槐荫路,4008.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail west en.023,Copy,west,en,Huaiyin Road,4008.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.067,Copy,park,zh,云庭园,4150.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail park en.067,Copy,park,en,Yunting Park,4150.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail next zh.023,Copy,next,zh,东桥,4292.0,1196.4,-836.652,0.0,30.3,
+Park_14,P14 Rail next en.023,Copy,next,en,East Bridge,4292.0,1196.4,-852.105,0.0,16.362,
+Park_14,P14 Rail park zh.068,Copy,park,zh,云庭园,-7000.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.068,Copy,park,en,Yunting Park,-7000.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.069,Copy,park,zh,云庭园,-7000.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.069,Copy,park,en,Yunting Park,-7000.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.070,Copy,park,zh,云庭园,-6200.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.070,Copy,park,en,Yunting Park,-6200.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.071,Copy,park,zh,云庭园,-6200.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.071,Copy,park,en,Yunting Park,-6200.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.072,Copy,park,zh,云庭园,-5400.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.072,Copy,park,en,Yunting Park,-5400.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.073,Copy,park,zh,云庭园,-5400.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.073,Copy,park,en,Yunting Park,-5400.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.074,Copy,park,zh,云庭园,-4600.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.074,Copy,park,en,Yunting Park,-4600.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.075,Copy,park,zh,云庭园,-4600.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.075,Copy,park,en,Yunting Park,-4600.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.076,Copy,park,zh,云庭园,-3900.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.076,Copy,park,en,Yunting Park,-3900.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.077,Copy,park,zh,云庭园,-3900.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.077,Copy,park,en,Yunting Park,-3900.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.078,Copy,park,zh,云庭园,-1800.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.078,Copy,park,en,Yunting Park,-1800.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.079,Copy,park,zh,云庭园,-1800.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.079,Copy,park,en,Yunting Park,-1800.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.080,Copy,park,zh,云庭园,400.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.080,Copy,park,en,Yunting Park,400.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.081,Copy,park,zh,云庭园,400.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.081,Copy,park,en,Yunting Park,400.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.082,Copy,park,zh,云庭园,1200.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.082,Copy,park,en,Yunting Park,1200.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.083,Copy,park,zh,云庭园,1200.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.083,Copy,park,en,Yunting Park,1200.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.084,Copy,park,zh,云庭园,2000.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.084,Copy,park,en,Yunting Park,2000.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.085,Copy,park,zh,云庭园,2000.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.085,Copy,park,en,Yunting Park,2000.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.086,Copy,park,zh,云庭园,2800.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.086,Copy,park,en,Yunting Park,2800.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.087,Copy,park,zh,云庭园,2800.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.087,Copy,park,en,Yunting Park,2800.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail park zh.088,Copy,park,zh,云庭园,3600.0,701.2,-1055.052,0.0,30.3,
+Park_14,P14 Rail park en.088,Copy,park,en,Yunting Park,3600.0,701.2,-1070.505,0.0,16.362,
+Park_14,P14 Rail park zh.089,Copy,park,zh,云庭园,3600.0,790.8,-1055.052,3.1415927,30.3,
+Park_14,P14 Rail park en.089,Copy,park,en,Yunting Park,3600.0,790.8,-1070.505,3.1415927,16.362,
+Park_14,P14 Rail south zh,Copy,south,zh,往南湾,-6094.4,509.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail south en,Copy,south,en,South Bay,-6094.4,509.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail exit zh.001,Copy,exit,zh,出站,-6105.6,509.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail exit en.001,Copy,exit,en,Way out,-6105.6,509.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail north zh,Copy,north,zh,往水岸,-6105.6,1098.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail north en,Copy,north,en,Waterfront,-6105.6,1098.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail exit zh.002,Copy,exit,zh,出站,-6094.4,1098.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail exit en.002,Copy,exit,en,Way out,-6094.4,1098.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail south zh.001,Copy,south,zh,往南湾,-3994.4,509.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail south en.001,Copy,south,en,South Bay,-3994.4,509.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail exit zh.003,Copy,exit,zh,出站,-4005.6,509.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail exit en.003,Copy,exit,en,Way out,-4005.6,509.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail north zh.001,Copy,north,zh,往水岸,-4005.6,1098.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail north en.001,Copy,north,en,Waterfront,-4005.6,1098.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail exit zh.004,Copy,exit,zh,出站,-3994.4,1098.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail exit en.004,Copy,exit,en,Way out,-3994.4,1098.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail south zh.002,Copy,south,zh,往南湾,-1794.4,509.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail south en.002,Copy,south,en,South Bay,-1794.4,509.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail exit zh.005,Copy,exit,zh,出站,-1805.6,509.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail exit en.005,Copy,exit,en,Way out,-1805.6,509.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail north zh.002,Copy,north,zh,往水岸,-1805.6,1098.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail north en.002,Copy,north,en,Waterfront,-1805.6,1098.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail exit zh.006,Copy,exit,zh,出站,-1794.4,1098.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail exit en.006,Copy,exit,en,Way out,-1794.4,1098.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail south zh.003,Copy,south,zh,往南湾,405.6,509.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail south en.003,Copy,south,en,South Bay,405.6,509.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail exit zh.007,Copy,exit,zh,出站,394.4,509.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail exit en.007,Copy,exit,en,Way out,394.4,509.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail north zh.003,Copy,north,zh,往水岸,394.4,1098.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail north en.003,Copy,north,en,Waterfront,394.4,1098.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail exit zh.008,Copy,exit,zh,出站,405.6,1098.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail exit en.008,Copy,exit,en,Way out,405.6,1098.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail south zh.004,Copy,south,zh,往南湾,2405.6,509.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail south en.004,Copy,south,en,South Bay,2405.6,509.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail exit zh.009,Copy,exit,zh,出站,2394.4,509.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail exit en.009,Copy,exit,en,Way out,2394.4,509.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail north zh.004,Copy,north,zh,往水岸,2394.4,1098.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail north en.004,Copy,north,en,Waterfront,2394.4,1098.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail exit zh.010,Copy,exit,zh,出站,2405.6,1098.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail exit en.010,Copy,exit,en,Way out,2405.6,1098.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail south zh.005,Copy,south,zh,往南湾,4005.6,509.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail south en.005,Copy,south,en,South Bay,4005.6,509.0,-923.035,1.5707964,27.054,
+Park_14,P14 Rail exit zh.011,Copy,exit,zh,出站,3994.4,509.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail exit en.011,Copy,exit,en,Way out,3994.4,509.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail north zh.005,Copy,north,zh,往水岸,3994.4,1098.0,-897.484,-1.5707964,50.1,
+Park_14,P14 Rail north en.005,Copy,north,en,Waterfront,3994.4,1098.0,-923.035,-1.5707964,27.054,
+Park_14,P14 Rail exit zh.012,Copy,exit,zh,出站,4005.6,1098.0,-897.484,1.5707964,50.1,
+Park_14,P14 Rail exit en.012,Copy,exit,en,Way out,4005.6,1098.0,-923.035,1.5707964,27.054,
+Park_14,P14 Gardens lawn zh,Copy,lawn,zh,中央草坪,-986.0,1581.1,86.592,0.0,33.7,
+Park_14,P14 Gardens lawn en,Copy,lawn,en,Park Lawn,-986.0,1581.1,69.405,0.0,18.198,
+Park_14,P14 Gardens garden zh,Copy,garden,zh,林下花园,-3663.3,1670.3,86.592,0.0,33.7,
+Park_14,P14 Gardens garden en,Copy,garden,en,Grove,-3663.3,1670.3,69.405,0.0,18.198,
+Park_14,P14 Gardens rain zh,Copy,rain,zh,雨水花园,3390.9,-5009.0,86.592,0.0,33.7,
+Park_14,P14 Gardens rain en,Copy,rain,en,Rain garden,3390.9,-5009.0,69.405,0.0,18.198,
+Park_15,P15 Market via zh,Copy,via,zh,商场  ·  A 座,-1872.0,-10.7,-314.504,3.1415927,50.6,
+Park_15,P15 Market via en,Copy,via,en,Mall   Tower A,-1872.0,-10.7,-340.31,3.1415927,27.324,
+Park_15,P15 Market metro zh,Copy,metro,zh,地铁  6 号线,-1872.0,-224.0,-313.624,0.0,51.1,
+Park_15,P15 Market metro en,Copy,metro,en,Metro   Line 6,-1872.0,-224.0,-339.685,0.0,27.594,
+Park_15,P15 Market office zh,Copy,office,zh,A 座办公电梯,-1872.0,-502.9,-288.892,3.1415927,46.3,
+Park_15,P15 Market office en,Copy,office,en,Tower A   Office lifts,-1872.0,-502.9,-312.505,3.1415927,25.002,
+Park_15,P15 Market metro zh.001,Copy,metro,zh,地铁  6 号线,-1872.0,-519.0,-288.764,0.0,47.1,
+Park_15,P15 Market metro en.001,Copy,metro,en,Metro   Line 6,-1872.0,-519.0,-312.785,0.0,25.434,
+Park_15,P15 Market mall zh,Copy,mall,zh,商场内街,-1872.0,-2111.9,-288.892,3.1415927,46.3,
+Park_15,P15 Market mall en,Copy,mall,en,Shopping arcade,-1872.0,-2111.9,-312.505,3.1415927,25.002,
+Park_15,P15 Market metro zh.002,Copy,metro,zh,地铁  6 号线,-1872.0,-2128.0,-288.764,0.0,47.1,
+Park_15,P15 Market metro en.002,Copy,metro,en,Metro   Line 6,-1872.0,-2128.0,-312.785,0.0,25.434,
+Park_15,P15 Market car zh,Copy,car,zh,商场客梯,-359.0,-921.0,-288.892,3.1415927,46.3,
+Park_15,P15 Market car en,Copy,car,en,Mall lifts,-359.0,-921.0,-312.505,3.1415927,25.002,
+Park_15,P15 Market metro zh.003,Copy,metro,zh,地铁  6 号线,-359.0,-937.1,-288.764,0.0,47.1,
+Park_15,P15 Market metro en.003,Copy,metro,en,Metro   Line 6,-359.0,-937.1,-312.785,0.0,25.434,
+Park_15,P15 Market staff zh,Copy,staff,zh,后勤通道,-363.0,-3856.2,-288.892,3.1415927,46.3,
+Park_15,P15 Market staff en,Copy,staff,en,Service passage,-363.0,-3856.2,-312.505,3.1415927,25.002,
+Park_15,P15 Market metro zh.004,Copy,metro,zh,地铁  6 号线,-363.0,-3872.3,-288.764,0.0,47.1,
+Park_15,P15 Market metro en.004,Copy,metro,en,Metro   Line 6,-363.0,-3872.3,-312.785,0.0,25.434,
+Park_15,P15 Market b1 en,Copy,b1,en,B1,-1346.0,-2014.7,-342.6,0.0,42.2,
+Park_15,P15 Market office zh.001,Copy,office,zh,A 座办公电梯,-1346.0,-2016.4,-296.956,0.0,30.9,
+Park_15,P15 Market office en.001,Copy,office,en,Tower A   Office lifts,-1346.0,-2016.4,-312.715,0.0,16.686,
+Park_15,P15 Market b1 en.001,Copy,b1,en,B1,-1064.0,-2014.7,-342.6,0.0,42.2,
+Park_15,P15 Market b1 en.002,Copy,b1,en,B1,203.6,-2145.9,-342.6,0.0,42.2,
+Park_15,P15 Market car zh.001,Copy,car,zh,商场客梯,203.6,-2147.6,-296.956,0.0,30.9,
+Park_15,P15 Market car en.001,Copy,car,en,Mall lifts,203.6,-2147.6,-312.715,0.0,16.686,
+Park_15,P15 Market b1 en.003,Copy,b1,en,B1,485.6,-2145.9,-342.6,0.0,42.2,
+Park_15,P15 Market hydrant zh,Copy,hydrant,zh,消火栓,-1521.0,-1832.0,-461.944,-1.5707964,19.1,
+Park_15,P15 Market hydrant en,Copy,hydrant,en,Fire hydrant,-1521.0,-1832.0,-471.685,-1.5707964,10.314,
+Park_15,P15 Market escape zh,Copy,escape,zh,出口  ·  地面,-13.5,-570.0,247.264,-1.5707964,32.9,
+Park_15,P15 Market escape en,Copy,escape,en,Exit to street,-13.5,-570.0,230.485,-1.5707964,17.766,
+Park_15,P15 Market stairs zh,Copy,stairs,zh,安全楼梯,-13.5,-570.0,-364.736,-1.5707964,32.9,
+Park_15,P15 Market stairs en,Copy,stairs,en,Exit stairs,-13.5,-570.0,-381.515,-1.5707964,17.766,
+Park_15,P15 Market bread zh,Copy,bread,zh,麦穗烘焙,-2121.2,-954.0,-265.104,1.5707964,75.6,
+Park_15,P15 Market bread en,Copy,bread,en,Wheat Bakery,-2121.2,-954.0,-303.66,1.5707964,40.824,
+Park_15,P15 Market pickup zh,Copy,pickup,zh,外卖取餐,-2255.9,-1215.0,-536.164,1.5707964,24.6,
+Park_15,P15 Market pickup en,Copy,pickup,en,Pick-up,-2255.9,-1215.0,-548.71,1.5707964,13.284,
+Park_15,P15 Market bloom zh,Copy,bloom,zh,拾叶花房,-2121.2,-1753.0,-265.104,1.5707964,75.6,
+Park_15,P15 Market bloom en,Copy,bloom,en,Leaf Florist,-2121.2,-1753.0,-303.66,1.5707964,40.824,
+Park_15,P15 Market fix zh,Copy,fix,zh,修理铺,-2121.2,-2558.0,-265.104,1.5707964,75.6,
+Park_15,P15 Market fix en,Copy,fix,en,Repairs,-2121.2,-2558.0,-303.66,1.5707964,40.824,
+Park_15,P15 Market tea zh,Copy,tea,zh,山间茶铺,-2121.2,-3368.0,-265.104,1.5707964,75.6,
+Park_15,P15 Market tea en,Copy,tea,en,Hill Tea,-2121.2,-3368.0,-303.66,1.5707964,40.824,
+Park_15,P15 Market pickup zh.001,Copy,pickup,zh,外卖取餐,-2255.9,-3636.0,-536.164,1.5707964,24.6,
+Park_15,P15 Market pickup en.001,Copy,pickup,en,Pick-up,-2255.9,-3636.0,-548.71,1.5707964,13.284,
+Park_15,P15 Market staff zh.001,Copy,staff,zh,后勤通道,-742.4,-954.0,-339.872,1.5707964,25.8,
+Park_15,P15 Market staff en.001,Copy,staff,en,Service passage,-742.4,-954.0,-353.03,1.5707964,13.932,
+Park_15,P15 Market coffee zh,Copy,coffee,zh,巷口咖啡,-1623.8,-954.0,-265.104,-1.5707964,75.6,
+Park_15,P15 Market coffee en,Copy,coffee,en,Lane Coffee,-1623.8,-954.0,-303.66,-1.5707964,40.824,
+Park_15,P15 Market pickup zh.002,Copy,pickup,zh,外卖取餐,-1489.1,-693.0,-536.164,-1.5707964,24.6,
+Park_15,P15 Market pickup en.002,Copy,pickup,en,Pick-up,-1489.1,-693.0,-548.71,-1.5707964,13.284,
+Park_15,P15 Market staff zh.002,Copy,staff,zh,后勤通道,-742.4,-3064.0,-339.872,1.5707964,25.8,
+Park_15,P15 Market staff en.002,Copy,staff,en,Service passage,-742.4,-3064.0,-353.03,1.5707964,13.932,
+Park_15,P15 Market book zh,Copy,book,zh,纸间书屋,-1623.8,-3064.0,-265.104,-1.5707964,75.6,
+Park_15,P15 Market book en,Copy,book,en,Paper Books,-1623.8,-3064.0,-303.66,-1.5707964,40.824,
+Park_15,P15 Market staff zh.003,Copy,staff,zh,后勤通道,981.6,-1354.0,-339.872,1.5707964,25.8,
+Park_15,P15 Market staff en.003,Copy,staff,en,Service passage,981.6,-1354.0,-353.03,1.5707964,13.932,
+Park_15,P15 Market market zh,Copy,market,zh,每日便利,102.2,-1354.0,-265.104,-1.5707964,75.6,
+Park_15,P15 Market market en,Copy,market,en,Daily Mart,102.2,-1354.0,-303.66,-1.5707964,40.824,
+Park_15,P15 Market staff zh.004,Copy,staff,zh,后勤通道,981.6,-3202.0,-339.872,1.5707964,25.8,
+Park_15,P15 Market staff en.004,Copy,staff,en,Service passage,981.6,-3202.0,-353.03,1.5707964,13.932,
+Park_15,P15 Market food zh,Copy,food,zh,街角面馆,102.2,-3202.0,-265.104,-1.5707964,75.6,
+Park_15,P15 Market food en,Copy,food,en,Corner Noodles,102.2,-3202.0,-303.66,-1.5707964,40.824,
+Park_15,P15 Market pickup zh.003,Copy,pickup,zh,外卖取餐,236.9,-2813.0,-536.164,-1.5707964,24.6,
+Park_15,P15 Market pickup en.003,Copy,pickup,en,Pick-up,236.9,-2813.0,-548.71,-1.5707964,13.284,
+Park_15,P15 Market rider zh,Copy,rider,zh,骑手等候区,-2000.0,-5139.5,-312.624,3.1415927,43.6,
+Park_15,P15 Market rider en,Copy,rider,en,Courier lounge,-2000.0,-5139.5,-334.86,3.1415927,23.544,
+Park_15,P15 Market rider zh.001,Copy,rider,zh,骑手等候区,-700.0,-5139.5,-312.624,3.1415927,43.6,
+Park_15,P15 Market rider en.001,Copy,rider,en,Courier lounge,-700.0,-5139.5,-334.86,3.1415927,23.544,
+Park_15,P15 Market stairs zh.001,Copy,stairs,zh,安全楼梯,-1089.0,-4190.7,-318.112,3.1415927,36.8,
+Park_15,P15 Market stairs en.001,Copy,stairs,en,Exit stairs,-1089.0,-4190.7,-336.88,3.1415927,19.872,
+Park_15,P15 Market staff zh.005,Copy,staff,zh,后勤通道,139.0,-4190.7,-318.112,3.1415927,36.8,
+Park_15,P15 Market staff en.005,Copy,staff,en,Service passage,139.0,-4190.7,-336.88,3.1415927,19.872,
+Park_15,P15 Market hydrant zh.001,Copy,hydrant,zh,消火栓,-2513.7,-4319.3,-461.944,1.5707964,19.1,
+Park_15,P15 Market hydrant en.001,Copy,hydrant,en,Fire hydrant,-2513.7,-4319.3,-471.685,1.5707964,10.314,
+Park_15,P15 Market bread zh.001,Copy,bread,zh,麦穗烘焙,-2087.5,-643.2,-330.812,0.0,19.3,
+Park_15,P15 Market bread en.001,Copy,bread,en,Wheat Bakery,-2087.5,-643.2,-340.655,0.0,10.422,
+Park_15,P15 Market bread zh.002,Copy,bread,zh,麦穗烘焙,-2087.5,-627.6,-330.812,3.1415927,19.3,
+Park_15,P15 Market bread en.002,Copy,bread,en,Wheat Bakery,-2087.5,-627.6,-340.655,3.1415927,10.422,
+Park_15,P15 Market bread zh.003,Copy,bread,zh,麦穗烘焙,-2081.9,-1266.8,-519.468,0.0,15.2,
+Park_15,P15 Market bread en.003,Copy,bread,en,Wheat Bakery,-2081.9,-1266.8,-527.22,0.0,8.208,
+Park_15,P15 Market bread zh.004,Copy,bread,zh,麦穗烘焙,-2081.9,-1230.4,-519.468,3.1415927,15.2,
+Park_15,P15 Market bread en.004,Copy,bread,en,Wheat Bakery,-2081.9,-1230.4,-527.22,3.1415927,8.208,
+Park_15,P15 Market bloom zh.001,Copy,bloom,zh,拾叶花房,-2087.5,-1438.2,-330.812,0.0,19.3,
+Park_15,P15 Market bloom en.001,Copy,bloom,en,Leaf Florist,-2087.5,-1438.2,-340.655,0.0,10.422,
+Park_15,P15 Market bloom zh.002,Copy,bloom,zh,拾叶花房,-2087.5,-1422.6,-330.812,3.1415927,19.3,
+Park_15,P15 Market bloom en.002,Copy,bloom,en,Leaf Florist,-2087.5,-1422.6,-340.655,3.1415927,10.422,
+Park_15,P15 Market fix zh.001,Copy,fix,zh,修理铺,-2087.5,-2242.2,-330.812,0.0,19.3,
+Park_15,P15 Market fix en.001,Copy,fix,en,Repairs,-2087.5,-2242.2,-340.655,0.0,10.422,
+Park_15,P15 Market fix zh.002,Copy,fix,zh,修理铺,-2087.5,-2226.6,-330.812,3.1415927,19.3,
+Park_15,P15 Market fix en.002,Copy,fix,en,Repairs,-2087.5,-2226.6,-340.655,3.1415927,10.422,
+Park_15,P15 Market hydrant zh.002,Copy,hydrant,zh,消火栓,-2081.7,-2262.9,-461.944,1.5707964,19.1,
+Park_15,P15 Market hydrant en.002,Copy,hydrant,en,Fire hydrant,-2081.7,-2262.9,-471.685,1.5707964,10.314,
+Park_15,P15 Market tea zh.001,Copy,tea,zh,山间茶铺,-2087.5,-3050.2,-330.812,0.0,19.3,
+Park_15,P15 Market tea en.001,Copy,tea,en,Hill Tea,-2087.5,-3050.2,-340.655,0.0,10.422,
+Park_15,P15 Market tea zh.002,Copy,tea,zh,山间茶铺,-2087.5,-3034.6,-330.812,3.1415927,19.3,
+Park_15,P15 Market tea en.002,Copy,tea,en,Hill Tea,-2087.5,-3034.6,-340.655,3.1415927,10.422,
+Park_15,P15 Market tea zh.003,Copy,tea,zh,山间茶铺,-2081.9,-3687.8,-519.468,0.0,15.2,
+Park_15,P15 Market tea en.003,Copy,tea,en,Hill Tea,-2081.9,-3687.8,-527.22,0.0,8.208,
+Park_15,P15 Market tea zh.004,Copy,tea,zh,山间茶铺,-2081.9,-3651.4,-519.468,3.1415927,15.2,
+Park_15,P15 Market tea en.004,Copy,tea,en,Hill Tea,-2081.9,-3651.4,-527.22,3.1415927,8.208,
+Park_15,P15 Market coffee zh.001,Copy,coffee,zh,巷口咖啡,-1657.5,-643.2,-330.812,0.0,19.3,
+Park_15,P15 Market coffee en.001,Copy,coffee,en,Lane Coffee,-1657.5,-643.2,-340.655,0.0,10.422,
+Park_15,P15 Market coffee zh.002,Copy,coffee,zh,巷口咖啡,-1657.5,-627.6,-330.812,3.1415927,19.3,
+Park_15,P15 Market coffee en.002,Copy,coffee,en,Lane Coffee,-1657.5,-627.6,-340.655,3.1415927,10.422,
+Park_15,P15 Market coffee zh.003,Copy,coffee,zh,巷口咖啡,-1663.1,-1266.8,-519.468,0.0,15.2,
+Park_15,P15 Market coffee en.003,Copy,coffee,en,Lane Coffee,-1663.1,-1266.8,-527.22,0.0,8.208,
+Park_15,P15 Market coffee zh.004,Copy,coffee,zh,巷口咖啡,-1663.1,-1230.4,-519.468,3.1415927,15.2,
+Park_15,P15 Market coffee en.004,Copy,coffee,en,Lane Coffee,-1663.1,-1230.4,-527.22,3.1415927,8.208,
+Park_15,P15 Market book zh.001,Copy,book,zh,纸间书屋,-1657.5,-2605.2,-330.812,0.0,19.3,
+Park_15,P15 Market book en.001,Copy,book,en,Paper Books,-1657.5,-2605.2,-340.655,0.0,10.422,
+Park_15,P15 Market book zh.002,Copy,book,zh,纸间书屋,-1657.5,-2589.6,-330.812,3.1415927,19.3,
+Park_15,P15 Market book en.002,Copy,book,en,Paper Books,-1657.5,-2589.6,-340.655,3.1415927,10.422,
+Park_15,P15 Market book zh.003,Copy,book,zh,纸间书屋,-1663.1,-3524.8,-519.468,0.0,15.2,
+Park_15,P15 Market book en.003,Copy,book,en,Paper Books,-1663.1,-3524.8,-527.22,0.0,8.208,
+Park_15,P15 Market book zh.004,Copy,book,zh,纸间书屋,-1663.1,-3488.4,-519.468,3.1415927,15.2,
+Park_15,P15 Market book en.004,Copy,book,en,Paper Books,-1663.1,-3488.4,-527.22,3.1415927,8.208,
+Park_15,P15 Market market zh.001,Copy,market,zh,每日便利,68.5,-1012.2,-330.812,0.0,19.3,
+Park_15,P15 Market market en.001,Copy,market,en,Daily Mart,68.5,-1012.2,-340.655,0.0,10.422,
+Park_15,P15 Market market zh.002,Copy,market,zh,每日便利,68.5,-996.6,-330.812,3.1415927,19.3,
+Park_15,P15 Market market en.002,Copy,market,en,Daily Mart,68.5,-996.6,-340.655,3.1415927,10.422,
+Park_15,P15 Market food zh.001,Copy,food,zh,街角面馆,68.5,-2763.2,-330.812,0.0,19.3,
+Park_15,P15 Market food en.001,Copy,food,en,Corner Noodles,68.5,-2763.2,-340.655,0.0,10.422,
+Park_15,P15 Market food zh.002,Copy,food,zh,街角面馆,68.5,-2747.6,-330.812,3.1415927,19.3,
+Park_15,P15 Market food en.002,Copy,food,en,Corner Noodles,68.5,-2747.6,-340.655,3.1415927,10.422,
+Park_15,P15 Market food zh.003,Copy,food,zh,街角面馆,62.9,-3642.8,-519.468,0.0,15.2,
+Park_15,P15 Market food en.003,Copy,food,en,Corner Noodles,62.9,-3642.8,-527.22,0.0,8.208,
+Park_15,P15 Market food zh.004,Copy,food,zh,街角面馆,62.9,-3606.4,-519.468,3.1415927,15.2,
+Park_15,P15 Market food en.004,Copy,food,en,Corner Noodles,62.9,-3606.4,-527.22,3.1415927,8.208,
+Park_15,P15 Motor parkOut zh,Copy,parkOut,zh,车辆出口,-4211.3,-5383.3,329.672,0.0,46.7,
+Park_15,P15 Motor parkOut en,Copy,parkOut,en,Exit,-4211.3,-5383.3,305.855,0.0,25.218,
+Park_15,P15 Motor up zh,Copy,up,zh,出口,-4211.3,-5366.0,328.568,3.1415927,39.8,
+Park_15,P15 Motor up en,Copy,up,en,Way out,-4211.3,-5366.0,308.27,3.1415927,21.492,
+Park_15,P15 Motor height zh,Copy,height,zh,限高 2.2 米,-4211.3,-5396.8,253.54,0.0,19.0,
+Park_15,P15 Motor height en,Copy,height,en,Clearance  2.2 m,-4211.3,-5396.8,243.85,0.0,10.26,
+Park_15,P15 Motor parkIn zh,Copy,parkIn,zh,车辆入口,-3867.6,-5383.3,329.672,0.0,46.7,
+Park_15,P15 Motor parkIn en,Copy,parkIn,en,Entry,-3867.6,-5383.3,305.855,0.0,25.218,
+Park_15,P15 Motor lower zh,Copy,lower,zh,下层停车场,-3867.6,-5366.0,328.568,3.1415927,39.8,
+Park_15,P15 Motor lower en,Copy,lower,en,Lower parking,-3867.6,-5366.0,308.27,3.1415927,21.492,
+Park_15,P15 Motor height zh.001,Copy,height,zh,限高 2.2 米,-3867.6,-5396.8,253.54,0.0,19.0,
+Park_15,P15 Motor height en.001,Copy,height,en,Clearance  2.2 m,-3867.6,-5396.8,243.85,0.0,10.26,
+Park_15,P15 Motor b2 en,Copy,b2,en,B2,-3818.2,-1480.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.001,Copy,b2,en,B2,-3758.0,-1480.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.002,Copy,b2,en,B2,-3818.2,-2336.9,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.003,Copy,b2,en,B2,-3758.0,-2336.9,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.004,Copy,b2,en,B2,-3818.2,-3154.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.005,Copy,b2,en,B2,-3758.0,-3154.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.006,Copy,b2,en,B2,-3818.2,-3971.4,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.007,Copy,b2,en,B2,-3758.0,-3971.4,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.008,Copy,b2,en,B2,-3818.2,-4813.5,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.009,Copy,b2,en,B2,-3758.0,-4813.5,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.010,Copy,b2,en,B2,-2618.9,-1480.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.011,Copy,b2,en,B2,-2558.7,-1480.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.012,Copy,b2,en,B2,-1922.4,-1480.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.013,Copy,b2,en,B2,-1862.2,-1480.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.014,Copy,b2,en,B2,-1922.4,-2336.9,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.015,Copy,b2,en,B2,-1862.2,-2336.9,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.016,Copy,b2,en,B2,-1922.4,-3154.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.017,Copy,b2,en,B2,-1862.2,-3154.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.018,Copy,b2,en,B2,-1922.4,-3971.4,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.019,Copy,b2,en,B2,-1862.2,-3971.4,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.020,Copy,b2,en,B2,-1922.4,-4813.5,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.021,Copy,b2,en,B2,-1862.2,-4813.5,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.022,Copy,b2,en,B2,-783.4,-1480.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.023,Copy,b2,en,B2,-723.2,-1480.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.024,Copy,b2,en,B2,-783.4,-2336.9,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.025,Copy,b2,en,B2,-723.2,-2336.9,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.026,Copy,b2,en,B2,-783.4,-3154.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.027,Copy,b2,en,B2,-723.2,-3154.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.028,Copy,b2,en,B2,-783.4,-3971.4,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.029,Copy,b2,en,B2,-723.2,-3971.4,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.030,Copy,b2,en,B2,-783.4,-4813.5,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.031,Copy,b2,en,B2,-723.2,-4813.5,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.032,Copy,b2,en,B2,323.9,-1480.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.033,Copy,b2,en,B2,384.1,-1480.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.034,Copy,b2,en,B2,323.9,-2336.9,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.035,Copy,b2,en,B2,384.1,-2336.9,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.036,Copy,b2,en,B2,323.9,-3154.1,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.037,Copy,b2,en,B2,384.1,-3154.1,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.038,Copy,b2,en,B2,323.9,-3971.4,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.039,Copy,b2,en,B2,384.1,-3971.4,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.040,Copy,b2,en,B2,323.9,-4813.5,-811.1,-1.5707964,60.4,
+Park_15,P15 Motor b2 en.041,Copy,b2,en,B2,384.1,-4813.5,-811.1,1.5707964,60.4,
+Park_15,P15 Motor b2 en.042,Copy,b2,en,B2,-1346.0,-2014.7,-702.6,0.0,42.2,
+Park_15,P15 Motor office zh,Copy,office,zh,A 座办公电梯,-1346.0,-2016.4,-656.956,0.0,30.9,
+Park_15,P15 Motor office en,Copy,office,en,Tower A   Office lifts,-1346.0,-2016.4,-672.715,0.0,16.686,
+Park_15,P15 Motor b2 en.043,Copy,b2,en,B2,-1064.0,-2014.7,-702.6,0.0,42.2,
+Park_15,P15 Motor office zh.001,Copy,office,zh,A 座办公电梯,-1203.8,-2241.5,-677.076,0.0,36.4,
+Park_15,P15 Motor office en.001,Copy,office,en,Tower A   Office lifts,-1203.8,-2241.5,-695.64,0.0,19.656,
+Park_15,P15 Motor hydrant zh,Copy,hydrant,zh,消火栓,-1589.3,-2036.3,-821.944,-1.5707964,19.1,
+Park_15,P15 Motor hydrant en,Copy,hydrant,en,Fire hydrant,-1589.3,-2036.3,-831.685,-1.5707964,10.314,
+Park_15,P15 Motor lower zh.001,Copy,lower,zh,下层停车场,-439.3,-1404.1,-706.0,0.0,32.5,
+Park_15,P15 Motor lower en.001,Copy,lower,en,Lower parking,-439.3,-1404.1,-722.575,0.0,17.55,
+Park_15,P15 Motor lower zh.002,Copy,lower,zh,下层停车场,-439.3,-2924.1,-706.0,0.0,32.5,
+Park_15,P15 Motor lower en.002,Copy,lower,en,Lower parking,-439.3,-2924.1,-722.575,0.0,17.55,
+Park_15,P15 Motor lower zh.003,Copy,lower,zh,下层停车场,-439.3,-4530.5,-706.0,0.0,32.5,
+Park_15,P15 Motor lower en.003,Copy,lower,en,Lower parking,-439.3,-4530.5,-722.575,0.0,17.55,
+Park_15,P15 Motor charge zh,Copy,charge,zh,充电车位,234.0,-1871.1,-709.672,-1.5707964,33.3,
+Park_15,P15 Motor charge en,Copy,charge,en,EV charging,234.0,-1871.1,-726.655,-1.5707964,17.982,
+Park_15,P15 Motor b3 en,Copy,b3,en,B3,-3818.2,-1480.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.001,Copy,b3,en,B3,-3758.0,-1480.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.002,Copy,b3,en,B3,-3818.2,-2336.9,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.003,Copy,b3,en,B3,-3758.0,-2336.9,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.004,Copy,b3,en,B3,-3818.2,-3154.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.005,Copy,b3,en,B3,-3758.0,-3154.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.006,Copy,b3,en,B3,-3818.2,-3971.4,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.007,Copy,b3,en,B3,-3758.0,-3971.4,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.008,Copy,b3,en,B3,-3818.2,-4813.5,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.009,Copy,b3,en,B3,-3758.0,-4813.5,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.010,Copy,b3,en,B3,-2618.9,-1480.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.011,Copy,b3,en,B3,-2558.7,-1480.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.012,Copy,b3,en,B3,-2618.9,-2336.9,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.013,Copy,b3,en,B3,-2558.7,-2336.9,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.014,Copy,b3,en,B3,-2618.9,-3154.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.015,Copy,b3,en,B3,-2558.7,-3154.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.016,Copy,b3,en,B3,-2618.9,-3971.4,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.017,Copy,b3,en,B3,-2558.7,-3971.4,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.018,Copy,b3,en,B3,-2618.9,-4813.5,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.019,Copy,b3,en,B3,-2558.7,-4813.5,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.020,Copy,b3,en,B3,-1922.4,-1480.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.021,Copy,b3,en,B3,-1862.2,-1480.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.022,Copy,b3,en,B3,-1922.4,-2336.9,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.023,Copy,b3,en,B3,-1862.2,-2336.9,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.024,Copy,b3,en,B3,-1922.4,-3154.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.025,Copy,b3,en,B3,-1862.2,-3154.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.026,Copy,b3,en,B3,-1922.4,-3971.4,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.027,Copy,b3,en,B3,-1862.2,-3971.4,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.028,Copy,b3,en,B3,-1922.4,-4813.5,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.029,Copy,b3,en,B3,-1862.2,-4813.5,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.030,Copy,b3,en,B3,-783.4,-1480.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.031,Copy,b3,en,B3,-723.2,-1480.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.032,Copy,b3,en,B3,-783.4,-2336.9,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.033,Copy,b3,en,B3,-723.2,-2336.9,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.034,Copy,b3,en,B3,-783.4,-3154.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.035,Copy,b3,en,B3,-723.2,-3154.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.036,Copy,b3,en,B3,-783.4,-3971.4,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.037,Copy,b3,en,B3,-723.2,-3971.4,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.038,Copy,b3,en,B3,-783.4,-4813.5,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.039,Copy,b3,en,B3,-723.2,-4813.5,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.040,Copy,b3,en,B3,323.9,-1480.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.041,Copy,b3,en,B3,384.1,-1480.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.042,Copy,b3,en,B3,323.9,-2336.9,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.043,Copy,b3,en,B3,384.1,-2336.9,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.044,Copy,b3,en,B3,323.9,-3154.1,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.045,Copy,b3,en,B3,384.1,-3154.1,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.046,Copy,b3,en,B3,323.9,-3971.4,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.047,Copy,b3,en,B3,384.1,-3971.4,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.048,Copy,b3,en,B3,323.9,-4813.5,-1171.1,-1.5707964,60.4,
+Park_15,P15 Motor b3 en.049,Copy,b3,en,B3,384.1,-4813.5,-1171.1,1.5707964,60.4,
+Park_15,P15 Motor b3 en.050,Copy,b3,en,B3,-1346.0,-2014.7,-1062.6,0.0,42.2,
+Park_15,P15 Motor office zh.002,Copy,office,zh,A 座办公电梯,-1346.0,-2016.4,-1016.956,0.0,30.9,
+Park_15,P15 Motor office en.002,Copy,office,en,Tower A   Office lifts,-1346.0,-2016.4,-1032.715,0.0,16.686,
+Park_15,P15 Motor b3 en.051,Copy,b3,en,B3,-1064.0,-2014.7,-1062.6,0.0,42.2,
+Park_15,P15 Motor office zh.003,Copy,office,zh,A 座办公电梯,-1203.8,-2241.5,-1037.076,0.0,36.4,
+Park_15,P15 Motor office en.003,Copy,office,en,Tower A   Office lifts,-1203.8,-2241.5,-1055.64,0.0,19.656,
+Park_15,P15 Motor hydrant zh.001,Copy,hydrant,zh,消火栓,-1589.3,-2036.3,-1181.944,-1.5707964,19.1,
+Park_15,P15 Motor hydrant en.001,Copy,hydrant,en,Fire hydrant,-1589.3,-2036.3,-1191.685,-1.5707964,10.314,
+Park_15,P15 Motor up zh.001,Copy,up,zh,出口,-439.3,-1404.1,-1066.0,0.0,32.5,
+Park_15,P15 Motor up en.001,Copy,up,en,Way out,-439.3,-1404.1,-1082.575,0.0,17.55,
+Park_15,P15 Motor up zh.002,Copy,up,zh,出口,-439.3,-2924.1,-1066.0,0.0,32.5,
+Park_15,P15 Motor up en.002,Copy,up,en,Way out,-439.3,-2924.1,-1082.575,0.0,17.55,
+Park_15,P15 Motor up zh.003,Copy,up,zh,出口,-439.3,-4530.5,-1066.0,0.0,32.5,
+Park_15,P15 Motor up en.003,Copy,up,en,Way out,-439.3,-4530.5,-1082.575,0.0,17.55,
+Park_15,P15 Motor charge zh.001,Copy,charge,zh,充电车位,234.0,-1871.1,-1069.672,-1.5707964,33.3,
+Park_15,P15 Motor charge en.001,Copy,charge,en,EV charging,234.0,-1871.1,-1086.655,-1.5707964,17.982,
+Park_15,P15 Motor stairs zh,Copy,stairs,zh,安全楼梯,-1286.5,-4485.0,-364.736,1.5707964,32.9,
+Park_15,P15 Motor stairs en,Copy,stairs,en,Exit stairs,-1286.5,-4485.0,-381.515,1.5707964,17.766,
+Park_15,P15 Motor stairs zh.001,Copy,stairs,zh,安全楼梯,-1286.5,-4485.0,-724.736,1.5707964,32.9,
+Park_15,P15 Motor stairs en.001,Copy,stairs,en,Exit stairs,-1286.5,-4485.0,-741.515,1.5707964,17.766,
+Park_15,P15 Motor stairs zh.002,Copy,stairs,zh,安全楼梯,-1286.5,-4485.0,-1084.736,1.5707964,32.9,
+Park_15,P15 Motor stairs en.002,Copy,stairs,en,Exit stairs,-1286.5,-4485.0,-1101.515,1.5707964,17.766,
+Park_15,P15 Sky office6 en,Copy,office6,en,6F,-1346.0,-2014.7,2789.4,0.0,42.2,
+Park_15,P15 Sky office zh,Copy,office,zh,A 座办公电梯,-1346.0,-2016.4,2835.044,0.0,30.9,
+Park_15,P15 Sky office en,Copy,office,en,Tower A   Office lifts,-1346.0,-2016.4,2819.285,0.0,16.686,
+Park_15,P15 Sky office6 en.001,Copy,office6,en,6F,-1064.0,-2014.7,2789.4,0.0,42.2,
+Park_15,P15 Sky sky zh,Copy,sky,zh,空中花园,-1792.4,-1577.4,2782.812,0.0,40.7,
+Park_15,P15 Sky sky en,Copy,sky,en,Sky terrace,-1792.4,-1577.4,2762.055,0.0,21.978,
+Park_15,P15 Sky hydrant zh,Copy,hydrant,zh,消火栓,-1520.6,-1913.7,2670.056,-1.5707964,19.1,
+Park_15,P15 Sky hydrant en,Copy,hydrant,en,Fire hydrant,-1520.6,-1913.7,2660.315,-1.5707964,10.314,
+Park_15,P15 Sky sky zh.001,Copy,sky,zh,空中花园,-1801.1,-1204.3,2804.06,0.0,41.0,
+Park_15,P15 Sky sky en.001,Copy,sky,en,Sky terrace,-1801.1,-1204.3,2783.15,0.0,22.14,
+Park_15,P15 Sky sky zh.002,Copy,sky,zh,空中花园,-620.5,-1204.3,2804.06,0.0,41.0,
+Park_15,P15 Sky sky en.002,Copy,sky,en,Sky terrace,-620.5,-1204.3,2783.15,0.0,22.14,
+Park_15,P15 Sky roof en,Copy,roof,en,RF,-1346.0,-2014.7,7515.4,0.0,42.2,
+Park_15,P15 Sky plant zh,Copy,plant,zh,屋顶设备区,-1346.0,-2016.4,7561.044,0.0,30.9,
+Park_15,P15 Sky plant en,Copy,plant,en,Roof plant,-1346.0,-2016.4,7545.285,0.0,16.686,
+Park_15,P15 Sky plant zh.001,Copy,plant,zh,屋顶设备区,-1346.0,-2926.8,7551.312,0.0,38.2,
+Park_15,P15 Sky plant en.001,Copy,plant,en,Roof plant,-1346.0,-2926.8,7531.83,0.0,20.628,
+Park_15,P15 Sky permit zh,Copy,permit,zh,检修通道,-1346.0,-2876.5,7540.86,3.1415927,31.0,
+Park_15,P15 Sky permit en,Copy,permit,en,Maintenance,-1346.0,-2876.5,7525.05,3.1415927,16.74,
+Park_15,P14 Rail full zh,Rail,full,zh,云庭园站,-1093.7,390.0,334.8,-1.5707964,65.0,
+Park_15,P14 Rail full en,Rail,full,en,Yunting Park Station,-1093.7,390.0,301.65,-1.5707964,35.1,
+Park_15,P14 Rail six en,Rail,six,en,6,-1095.1,587.2,322.0,-1.5707964,112.0,
+Park_15,P14 Rail A en,Rail,A,en,A,-1095.1,192.8,322.0,-1.5707964,112.0,
+Park_15,P14 Rail A en.001,Rail,A,en,A,-1077.5,105.4,257.5,-1.5707964,86.5,
+Park_15,P14 Rail A en.002,Rail,A,en,A,-1048.5,105.4,257.5,1.5707964,86.5,
+Park_15,P14 Rail full zh.001,Rail,full,zh,云庭园站,2773.7,1110.0,334.8,1.5707964,65.0,
+Park_15,P14 Rail full en.001,Rail,full,en,Yunting Park Station,2773.7,1110.0,301.65,1.5707964,35.1,
+Park_15,P14 Rail six en.001,Rail,six,en,6,2775.1,912.8,322.0,1.5707964,112.0,
+Park_15,P14 Rail B en,Rail,B,en,B,2775.1,1307.2,322.0,1.5707964,112.0,
+Park_15,P14 Rail B en.001,Rail,B,en,B,2728.5,1394.6,257.5,-1.5707964,86.5,
+Park_15,P14 Rail B en.002,Rail,B,en,B,2757.5,1394.6,257.5,1.5707964,86.5,
+Park_15,P14 Rail full zh.002,Rail,full,zh,云庭园站,-5873.7,390.0,334.8,-1.5707964,65.0,
+Park_15,P14 Rail full en.002,Rail,full,en,Yunting Park Station,-5873.7,390.0,301.65,-1.5707964,35.1,
+Park_15,P14 Rail six en.002,Rail,six,en,6,-5875.1,587.2,322.0,-1.5707964,112.0,
+Park_15,P14 Rail C en,Rail,C,en,C,-5875.1,192.8,322.0,-1.5707964,112.0,
+Park_15,P14 Rail C en.001,Rail,C,en,C,-5857.5,105.4,257.5,-1.5707964,86.5,
+Park_15,P14 Rail C en.002,Rail,C,en,C,-5828.5,105.4,257.5,1.5707964,86.5,
+Park_15,P14 Rail park zh,Rail,park,zh,云庭园,-5739.0,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en,Rail,park,en,Yunting Park,-5739.0,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.001,Rail,park,zh,云庭园,-4889.9,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.001,Rail,park,en,Yunting Park,-4889.9,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.002,Rail,park,zh,云庭园,-4040.8,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.002,Rail,park,en,Yunting Park,-4040.8,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.003,Rail,park,zh,云庭园,-3191.7,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.003,Rail,park,en,Yunting Park,-3191.7,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.004,Rail,park,zh,云庭园,-2342.6,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.004,Rail,park,en,Yunting Park,-2342.6,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.005,Rail,park,zh,云庭园,-1493.5,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.005,Rail,park,en,Yunting Park,-1493.5,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.006,Rail,park,zh,云庭园,-644.4,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.006,Rail,park,en,Yunting Park,-644.4,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.007,Rail,park,zh,云庭园,204.7,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.007,Rail,park,en,Yunting Park,204.7,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.008,Rail,park,zh,云庭园,1053.8,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.008,Rail,park,en,Yunting Park,1053.8,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.009,Rail,park,zh,云庭园,1902.9,-19.2,-389.728,3.1415927,44.2,按前缀消歧
+Park_15,P14 Rail park en.009,Rail,park,en,Yunting Park,1902.9,-19.2,-412.27,3.1415927,23.868,按前缀消歧
+Park_15,P14 Rail park zh.010,Rail,park,zh,云庭园,-5739.0,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.010,Rail,park,en,Yunting Park,-5739.0,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.011,Rail,park,zh,云庭园,-4889.9,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.011,Rail,park,en,Yunting Park,-4889.9,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.012,Rail,park,zh,云庭园,-4040.8,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.012,Rail,park,en,Yunting Park,-4040.8,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.013,Rail,park,zh,云庭园,-3191.7,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.013,Rail,park,en,Yunting Park,-3191.7,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.014,Rail,park,zh,云庭园,-2342.6,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.014,Rail,park,en,Yunting Park,-2342.6,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.015,Rail,park,zh,云庭园,-1493.5,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.015,Rail,park,en,Yunting Park,-1493.5,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.016,Rail,park,zh,云庭园,-644.4,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.016,Rail,park,en,Yunting Park,-644.4,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.017,Rail,park,zh,云庭园,204.7,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.017,Rail,park,en,Yunting Park,204.7,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.018,Rail,park,zh,云庭园,1053.8,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.018,Rail,park,en,Yunting Park,1053.8,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail park zh.019,Rail,park,zh,云庭园,1902.9,1509.2,-389.728,0.0,44.2,按前缀消歧
+Park_15,P14 Rail park en.019,Rail,park,en,Yunting Park,1902.9,1509.2,-412.27,0.0,23.868,按前缀消歧
+Park_15,P14 Rail tix zh,Rail,tix,zh,自助售票,-3106.0,106.7,-340.2,3.1415927,55.0,
+Park_15,P14 Rail tix en,Rail,tix,en,Tickets,-3106.0,106.7,-368.25,3.1415927,29.7,
+Park_15,P14 Rail counter zh,Rail,counter,zh,服务中心,-3671.0,332.1,-328.14,0.0,43.5,
+Park_15,P14 Rail counter en,Rail,counter,en,Information,-3671.0,332.1,-350.325,0.0,23.49,
+Park_15,P14 Rail counter zh.001,Rail,counter,zh,服务中心,781.0,332.1,-328.14,0.0,43.5,
+Park_15,P14 Rail counter en.001,Rail,counter,en,Information,781.0,332.1,-350.325,0.0,23.49,
+Park_15,P14 Rail via zh,Rail,via,zh,站台　6 号线,-1848.0,528.4,-290.992,0.0,71.3,按前缀消歧
+Park_15,P14 Rail via en,Rail,via,en,Platforms   Line 6,-1848.0,528.4,-327.355,0.0,38.502,按前缀消歧
+Park_15,P14 Rail exit zh,Rail,exit,zh,出站,-1848.0,539.6,-292.384,3.1415927,62.6,按前缀消歧
+Park_15,P14 Rail exit en,Rail,exit,en,Way out,-1848.0,539.6,-324.31,3.1415927,33.804,按前缀消歧
+Park_15,P14 Rail Cguide zh,Rail,Cguide,zh,C 出口　西街,-4142.4,367.2,-321.152,1.5707964,45.3,
+Park_15,P14 Rail Cguide en,Rail,Cguide,en,Exit C   West Street,-4142.4,367.2,-344.255,1.5707964,24.462,
+Park_15,P14 Rail Aguide zh,Rail,Aguide,zh,A 出口　商场,595.4,367.2,-321.152,-1.5707964,45.3,
+Park_15,P14 Rail Aguide en,Rail,Aguide,en,Exit A   Mall,595.4,367.2,-344.255,-1.5707964,24.462,
+Park_15,P14 Rail Bguide zh,Rail,Bguide,zh,B 出口　东广场,1087.4,1096.2,-321.152,-1.5707964,45.3,
+Park_15,P14 Rail Bguide en,Rail,Bguide,en,Exit B   East Plaza,1087.4,1096.2,-344.255,-1.5707964,24.462,
+Park_15,P14 Rail via zh.001,Rail,via,zh,站台　6 号线,-2205.4,869.3,-292.788,1.5707964,53.2,按前缀消歧
+Park_15,P14 Rail via en.001,Rail,via,en,Platforms   Line 6,-2205.4,869.3,-319.92,1.5707964,28.728,按前缀消歧
+Park_15,P14 Rail via zh.002,Rail,via,zh,站台　6 号线,-1393.6,869.3,-292.788,-1.5707964,53.2,按前缀消歧
+Park_15,P14 Rail via en.002,Rail,via,en,Platforms   Line 6,-1393.6,869.3,-319.92,-1.5707964,28.728,按前缀消歧
+Park_15,P14 Rail cross zh,Rail,cross,zh,公共通道,-2694.4,118.1,-308.176,1.5707964,36.4,
+Park_15,P14 Rail cross en,Rail,cross,en,Public passage,-2694.4,118.1,-326.74,1.5707964,19.656,
+Park_15,P14 Rail cross zh.001,Rail,cross,zh,公共通道,-994.4,118.1,-308.176,1.5707964,36.4,
+Park_15,P14 Rail cross en.001,Rail,cross,en,Public passage,-994.4,118.1,-326.74,1.5707964,19.656,
+Park_15,P14 Rail park zh.020,Rail,park,zh,云庭园,-7350.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.020,Rail,park,en,Yunting Park,-7350.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh,Rail,track,zh,请勿倚靠,-7307.9,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en,Rail,track,en,Keep clear,-7307.9,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh,Rail,west,zh,槐荫路,-6708.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en,Rail,west,en,Huaiyin Road,-6708.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.021,Rail,park,zh,云庭园,-6850.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.021,Rail,park,en,Yunting Park,-6850.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh,Rail,next,zh,东桥,-6992.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en,Rail,next,en,East Bridge,-6992.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.022,Rail,park,zh,云庭园,-6350.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.022,Rail,park,en,Yunting Park,-6350.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.001,Rail,track,zh,请勿倚靠,-6307.9,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.001,Rail,track,en,Keep clear,-6307.9,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.001,Rail,west,zh,槐荫路,-5708.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.001,Rail,west,en,Huaiyin Road,-5708.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.023,Rail,park,zh,云庭园,-5850.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.023,Rail,park,en,Yunting Park,-5850.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.001,Rail,next,zh,东桥,-5992.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.001,Rail,next,en,East Bridge,-5992.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.024,Rail,park,zh,云庭园,-5350.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.024,Rail,park,en,Yunting Park,-5350.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.002,Rail,track,zh,请勿倚靠,-5307.9,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.002,Rail,track,en,Keep clear,-5307.9,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.002,Rail,west,zh,槐荫路,-4708.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.002,Rail,west,en,Huaiyin Road,-4708.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.025,Rail,park,zh,云庭园,-4850.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.025,Rail,park,en,Yunting Park,-4850.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.002,Rail,next,zh,东桥,-4992.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.002,Rail,next,en,East Bridge,-4992.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.026,Rail,park,zh,云庭园,-4350.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.026,Rail,park,en,Yunting Park,-4350.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.003,Rail,track,zh,请勿倚靠,-4307.9,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.003,Rail,track,en,Keep clear,-4307.9,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.003,Rail,west,zh,槐荫路,-3708.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.003,Rail,west,en,Huaiyin Road,-3708.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.027,Rail,park,zh,云庭园,-3850.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.027,Rail,park,en,Yunting Park,-3850.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.003,Rail,next,zh,东桥,-3992.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.003,Rail,next,en,East Bridge,-3992.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.028,Rail,park,zh,云庭园,-3350.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.028,Rail,park,en,Yunting Park,-3350.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.004,Rail,track,zh,请勿倚靠,-3307.9,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.004,Rail,track,en,Keep clear,-3307.9,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.004,Rail,west,zh,槐荫路,-2708.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.004,Rail,west,en,Huaiyin Road,-2708.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.029,Rail,park,zh,云庭园,-2850.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.029,Rail,park,en,Yunting Park,-2850.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.004,Rail,next,zh,东桥,-2992.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.004,Rail,next,en,East Bridge,-2992.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.030,Rail,park,zh,云庭园,-2350.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.030,Rail,park,en,Yunting Park,-2350.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.005,Rail,track,zh,请勿倚靠,-2307.9,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.005,Rail,track,en,Keep clear,-2307.9,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.005,Rail,west,zh,槐荫路,-1708.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.005,Rail,west,en,Huaiyin Road,-1708.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.031,Rail,park,zh,云庭园,-1850.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.031,Rail,park,en,Yunting Park,-1850.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.005,Rail,next,zh,东桥,-1992.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.005,Rail,next,en,East Bridge,-1992.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.032,Rail,park,zh,云庭园,-1350.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.032,Rail,park,en,Yunting Park,-1350.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.006,Rail,track,zh,请勿倚靠,-1307.9,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.006,Rail,track,en,Keep clear,-1307.9,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.006,Rail,west,zh,槐荫路,-708.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.006,Rail,west,en,Huaiyin Road,-708.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.033,Rail,park,zh,云庭园,-850.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.033,Rail,park,en,Yunting Park,-850.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.006,Rail,next,zh,东桥,-992.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.006,Rail,next,en,East Bridge,-992.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.034,Rail,park,zh,云庭园,-350.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.034,Rail,park,en,Yunting Park,-350.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.007,Rail,track,zh,请勿倚靠,-307.9,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.007,Rail,track,en,Keep clear,-307.9,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.007,Rail,west,zh,槐荫路,292.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.007,Rail,west,en,Huaiyin Road,292.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.035,Rail,park,zh,云庭园,150.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.035,Rail,park,en,Yunting Park,150.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.007,Rail,next,zh,东桥,8.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.007,Rail,next,en,East Bridge,8.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.036,Rail,park,zh,云庭园,650.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.036,Rail,park,en,Yunting Park,650.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.008,Rail,track,zh,请勿倚靠,692.1,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.008,Rail,track,en,Keep clear,692.1,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.008,Rail,west,zh,槐荫路,1292.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.008,Rail,west,en,Huaiyin Road,1292.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.037,Rail,park,zh,云庭园,1150.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.037,Rail,park,en,Yunting Park,1150.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.008,Rail,next,zh,东桥,1008.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.008,Rail,next,en,East Bridge,1008.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.038,Rail,park,zh,云庭园,1650.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.038,Rail,park,en,Yunting Park,1650.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.009,Rail,track,zh,请勿倚靠,1692.1,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.009,Rail,track,en,Keep clear,1692.1,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.009,Rail,west,zh,槐荫路,2292.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.009,Rail,west,en,Huaiyin Road,2292.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.039,Rail,park,zh,云庭园,2150.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.039,Rail,park,en,Yunting Park,2150.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.009,Rail,next,zh,东桥,2008.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.009,Rail,next,en,East Bridge,2008.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.040,Rail,park,zh,云庭园,2650.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.040,Rail,park,en,Yunting Park,2650.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.010,Rail,track,zh,请勿倚靠,2692.1,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.010,Rail,track,en,Keep clear,2692.1,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.010,Rail,west,zh,槐荫路,3292.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.010,Rail,west,en,Huaiyin Road,3292.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.041,Rail,park,zh,云庭园,3150.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.041,Rail,park,en,Yunting Park,3150.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.010,Rail,next,zh,东桥,3008.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.010,Rail,next,en,East Bridge,3008.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.042,Rail,park,zh,云庭园,3650.0,301.4,-857.5,3.1415927,85.0,按前缀消歧
+Park_15,P14 Rail park en.042,Rail,park,en,Yunting Park,3650.0,301.4,-900.85,3.1415927,45.9,按前缀消歧
+Park_15,P14 Rail track zh.011,Rail,track,zh,请勿倚靠,3692.1,291.1,-1089.592,3.1415927,13.8,
+Park_15,P14 Rail track en.011,Rail,track,en,Keep clear,3692.1,291.1,-1096.63,3.1415927,7.452,
+Park_15,P14 Rail west zh.011,Rail,west,zh,槐荫路,4292.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail west en.011,Rail,west,en,Huaiyin Road,4292.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.043,Rail,park,zh,云庭园,4150.0,303.6,-836.652,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.043,Rail,park,en,Yunting Park,4150.0,303.6,-852.105,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail next zh.011,Rail,next,zh,东桥,4008.0,303.6,-836.652,3.1415927,30.3,
+Park_15,P14 Rail next en.011,Rail,next,en,East Bridge,4008.0,303.6,-852.105,3.1415927,16.362,
+Park_15,P14 Rail park zh.044,Rail,park,zh,云庭园,-7350.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.044,Rail,park,en,Yunting Park,-7350.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.012,Rail,track,zh,请勿倚靠,-7307.9,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.012,Rail,track,en,Keep clear,-7307.9,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.012,Rail,west,zh,槐荫路,-6992.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.012,Rail,west,en,Huaiyin Road,-6992.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.045,Rail,park,zh,云庭园,-6850.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.045,Rail,park,en,Yunting Park,-6850.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.012,Rail,next,zh,东桥,-6708.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.012,Rail,next,en,East Bridge,-6708.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.046,Rail,park,zh,云庭园,-6350.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.046,Rail,park,en,Yunting Park,-6350.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.013,Rail,track,zh,请勿倚靠,-6307.9,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.013,Rail,track,en,Keep clear,-6307.9,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.013,Rail,west,zh,槐荫路,-5992.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.013,Rail,west,en,Huaiyin Road,-5992.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.047,Rail,park,zh,云庭园,-5850.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.047,Rail,park,en,Yunting Park,-5850.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.013,Rail,next,zh,东桥,-5708.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.013,Rail,next,en,East Bridge,-5708.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.048,Rail,park,zh,云庭园,-5350.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.048,Rail,park,en,Yunting Park,-5350.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.014,Rail,track,zh,请勿倚靠,-5307.9,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.014,Rail,track,en,Keep clear,-5307.9,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.014,Rail,west,zh,槐荫路,-4992.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.014,Rail,west,en,Huaiyin Road,-4992.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.049,Rail,park,zh,云庭园,-4850.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.049,Rail,park,en,Yunting Park,-4850.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.014,Rail,next,zh,东桥,-4708.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.014,Rail,next,en,East Bridge,-4708.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.050,Rail,park,zh,云庭园,-4350.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.050,Rail,park,en,Yunting Park,-4350.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.015,Rail,track,zh,请勿倚靠,-4307.9,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.015,Rail,track,en,Keep clear,-4307.9,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.015,Rail,west,zh,槐荫路,-3992.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.015,Rail,west,en,Huaiyin Road,-3992.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.051,Rail,park,zh,云庭园,-3850.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.051,Rail,park,en,Yunting Park,-3850.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.015,Rail,next,zh,东桥,-3708.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.015,Rail,next,en,East Bridge,-3708.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.052,Rail,park,zh,云庭园,-3350.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.052,Rail,park,en,Yunting Park,-3350.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.016,Rail,track,zh,请勿倚靠,-3307.9,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.016,Rail,track,en,Keep clear,-3307.9,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.016,Rail,west,zh,槐荫路,-2992.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.016,Rail,west,en,Huaiyin Road,-2992.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.053,Rail,park,zh,云庭园,-2850.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.053,Rail,park,en,Yunting Park,-2850.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.016,Rail,next,zh,东桥,-2708.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.016,Rail,next,en,East Bridge,-2708.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.054,Rail,park,zh,云庭园,-2350.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.054,Rail,park,en,Yunting Park,-2350.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.017,Rail,track,zh,请勿倚靠,-2307.9,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.017,Rail,track,en,Keep clear,-2307.9,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.017,Rail,west,zh,槐荫路,-1992.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.017,Rail,west,en,Huaiyin Road,-1992.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.055,Rail,park,zh,云庭园,-1850.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.055,Rail,park,en,Yunting Park,-1850.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.017,Rail,next,zh,东桥,-1708.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.017,Rail,next,en,East Bridge,-1708.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.056,Rail,park,zh,云庭园,-1350.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.056,Rail,park,en,Yunting Park,-1350.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.018,Rail,track,zh,请勿倚靠,-1307.9,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.018,Rail,track,en,Keep clear,-1307.9,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.018,Rail,west,zh,槐荫路,-992.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.018,Rail,west,en,Huaiyin Road,-992.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.057,Rail,park,zh,云庭园,-850.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.057,Rail,park,en,Yunting Park,-850.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.018,Rail,next,zh,东桥,-708.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.018,Rail,next,en,East Bridge,-708.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.058,Rail,park,zh,云庭园,-350.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.058,Rail,park,en,Yunting Park,-350.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.019,Rail,track,zh,请勿倚靠,-307.9,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.019,Rail,track,en,Keep clear,-307.9,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.019,Rail,west,zh,槐荫路,8.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.019,Rail,west,en,Huaiyin Road,8.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.059,Rail,park,zh,云庭园,150.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.059,Rail,park,en,Yunting Park,150.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.019,Rail,next,zh,东桥,292.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.019,Rail,next,en,East Bridge,292.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.060,Rail,park,zh,云庭园,650.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.060,Rail,park,en,Yunting Park,650.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.020,Rail,track,zh,请勿倚靠,692.1,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.020,Rail,track,en,Keep clear,692.1,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.020,Rail,west,zh,槐荫路,1008.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.020,Rail,west,en,Huaiyin Road,1008.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.061,Rail,park,zh,云庭园,1150.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.061,Rail,park,en,Yunting Park,1150.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.020,Rail,next,zh,东桥,1292.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.020,Rail,next,en,East Bridge,1292.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.062,Rail,park,zh,云庭园,1650.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.062,Rail,park,en,Yunting Park,1650.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.021,Rail,track,zh,请勿倚靠,1692.1,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.021,Rail,track,en,Keep clear,1692.1,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.021,Rail,west,zh,槐荫路,2008.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.021,Rail,west,en,Huaiyin Road,2008.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.063,Rail,park,zh,云庭园,2150.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.063,Rail,park,en,Yunting Park,2150.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.021,Rail,next,zh,东桥,2292.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.021,Rail,next,en,East Bridge,2292.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.064,Rail,park,zh,云庭园,2650.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.064,Rail,park,en,Yunting Park,2650.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.022,Rail,track,zh,请勿倚靠,2692.1,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.022,Rail,track,en,Keep clear,2692.1,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.022,Rail,west,zh,槐荫路,3008.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.022,Rail,west,en,Huaiyin Road,3008.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.065,Rail,park,zh,云庭园,3150.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.065,Rail,park,en,Yunting Park,3150.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.022,Rail,next,zh,东桥,3292.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.022,Rail,next,en,East Bridge,3292.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.066,Rail,park,zh,云庭园,3650.0,1198.6,-857.5,0.0,85.0,按前缀消歧
+Park_15,P14 Rail park en.066,Rail,park,en,Yunting Park,3650.0,1198.6,-900.85,0.0,45.9,按前缀消歧
+Park_15,P14 Rail track zh.023,Rail,track,zh,请勿倚靠,3692.1,1208.9,-1089.592,0.0,13.8,
+Park_15,P14 Rail track en.023,Rail,track,en,Keep clear,3692.1,1208.9,-1096.63,0.0,7.452,
+Park_15,P14 Rail west zh.023,Rail,west,zh,槐荫路,4008.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail west en.023,Rail,west,en,Huaiyin Road,4008.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.067,Rail,park,zh,云庭园,4150.0,1196.4,-836.652,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.067,Rail,park,en,Yunting Park,4150.0,1196.4,-852.105,0.0,16.362,按前缀消歧
+Park_15,P14 Rail next zh.023,Rail,next,zh,东桥,4292.0,1196.4,-836.652,0.0,30.3,
+Park_15,P14 Rail next en.023,Rail,next,en,East Bridge,4292.0,1196.4,-852.105,0.0,16.362,
+Park_15,P14 Rail park zh.068,Rail,park,zh,云庭园,-7000.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.068,Rail,park,en,Yunting Park,-7000.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.069,Rail,park,zh,云庭园,-7000.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.069,Rail,park,en,Yunting Park,-7000.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.070,Rail,park,zh,云庭园,-6200.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.070,Rail,park,en,Yunting Park,-6200.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.071,Rail,park,zh,云庭园,-6200.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.071,Rail,park,en,Yunting Park,-6200.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.072,Rail,park,zh,云庭园,-5400.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.072,Rail,park,en,Yunting Park,-5400.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.073,Rail,park,zh,云庭园,-5400.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.073,Rail,park,en,Yunting Park,-5400.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.074,Rail,park,zh,云庭园,-4600.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.074,Rail,park,en,Yunting Park,-4600.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.075,Rail,park,zh,云庭园,-4600.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.075,Rail,park,en,Yunting Park,-4600.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.076,Rail,park,zh,云庭园,-3900.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.076,Rail,park,en,Yunting Park,-3900.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.077,Rail,park,zh,云庭园,-3900.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.077,Rail,park,en,Yunting Park,-3900.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.078,Rail,park,zh,云庭园,-1800.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.078,Rail,park,en,Yunting Park,-1800.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.079,Rail,park,zh,云庭园,-1800.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.079,Rail,park,en,Yunting Park,-1800.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.080,Rail,park,zh,云庭园,400.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.080,Rail,park,en,Yunting Park,400.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.081,Rail,park,zh,云庭园,400.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.081,Rail,park,en,Yunting Park,400.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.082,Rail,park,zh,云庭园,1200.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.082,Rail,park,en,Yunting Park,1200.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.083,Rail,park,zh,云庭园,1200.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.083,Rail,park,en,Yunting Park,1200.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.084,Rail,park,zh,云庭园,2000.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.084,Rail,park,en,Yunting Park,2000.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.085,Rail,park,zh,云庭园,2000.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.085,Rail,park,en,Yunting Park,2000.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.086,Rail,park,zh,云庭园,2800.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.086,Rail,park,en,Yunting Park,2800.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.087,Rail,park,zh,云庭园,2800.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.087,Rail,park,en,Yunting Park,2800.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail park zh.088,Rail,park,zh,云庭园,3600.0,701.2,-1055.052,0.0,30.3,按前缀消歧
+Park_15,P14 Rail park en.088,Rail,park,en,Yunting Park,3600.0,701.2,-1070.505,0.0,16.362,按前缀消歧
+Park_15,P14 Rail park zh.089,Rail,park,zh,云庭园,3600.0,790.8,-1055.052,3.1415927,30.3,按前缀消歧
+Park_15,P14 Rail park en.089,Rail,park,en,Yunting Park,3600.0,790.8,-1070.505,3.1415927,16.362,按前缀消歧
+Park_15,P14 Rail south zh,Rail,south,zh,往南湾,-6094.4,509.0,-897.484,1.5707964,50.1,
+Park_15,P14 Rail south en,Rail,south,en,South Bay,-6094.4,509.0,-923.035,1.5707964,27.054,
+Park_15,P14 Rail exit zh.001,Rail,exit,zh,出站,-6105.6,509.0,-897.484,-1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.001,Rail,exit,en,Way out,-6105.6,509.0,-923.035,-1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail north zh,Rail,north,zh,往水岸,-6105.6,1098.0,-897.484,-1.5707964,50.1,
+Park_15,P14 Rail north en,Rail,north,en,Waterfront,-6105.6,1098.0,-923.035,-1.5707964,27.054,
+Park_15,P14 Rail exit zh.002,Rail,exit,zh,出站,-6094.4,1098.0,-897.484,1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.002,Rail,exit,en,Way out,-6094.4,1098.0,-923.035,1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail south zh.001,Rail,south,zh,往南湾,-3994.4,509.0,-897.484,1.5707964,50.1,
+Park_15,P14 Rail south en.001,Rail,south,en,South Bay,-3994.4,509.0,-923.035,1.5707964,27.054,
+Park_15,P14 Rail exit zh.003,Rail,exit,zh,出站,-4005.6,509.0,-897.484,-1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.003,Rail,exit,en,Way out,-4005.6,509.0,-923.035,-1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail north zh.001,Rail,north,zh,往水岸,-4005.6,1098.0,-897.484,-1.5707964,50.1,
+Park_15,P14 Rail north en.001,Rail,north,en,Waterfront,-4005.6,1098.0,-923.035,-1.5707964,27.054,
+Park_15,P14 Rail exit zh.004,Rail,exit,zh,出站,-3994.4,1098.0,-897.484,1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.004,Rail,exit,en,Way out,-3994.4,1098.0,-923.035,1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail south zh.002,Rail,south,zh,往南湾,-1794.4,509.0,-897.484,1.5707964,50.1,
+Park_15,P14 Rail south en.002,Rail,south,en,South Bay,-1794.4,509.0,-923.035,1.5707964,27.054,
+Park_15,P14 Rail exit zh.005,Rail,exit,zh,出站,-1805.6,509.0,-897.484,-1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.005,Rail,exit,en,Way out,-1805.6,509.0,-923.035,-1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail north zh.002,Rail,north,zh,往水岸,-1805.6,1098.0,-897.484,-1.5707964,50.1,
+Park_15,P14 Rail north en.002,Rail,north,en,Waterfront,-1805.6,1098.0,-923.035,-1.5707964,27.054,
+Park_15,P14 Rail exit zh.006,Rail,exit,zh,出站,-1794.4,1098.0,-897.484,1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.006,Rail,exit,en,Way out,-1794.4,1098.0,-923.035,1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail south zh.003,Rail,south,zh,往南湾,405.6,509.0,-897.484,1.5707964,50.1,
+Park_15,P14 Rail south en.003,Rail,south,en,South Bay,405.6,509.0,-923.035,1.5707964,27.054,
+Park_15,P14 Rail exit zh.007,Rail,exit,zh,出站,394.4,509.0,-897.484,-1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.007,Rail,exit,en,Way out,394.4,509.0,-923.035,-1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail north zh.003,Rail,north,zh,往水岸,394.4,1098.0,-897.484,-1.5707964,50.1,
+Park_15,P14 Rail north en.003,Rail,north,en,Waterfront,394.4,1098.0,-923.035,-1.5707964,27.054,
+Park_15,P14 Rail exit zh.008,Rail,exit,zh,出站,405.6,1098.0,-897.484,1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.008,Rail,exit,en,Way out,405.6,1098.0,-923.035,1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail south zh.004,Rail,south,zh,往南湾,2405.6,509.0,-897.484,1.5707964,50.1,
+Park_15,P14 Rail south en.004,Rail,south,en,South Bay,2405.6,509.0,-923.035,1.5707964,27.054,
+Park_15,P14 Rail exit zh.009,Rail,exit,zh,出站,2394.4,509.0,-897.484,-1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.009,Rail,exit,en,Way out,2394.4,509.0,-923.035,-1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail north zh.004,Rail,north,zh,往水岸,2394.4,1098.0,-897.484,-1.5707964,50.1,
+Park_15,P14 Rail north en.004,Rail,north,en,Waterfront,2394.4,1098.0,-923.035,-1.5707964,27.054,
+Park_15,P14 Rail exit zh.010,Rail,exit,zh,出站,2405.6,1098.0,-897.484,1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.010,Rail,exit,en,Way out,2405.6,1098.0,-923.035,1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail south zh.005,Rail,south,zh,往南湾,4005.6,509.0,-897.484,1.5707964,50.1,
+Park_15,P14 Rail south en.005,Rail,south,en,South Bay,4005.6,509.0,-923.035,1.5707964,27.054,
+Park_15,P14 Rail exit zh.011,Rail,exit,zh,出站,3994.4,509.0,-897.484,-1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.011,Rail,exit,en,Way out,3994.4,509.0,-923.035,-1.5707964,27.054,按前缀消歧
+Park_15,P14 Rail north zh.005,Rail,north,zh,往水岸,3994.4,1098.0,-897.484,-1.5707964,50.1,
+Park_15,P14 Rail north en.005,Rail,north,en,Waterfront,3994.4,1098.0,-923.035,-1.5707964,27.054,
+Park_15,P14 Rail exit zh.012,Rail,exit,zh,出站,4005.6,1098.0,-897.484,1.5707964,50.1,按前缀消歧
+Park_15,P14 Rail exit en.012,Rail,exit,en,Way out,4005.6,1098.0,-923.035,1.5707964,27.054,按前缀消歧

@@ -1,0 +1,157 @@
+﻿Room,Type,Open,zh,en
+0601,Studio,1,城市规划,Urban planning
+0602,Accounts,1,工程造价,Cost planning
+0603,Library,0,规划资料,Plan archive
+0604,Photo,0,模型摄影,Model studio
+0605,Office,1,办公室,Office
+0606,Design,1,设计工作室,Design Studio
+0607,Meeting,1,会议室,Meeting Room
+0608,Print,1,文印,Print
+0609,Consult,0,洽谈,Consultation
+0610,Materials,0,材料展示,Samples
+0611,West,1,工程管理,Engineering
+0612,South,0,顾问团队,Consultants
+0701,Studio,1,展陈设计,Exhibitions
+0702,Accounts,0,版权服务,Licensing
+0703,Library,1,艺术书房,Art library
+0704,Photo,1,静物摄影,Still life
+0705,Office,0,办公室,Office
+0706,Design,1,设计工作室,Design Studio
+0707,Meeting,1,会议室,Meeting Room
+0708,Print,1,文印,Print
+0709,Consult,0,洽谈,Consultation
+0710,Materials,1,材料展示,Samples
+0711,West,0,内容制作,Production
+0712,South,1,创意团队,Creative lab
+0801,Studio,0,校园设计,Campus design
+0802,Accounts,1,人力服务,HR services
+0803,Library,1,研修书房,Study room
+0804,Photo,0,课程录制,Recording
+0805,Office,1,办公室,Office
+0806,Design,1,设计工作室,Design Studio
+0807,Meeting,1,会议室,Meeting Room
+0808,Print,0,文印,Print
+0809,Consult,1,洽谈,Consultation
+0810,Materials,0,材料展示,Samples
+0811,West,1,培训中心,Training
+0812,South,1,共享工位,Shared desks
+0901,Studio,1,城市规划,Urban planning
+0902,Accounts,1,工程造价,Cost planning
+0903,Library,0,规划资料,Plan archive
+0904,Photo,0,模型摄影,Model studio
+0905,Office,1,办公室,Office
+0906,Design,1,设计工作室,Design Studio
+0907,Meeting,1,会议室,Meeting Room
+0908,Print,0,文印,Print
+0909,Consult,1,洽谈,Consultation
+0910,Materials,1,材料展示,Samples
+0911,West,1,工程管理,Engineering
+0912,South,0,顾问团队,Consultants
+1001,Studio,1,校园设计,Campus design
+1002,Accounts,0,人力服务,HR services
+1003,Library,1,研修书房,Study room
+1004,Photo,1,课程录制,Recording
+1005,Office,0,办公室,Office
+1006,Design,1,设计工作室,Design Studio
+1007,Meeting,1,会议室,Meeting Room
+1008,Print,1,文印,Print
+1009,Consult,1,洽谈,Consultation
+1010,Materials,0,材料展示,Samples
+1011,West,0,培训中心,Training
+1012,South,1,共享工位,Shared desks
+1101,Studio,1,展陈设计,Exhibitions
+1102,Accounts,0,版权服务,Licensing
+1103,Library,0,艺术书房,Art library
+1104,Photo,1,静物摄影,Still life
+1105,Office,1,办公室,Office
+1106,Design,1,设计工作室,Design Studio
+1107,Meeting,1,会议室,Meeting Room
+1108,Print,1,文印,Print
+1109,Consult,0,洽谈,Consultation
+1110,Materials,1,材料展示,Samples
+1111,West,1,内容制作,Production
+1112,South,1,创意团队,Creative lab
+1201,Studio,1,建筑设计,Architecture
+1202,Accounts,1,财务服务,Accounting
+1203,Library,1,城市书房,Reading room
+1204,Photo,1,摄影工作室,Photo studio
+1205,Office,1,办公室,Office
+1206,Design,1,设计工作室,Design Studio
+1207,Meeting,1,会议室,Meeting Room
+1208,Print,1,文印,Print
+1209,Consult,1,洽谈,Consultation
+1210,Materials,1,材料展示,Samples
+1211,West,1,项目部,Projects
+1212,South,1,联合办公,Coworking
+1301,Studio,1,展陈设计,Exhibitions
+1302,Accounts,0,版权服务,Licensing
+1303,Library,1,艺术书房,Art library
+1304,Photo,1,静物摄影,Still life
+1305,Office,1,办公室,Office
+1306,Design,1,设计工作室,Design Studio
+1307,Meeting,1,会议室,Meeting Room
+1308,Print,0,文印,Print
+1309,Consult,1,洽谈,Consultation
+1310,Materials,1,材料展示,Samples
+1311,West,0,内容制作,Production
+1312,South,1,创意团队,Creative lab
+1401,Studio,1,城市规划,Urban planning
+1402,Accounts,1,工程造价,Cost planning
+1403,Library,1,规划资料,Plan archive
+1404,Photo,0,模型摄影,Model studio
+1405,Office,0,办公室,Office
+1406,Design,1,设计工作室,Design Studio
+1407,Meeting,1,会议室,Meeting Room
+1408,Print,1,文印,Print
+1409,Consult,1,洽谈,Consultation
+1410,Materials,0,材料展示,Samples
+1411,West,1,工程管理,Engineering
+1412,South,0,顾问团队,Consultants
+1501,Studio,0,校园设计,Campus design
+1502,Accounts,1,人力服务,HR services
+1503,Library,1,研修书房,Study room
+1504,Photo,1,课程录制,Recording
+1505,Office,1,办公室,Office
+1506,Design,1,设计工作室,Design Studio
+1507,Meeting,1,会议室,Meeting Room
+1508,Print,0,文印,Print
+1509,Consult,1,洽谈,Consultation
+1510,Materials,1,材料展示,Samples
+1511,West,0,培训中心,Training
+1512,South,1,共享工位,Shared desks
+1601,Studio,1,城市规划,Urban planning
+1602,Accounts,1,工程造价,Cost planning
+1603,Library,0,规划资料,Plan archive
+1604,Photo,1,模型摄影,Model studio
+1605,Office,1,办公室,Office
+1606,Design,1,设计工作室,Design Studio
+1607,Meeting,1,会议室,Meeting Room
+1608,Print,0,文印,Print
+1609,Consult,0,洽谈,Consultation
+1610,Materials,1,材料展示,Samples
+1611,West,1,工程管理,Engineering
+1612,South,1,顾问团队,Consultants
+1701,Studio,1,展陈设计,Exhibitions
+1702,Accounts,0,版权服务,Licensing
+1703,Library,1,艺术书房,Art library
+1704,Photo,1,静物摄影,Still life
+1705,Office,0,办公室,Office
+1706,Design,1,设计工作室,Design Studio
+1707,Meeting,1,会议室,Meeting Room
+1708,Print,0,文印,Print
+1709,Consult,1,洽谈,Consultation
+1710,Materials,1,材料展示,Samples
+1711,West,1,内容制作,Production
+1712,South,0,创意团队,Creative lab
+1801,Studio,1,校园设计,Campus design
+1802,Accounts,1,人力服务,HR services
+1803,Library,1,研修书房,Study room
+1804,Photo,0,课程录制,Recording
+1805,Office,1,办公室,Office
+1806,Design,1,设计工作室,Design Studio
+1807,Meeting,1,会议室,Meeting Room
+1808,Print,1,文印,Print
+1809,Consult,1,洽谈,Consultation
+1810,Materials,0,材料展示,Samples
+1811,West,1,培训中心,Training
+1812,South,1,共享工位,Shared desks
