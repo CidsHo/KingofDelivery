@@ -1,0 +1,11 @@
+PASS  A 12F elevation 4680 cm
+PASS  A lift landing vertically aligned
+PASS  No overlap between room clear interior rectangles on A 12F
+PASS  Hall south outer edge equals corridor north anchor
+PASS  Room thresholds across 10 cm walls
+PASS  Entry and street tea shop fit reserved site
+PASS  Tower footprints clear of atrium and each other
+PASS  036 1F centreline outside other shop reservations (30 cm clearance)
+036: street + mall 184.0 m, office 9.0 m, vertical 46.8 m (separate)
+PASS  037 1F centreline outside other shop reservations (30 cm clearance)
+037: street + mall 137.0 m, office 12.6 m, vertical 46.8 m (separate)

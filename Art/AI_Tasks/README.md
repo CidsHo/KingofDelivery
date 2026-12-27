@@ -1,6 +1,6 @@
 # KingofDelivery 并行美术任务
 
-[生产规范](../ProductionStandards.md) · [生产进度与验收记录](../Progress.md)
+[P01 产业园区](../Park_01/README.md) · [生产规范](../ProductionStandards.md) · [生产进度与验收记录](../Progress.md)
 
 **当前标准 [B01 · 双语物料与独立文字层](../Bilingual/README.md)**　默认交付中英双语样张，保留 N01 无字底板。各组共用 [文案表](../Bilingual/Strings.csv) 与 [测试数据](../Bilingual/Data.json)。请先看各组任务卡首段。
 

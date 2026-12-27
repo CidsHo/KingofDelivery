@@ -1,5 +1,7 @@
 # D　第二轮 · 通用双语门牌与图标
 
+**[P01 产业园区](../../Park_01/README.md) · 2026-12-27**　本轮先交通用门牌及图形店徽，目录按实际厅南口和 1207 方位。下一项为 ML_001 南入口到 A 核的导视试挂，进入商场朝北，(0,−2800) 厘米处向西左转，(−6000,−2800) 处向北右转。交两个路口的正视矢量、图标和同视距小样。新增文案交差异表，保留文字与点位独立。 下一项在本轮复核后启动，交新版本目录。
+
 **当前交付 [B01 · 双语物料](../../Bilingual/README.md)**　接收时在 STATUS.md 回报 B01。默认呈现中英双语，保留 N01 无字底板。以下无字要求只针对底板。文案来自 [Strings.csv](../../Bilingual/Strings.csv)，编号来自 [Data.json](../../Bilingual/Data.json)。
 
 先交门牌和店招。房号由数据驱动，Room.Office、Room.Studio、Room.Meeting 和 Meeting.Free、Meeting.Busy 分别取值。店招、取餐牌使用 Store.DisplayName、Action.Pickup。保留图标、底板及中英文字独立层，同一牌面提供无字和双语预览。另交透明文字层和绑定记录。
