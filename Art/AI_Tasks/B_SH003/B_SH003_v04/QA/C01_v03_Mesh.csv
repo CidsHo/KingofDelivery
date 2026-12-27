@@ -1,0 +1,274 @@
+Object,Mesh,Collection,Xcm,Ycm,Zcm,tris,slots,uv_sets
+SM_KOD_B03_C01_Window,SM_KOD_B03_C01_Window,02 Storefront,268.0,26.0,278.0,864,6,1
+SM_KOD_B03_C01_Window.001,SM_KOD_B03_C01_Window,02 Storefront,268.0,26.0,278.0,864,6,1
+SM_KOD_B03_C01_Fascia,SM_KOD_B03_C01_Fascia,02 Storefront,800.0,31.0,77.0,11124,3,1
+SM_KOD_B03_C01_Seal,SM_KOD_B03_C01_Seal,02 Storefront,60.0,5.15,60.0,1540,3,1
+SM_KOD_B03_C01_Tracks,SM_KOD_B03_C01_Tracks,02 Storefront,264.0,45.0,323.0,432,2,1
+SM_KOD_B03_C01_ShutterSlat,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.001,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.002,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.003,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.004,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.005,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.006,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.007,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.008,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.009,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.010,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.011,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.012,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.013,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.014,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.015,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.016,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.017,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.018,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.019,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.020,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.021,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.022,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.023,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.024,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.025,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.026,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.027,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.028,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_ShutterSlat.029,SM_KOD_B03_C01_ShutterSlat,02 Storefront,260.0,2.15,9.0,216,2,1
+SM_KOD_B03_C01_Bay120,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.001,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.002,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.003,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.004,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.005,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.006,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.007,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.008,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.009,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.010,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.011,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.012,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Bay120.013,SM_KOD_B03_C01_Bay120,03 Furniture,120.0,41.5,225.0,2380,5,1
+SM_KOD_B03_C01_Island220,SM_KOD_B03_C01_Island220,03 Furniture,220.0,106.4,70.0,5076,3,1
+SM_KOD_B03_C01_Island220.001,SM_KOD_B03_C01_Island220,03 Furniture,220.0,106.4,70.0,5076,3,1
+SM_KOD_B03_C01_Plinth048,SM_KOD_B03_C01_Plinth048,03 Furniture,44.0,44.0,12.0,380,1,1
+SM_KOD_B03_C01_Plinth148,SM_KOD_B03_C01_Plinth148,03 Furniture,44.0,44.0,22.0,380,1,1
+SM_KOD_B03_C01_Plinth248,SM_KOD_B03_C01_Plinth248,03 Furniture,44.0,44.0,32.0,380,1,1
+SM_KOD_B03_C01_Plinth048.001,SM_KOD_B03_C01_Plinth048,03 Furniture,44.0,44.0,12.0,380,1,1
+SM_KOD_B03_C01_Plinth148.001,SM_KOD_B03_C01_Plinth148,03 Furniture,44.0,44.0,22.0,380,1,1
+SM_KOD_B03_C01_Plinth248.001,SM_KOD_B03_C01_Plinth248,03 Furniture,44.0,44.0,32.0,380,1,1
+SM_KOD_B03_C01_Table,SM_KOD_B03_C01_Table,03 Furniture,136.0,136.0,85.0,1140,3,1
+SM_KOD_B03_C01_Table.001,SM_KOD_B03_C01_Table,03 Furniture,136.0,136.0,85.0,1140,3,1
+SM_KOD_B03_C01_Till,SM_KOD_B03_C01_Till,03 Furniture,232.0,74.0,116.0,4536,5,1
+SM_KOD_B03_C01_Beams,SM_KOD_B03_C01_Beams,05 Lighting,780.0,717.0,9.0,2376,1,1
+SM_KOD_B03_C01_Pendant,SM_KOD_B03_C01_Pendant,05 Lighting,54.6,54.6,101.0,1904,4,1
+SM_KOD_B03_C01_Pendant.001,SM_KOD_B03_C01_Pendant,05 Lighting,54.6,54.6,101.0,1904,4,1
+SM_KOD_B03_C01_Pendant.002,SM_KOD_B03_C01_Pendant,05 Lighting,54.6,54.6,101.0,1904,4,1
+SM_KOD_B03_C01_Pendant.003,SM_KOD_B03_C01_Pendant,05 Lighting,54.6,54.6,101.0,1904,4,1
+SM_KOD_B03_C01_Pendant.004,SM_KOD_B03_C01_Pendant,05 Lighting,54.6,54.6,101.0,1904,4,1
+SM_KOD_B03_C01_Pendant.005,SM_KOD_B03_C01_Pendant,05 Lighting,54.6,54.6,101.0,1904,4,1
+SM_KOD_B03_C01_ShellFloor,SM_KOD_B03_C01_Liner.001,06 Optional shell,800.0,780.0,8.0,10908,3,1
+SM_KOD_B03_C01_ShellCeiling,SM_KOD_B03_C01_Liner.002,06 Optional shell,800.0,780.0,10.0,108,3,1
+SM_KOD_B03_C01_ShellWest,SM_KOD_B03_C01_Liner.003,06 Optional shell,10.0,780.0,345.0,108,3,1
+SM_KOD_B03_C01_ShellEast,SM_KOD_B03_C01_Liner.004,06 Optional shell,10.0,780.0,345.0,108,3,1
+SM_KOD_B03_C01_ShellBack,SM_KOD_B03_C01_Liner.005,06 Optional shell,780.0,10.0,345.0,108,3,1
+SM_KOD_B03_C01_PublicStudy,SM_KOD_B03_C01_PublicStudy,07 Optional ground,1500.0,800.0,5.0,108,1,1
+SM_KOD_B03_C01_RibbedCarafe,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_StemPair,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_SeaBowl,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_GiftDeep,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_BayInsert120,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_GiftLight.001,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.001,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftLight.002,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.001,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.002,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_BayInsert120.001,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_StemPair.001,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.003,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftLight.003,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_SeaBowl.001,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_RibbedCarafe.004,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_RibbedCarafe.005,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftDeep.002,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.002,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftLight.004,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.003,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.005,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_BayInsert120.002,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_RibbedCarafe.006,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_SeaBowl.002,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_GiftLight.006,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.003,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.004,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.007,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftLight.007,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.005,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.008,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_AmberPair.001,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_RibbedCarafe.008,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_StemPair.004,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_BayInsert120.003,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_GiftLight.009,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.006,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.010,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.005,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.009,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.002,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftLight.011,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_SeaBowl.003,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_RibbedCarafe.010,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_RibbedCarafe.011,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftDeep.007,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_BayInsert120.004,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_AmberPair.003,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_RibbedCarafe.012,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_StemPair.006,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.013,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_SeaBowl.004,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_GiftLight.012,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.007,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.008,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.013,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.009,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.014,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_BayInsert120.005,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_GiftLight.015,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_SeaBowl.005,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_RibbedCarafe.014,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_RibbedCarafe.015,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftDeep.010,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.016,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.011,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.017,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.008,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.016,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.004,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_BayInsert120.006,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_GiftLight.018,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.012,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_AmberPair.005,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_RibbedCarafe.017,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_StemPair.009,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.018,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_SeaBowl.006,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_GiftLight.019,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.010,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.013,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.019,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_BayInsert120.007,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_StemPair.011,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.020,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.006,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftLight.020,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_SeaBowl.007,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_RibbedCarafe.021,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_RibbedCarafe.022,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftDeep.014,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.012,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftLight.021,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.015,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.022,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_BayInsert120.008,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_RibbedCarafe.023,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_SeaBowl.008,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_GiftLight.023,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.013,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.016,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.024,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftLight.024,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.017,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.025,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_AmberPair.007,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_RibbedCarafe.025,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_BayInsert120.009,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_GiftLight.026,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.018,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.027,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.014,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.026,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.008,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftLight.028,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_SeaBowl.009,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_RibbedCarafe.027,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftDeep.019,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.015,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_BayInsert120.010,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_AmberPair.009,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_RibbedCarafe.028,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_StemPair.016,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.029,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_SeaBowl.010,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_StemPair.017,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.020,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.030,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftLight.029,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.021,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.030,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_BayInsert120.011,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_GiftLight.031,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_SeaBowl.011,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_RibbedCarafe.031,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftDeep.022,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.018,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftLight.032,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.023,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.033,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.019,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.032,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.010,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_BayInsert120.012,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_GiftLight.034,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.024,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftLight.035,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_AmberPair.011,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_RibbedCarafe.033,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_StemPair.020,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.034,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_SeaBowl.012,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_GiftLight.036,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.021,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.025,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.035,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_BayInsert120.013,SM_KOD_B03_C01_BayInsert120,09 Glass and packaging,111.6,37.18,172.8,1296,3,1
+SM_KOD_B03_C01_StemPair.022,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_RibbedCarafe.036,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.012,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftLight.037,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_SeaBowl.013,SM_KOD_B03_C01_SeaBowl,09 Glass and packaging,27.282,27.282,9.0,1052,1,1
+SM_KOD_B03_C01_RibbedCarafe.037,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_RibbedCarafe.038,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_GiftDeep.026,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.023,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftLight.038,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_GiftDeep.027,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.039,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.013,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftLight.039,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_AmberPair.014,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftDeep.028,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_AmberPair.015,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_AmberPair.016,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_AmberPair.017,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_StemPair.024,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_AmberPair.018,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_RibbedCarafe.040,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.019,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftLight.040,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.025,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.029,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.041,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.020,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftLight.041,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.026,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.030,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.042,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_AmberPair.021,SM_KOD_B03_C01_AmberPair,09 Glass and packaging,23.059,11.059,11.4,1776,2,1
+SM_KOD_B03_C01_GiftLight.042,SM_KOD_B03_C01_GiftLight,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_StemPair.027,SM_KOD_B03_C01_StemPair,09 Glass and packaging,24.2,11.4,19.0,2160,2,1
+SM_KOD_B03_C01_GiftDeep.031,SM_KOD_B03_C01_GiftDeep,09 Glass and packaging,22.4,16.74,26.0,1420,4,1
+SM_KOD_B03_C01_RibbedCarafe.043,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_RibbedCarafe.044,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_RibbedCarafe.045,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1
+SM_KOD_B03_C01_RibbedCarafe.046,SM_KOD_B03_C01_RibbedCarafe,09 Glass and packaging,17.647,17.647,30.5,2096,4,1

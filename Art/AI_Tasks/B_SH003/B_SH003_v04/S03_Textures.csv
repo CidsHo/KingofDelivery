@@ -1,0 +1,33 @@
+Blender image,path,colorspace,width,height,packed
+B01_Bag_Text,inside blend,sRGB,1620,1680,1
+B01_Film_Text,inside blend,sRGB,1024,1024,1
+B01_Header_Text,inside blend,sRGB,2160,504,1
+B01_Orders_Data,inside blend,sRGB,960,480,1
+B01_Orders_Text,inside blend,sRGB,960,480,1
+B01_Pickup_Text,inside blend,sRGB,1200,480,1
+B01_Tea_Text,inside blend,sRGB,2048,1024,1
+B01_Ticket_Shop_Data,inside blend,sRGB,700,1100,1
+B01_Ticket_Shop_Text,inside blend,sRGB,700,1100,1
+B04_Oak.jpg,//Materials/B04_Oak.jpg,sRGB,2048,1024,0
+B_SH003_v01_Brush_R.png,inside blend,Non-Color,1024,1024,1
+B_SH003_v01_Edge_R.png,inside blend,Non-Color,1024,1024,1
+B_SH003_v01_Oak.png,inside blend,sRGB,1024,1024,1
+B_SH003_v01_Plaster_H.png,inside blend,Non-Color,1024,1024,1
+B_SH003_v01_Stone.png,//Materials/B_SH003_v01_Stone.png,sRGB,1024,1024,0
+B_SH003_v01_Tile.png,//Materials/B_SH003_v01_Tile.png,sRGB,1024,1024,0
+N01_Bag,inside blend,sRGB,1620,1680,1
+N01_Dial,inside blend,sRGB,460,180,1
+N01_Film,inside blend,sRGB,1024,1024,1
+N01_Header,inside blend,sRGB,2160,504,1
+N01_Orders,inside blend,sRGB,960,480,1
+N01_Pickup,inside blend,sRGB,1200,480,1
+N01_Tea,inside blend,sRGB,2048,1024,1
+N01_Ticket,inside blend,sRGB,700,1100,1
+N01_Ticket_Studio,inside blend,sRGB,700,1100,1
+N01_Water,inside blend,sRGB,460,180,1
+P13 Orders_037_Data,inside blend,sRGB,960,480,1
+P13 Ticket_Alternate_Data,inside blend,sRGB,700,1100,1
+P13 Ticket_Alternate_Text,inside blend,sRGB,700,1100,1
+P13 Ticket_Meeting,inside blend,sRGB,700,1100,1
+T_CDL_Kraft_v01.png,//Materials/T_CDL_Kraft_v01.png,sRGB,1024,1024,0
+T_CDL_Pulp_v01.png,//Materials/T_CDL_Pulp_v01.png,sRGB,1024,1024,0

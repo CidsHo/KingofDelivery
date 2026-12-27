@@ -1,0 +1,126 @@
+{
+  "scene": "B_SH003_v04_S03.blend",
+  "lights": 16,
+  "default": {
+    "total": {
+      "meshes": 152,
+      "tris": 657700,
+      "material_slots": 538
+    },
+    "groups": {
+      "SH_003": {
+        "meshes": 6,
+        "tris": 324,
+        "material_slots": 6
+      },
+      "SH_003 | Enclosure": {
+        "meshes": 13,
+        "tris": 180,
+        "material_slots": 13
+      },
+      "01 Envelope": {
+        "meshes": 18,
+        "tris": 113100,
+        "material_slots": 49
+      },
+      "02 Counter": {
+        "meshes": 11,
+        "tris": 17672,
+        "material_slots": 24
+      },
+      "04 Replace graphics": {
+        "meshes": 2,
+        "tris": 4,
+        "material_slots": 2
+      },
+      "03 Equipment": {
+        "meshes": 3,
+        "tris": 8836,
+        "material_slots": 15
+      },
+      "06 Loose": {
+        "meshes": 1,
+        "tris": 3384,
+        "material_slots": 1
+      },
+      "05 Waiting": {
+        "meshes": 6,
+        "tris": 13128,
+        "material_slots": 12
+      },
+      "07 Lighting": {
+        "meshes": 5,
+        "tris": 6280,
+        "material_slots": 10
+      },
+      "08 C Delivery 036": {
+        "meshes": 3,
+        "tris": 24480,
+        "material_slots": 9
+      },
+      "P13 | S03 pickup": {
+        "meshes": 2,
+        "tris": 920,
+        "material_slots": 2
+      },
+      "04 | Fittings": {
+        "meshes": 14,
+        "tris": 217326,
+        "material_slots": 70
+      },
+      "04 | Stock": {
+        "meshes": 47,
+        "tris": 228874,
+        "material_slots": 266
+      },
+      "04 | Shelf tickets": {
+        "meshes": 9,
+        "tris": 18180,
+        "material_slots": 45
+      },
+      "04 | Rear panels": {
+        "meshes": 2,
+        "tris": 4512,
+        "material_slots": 4
+      },
+      "04 | Wear": {
+        "meshes": 10,
+        "tris": 500,
+        "material_slots": 10
+      }
+    }
+  },
+  "controls": {
+    "Inventory": 47,
+    "Wear": 10,
+    "ShelfCards": 9,
+    "RearPanels": 2
+  },
+  "external": [
+    "//Materials/B04_Oak.jpg",
+    "//Materials/B_SH003_v01_Stone.png",
+    "//Materials/B_SH003_v01_Tile.png",
+    "//Materials/T_CDL_Kraft_v01.png",
+    "//Materials/T_CDL_Pulp_v01.png"
+  ],
+  "handoff_fixed": [],
+  "stock_pairs": [
+    [
+      "SM_KOD_B03_S03_Herb",
+      "SM_KOD_B03_S03_Pot"
+    ],
+    [
+      "SM_KOD_B03_S03_Herb.001",
+      "SM_KOD_B03_S03_Pot.001"
+    ],
+    [
+      "SM_KOD_B03_S03_Herb.002",
+      "SM_KOD_B03_S03_Pot.002"
+    ],
+    [
+      "SM_KOD_B03_S03_Cascade",
+      "SM_KOD_B03_S03_Herb.002"
+    ]
+  ],
+  "stock_checked": 56
+}

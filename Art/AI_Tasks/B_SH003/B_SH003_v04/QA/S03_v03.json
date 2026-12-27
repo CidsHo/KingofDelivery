@@ -1,0 +1,68 @@
+{
+  "scene": "B_SH003_v03.blend",
+  "lights": 8,
+  "default": {
+    "total": {
+      "meshes": 103,
+      "tris": 318914,
+      "material_slots": 307
+    },
+    "groups": {
+      "SH_003": {
+        "meshes": 6,
+        "tris": 324,
+        "material_slots": 6
+      },
+      "SH_003 | Enclosure": {
+        "meshes": 13,
+        "tris": 180,
+        "material_slots": 13
+      },
+      "01 Envelope": {
+        "meshes": 18,
+        "tris": 113100,
+        "material_slots": 49
+      },
+      "02 Counter": {
+        "meshes": 11,
+        "tris": 17672,
+        "material_slots": 24
+      },
+      "04 Replace graphics": {
+        "meshes": 2,
+        "tris": 4,
+        "material_slots": 2
+      },
+      "03 Equipment": {
+        "meshes": 8,
+        "tris": 42866,
+        "material_slots": 43
+      },
+      "06 Loose": {
+        "meshes": 29,
+        "tris": 99960,
+        "material_slots": 137
+      },
+      "05 Waiting": {
+        "meshes": 6,
+        "tris": 13128,
+        "material_slots": 12
+      },
+      "07 Lighting": {
+        "meshes": 5,
+        "tris": 6280,
+        "material_slots": 10
+      },
+      "08 C Delivery 036": {
+        "meshes": 3,
+        "tris": 24480,
+        "material_slots": 9
+      },
+      "P13 | S03 pickup": {
+        "meshes": 2,
+        "tris": 920,
+        "material_slots": 2
+      }
+    }
+  }
+}

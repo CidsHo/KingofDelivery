@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>半日茶间与陶器店 · B 组精修对照</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#153d34;--paper:#f6f3eb;--rust:#a34220;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+body{margin:auto;width:min(94%,1350px);background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans CJK SC",sans-serif;padding:26px 0 48px}
+header,footer,.line,nav,.fields{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,footer,.line{justify-content:space-between}
+header{border-bottom:1px solid #b5beae;padding-bottom:14px}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+small,.eyebrow,.stamp,.counter{font:600 12px/1.4 var(--mono);letter-spacing:.12em}
+.eyebrow,.counter{color:var(--rust)}.emblem{width:31px;display:inline-block;vertical-align:middle;margin-right:14px}
+h1{font:600 clamp(25px,4vw,46px)/1.15 "Noto Serif CJK SC",serif;margin:0;letter-spacing:.025em}p{margin:8px 0;color:#465c53}
+.intro{margin:24px 0 18px}.intro .line{align-items:baseline}nav{gap:5px;margin:12px 0}
+button{border:1px solid #b9c4b4;background:transparent;color:inherit;font:inherit;cursor:pointer;border-radius:3px;padding:7px 17px}
+button:hover{background:#e8e7db}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#stage{aspect-ratio:16/9;background:#e7e3d9;position:relative;cursor:ew-resize;overflow:hidden;touch-action:pan-y}
+img{display:block;width:100%;height:100%;object-fit:cover}
+#stage img{position:absolute;inset:0;pointer-events:none;user-select:none}
+#previous{clip-path:inset(0 50% 0 0)}
+#rule{height:100%;width:2px;background:white;position:absolute;left:50%;box-shadow:0 0 3px #1b3e3b75}
+#rule::after{content:'‹  ›';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#153d34;background:white;border-radius:50%;display:grid;place-items:center;width:38px;height:38px;font:600 19px var(--mono);box-shadow:0 2px 9px #0a1e1e66;white-space:pre}
+.stamp{position:absolute;bottom:3%;background:#153d34e8;color:#fff;padding:6px 10px}
+.left{left:2%}.right{right:2%;background:#893817eb}
+.fields{margin:9px 0 20px;gap:14px}input{flex:1;min-width:80px;accent-color:var(--rust)}
+.fields button{padding:4px 11px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}
+.grid a{display:block;text-decoration:none}.grid img{height:auto;aspect-ratio:16/9}
+h2{font-size:23px;font-weight:600;margin:40px 0 14px;padding-top:16px;border-top:1px solid #b5beae}
+figcaption{margin:7px 0;font-size:15px}figcaption span{color:var(--rust);font:600 13px var(--mono);margin-right:10px}
+footer{margin-top:46px;border-top:1px solid #b5beae;padding:16px 0;font-size:14px}
+@media(max-width:680px){body{font-size:14px}button{padding:5px 9px}.grid{grid-template-columns:1fr;gap:12px}.fields{gap:6px}.fields button{font-size:12px;padding:3px 5px}.stamp{font-size:10px}small,.eyebrow{font-size:10px}}
+</style>
+<header><div><svg class="emblem" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#163f36"/><path d="M7 18h22a11 11 0 0 1-22 0Z" fill="#fff6e2"/><path d="M10 16a8 8 0 0 1 16 0" fill="#ed9b5d"/></svg><small>KING OF DELIVERY &nbsp; / &nbsp; B · SH003</small></div><span class="eyebrow">ART REVIEW &nbsp; 04</span></header>
+<div class="intro"><div class="line"><h1>半日茶间与陶器店</h1><span class="counter">V03 ↔ V04</span></div>
+<p>拖动分界线查看同机位变化。下方近景可打开原图。</p></div>
+<nav aria-label="选择机位"></nav>
+<div id="stage">
+<img id="current" alt="精修后"><img id="previous" alt="精修前"><div id="rule"></div>
+<div class="stamp left">V03</div><div class="stamp right">V04</div>
+</div>
+<div class="fields"><button id="allold">原版</button><input type="range" id="range" min="0" max="100" value="38" aria-label="原版显示比例"><button id="mix">对半</button><button id="allnew">精修版</button></div>
+<p id="note" aria-live="polite"></p>
+<h2>01 &nbsp; 茶饮操作区与后勤通道</h2><div class="grid" id="tea"></div>
+<h2>02 &nbsp; 两张展桌与层架结构</h2><div class="grid" id="ware"></div>
+<h2>03 &nbsp; 交接与开闭检查</h2><div class="grid" id="check"></div>
+<footer><div>Blender 4.3.2 &nbsp; / &nbsp; Cycles</div><a href="S03_Catalog.csv">S03 模块表</a><a href="C01_Catalog.csv">C01 模块表</a><a href="RETURN.md">制作与验收记录</a></footer>
+<script>
+const element=id=>document.getElementById(id),file=k=>'Preview/B_SH003_v04_'+k+'.png';
+const shots=[
+ ['取餐台','Pickup037','S03_Pickup037','看左侧封口机的卷膜和滑轨、后架的补料袋，以及收银机旁的小托盘。双杯和小票保留在原取件位。'],
+ ['近看层架','C01_Bay','C01_Bay','看壶把与瓶塞的连接、礼盒上的绳结和吊签，以及同一层里器皿的前后错位。'],
+ ['店内全景','C01_Inside','C01_Inside','左桌展示玻璃水具，右桌展示釉陶。比较两张桌子的高低关系和中央进店视线。']];
+const slider=element('range'),stage=element('stage');
+function show(v){slider.value=v;const a=+slider.value;element('previous').style.clipPath='inset(0 '+(100-a)+'% 0 0)';element('rule').style.left=a+'%';document.querySelector('.left').hidden=a<11;document.querySelector('.right').hidden=a>89}
+function pick(i){
+ const [title,old,k,caption]=shots[i];element('current').src=file(k);element('previous').src='Compare/B_SH003_v03_'+old+'.png';
+ element('note').textContent=caption+' ';const link=document.createElement('a');link.href=file(k);link.textContent='查看原图';element('note').append(link);
+ document.querySelectorAll('nav button').forEach((b,n)=>b.setAttribute('aria-pressed',String(i===n)));show(38)}
+shots.forEach(([title],i)=>{const b=document.createElement('button');b.textContent=title;b.onclick=()=>pick(i);document.querySelector('nav').append(b)});
+function move(e){const bounds=stage.getBoundingClientRect();show(100*(e.clientX-bounds.left)/bounds.width)}
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);move(e)};
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))move(e)};
+slider.oninput=()=>show(slider.value);element('allnew').onclick=()=>show(0);element('allold').onclick=()=>show(100);element('mix').onclick=()=>show(50);pick(0);
+const groups={
+ tea:[['S03_Entry','门口视线与等候座'],['S03_Work','热水机、杯架与封口机'],['S03_BackDoor','后门看检修面和电源走线'],['S03_Shelf','侧看补货架与货签']],
+ ware:[['C01_Study','玻璃水具与枝叶'],['C01_Ceramics','釉陶与礼盒'],['C01_Reverse','同一组 Bay120 的正侧面与背面'],['C01_Bay','手作器皿与礼盒细节']],
+ check:[['S03_Pickup037','037 双杯送至 1207'],['S03_Pickup036','036 纸袋送至 1206'],['S03_Blank037','037 关闭文字和数据'],['S03_Blank036','036 关闭文字和数据'],['C01_Open','陶器店营业'],['C01_Closed','落帘后保留公共光源']]};
+for(const [group,items] of Object.entries(groups)) for(const [key,name] of items){
+ const a=document.createElement('a');a.href=file(key);const image=new Image();image.loading='lazy';image.src=a.href;image.alt=name;a.append(image);
+ const c=document.createElement('figcaption'),num=document.createElement('span');num.textContent=key.split('_')[0];c.append(num,name);a.append(c);element(group).append(a)}
+</script>
+</html>

@@ -1,0 +1,186 @@
+{
+  "scene": "B_SH003_v04_C01.blend",
+  "lights": 38,
+  "default": {
+    "total": {
+      "meshes": 640,
+      "tris": 3770278,
+      "material_slots": 2399
+    },
+    "groups": {
+      "02 Storefront": {
+        "meshes": 35,
+        "tris": 21304,
+        "material_slots": 80
+      },
+      "03 Furniture": {
+        "meshes": 17,
+        "tris": 48008,
+        "material_slots": 81
+      },
+      "05 Lighting": {
+        "meshes": 1,
+        "tris": 2376,
+        "material_slots": 1
+      },
+      "06 Optional shell": {
+        "meshes": 5,
+        "tris": 11340,
+        "material_slots": 15
+      },
+      "07 Optional ground": {
+        "meshes": 1,
+        "tris": 108,
+        "material_slots": 1
+      },
+      "04 | Joinery": {
+        "meshes": 20,
+        "tris": 199824,
+        "material_slots": 82
+      },
+      "04 | Rear panels": {
+        "meshes": 14,
+        "tris": 55272,
+        "material_slots": 42
+      },
+      "04 | Backings": {
+        "meshes": 14,
+        "tris": 55648,
+        "material_slots": 18
+      },
+      "04 | Glassware": {
+        "meshes": 358,
+        "tris": 2680104,
+        "material_slots": 1326
+      },
+      "04 | Shelf tickets": {
+        "meshes": 93,
+        "tris": 187860,
+        "material_slots": 465
+      },
+      "04 | Accents": {
+        "meshes": 8,
+        "tris": 76384,
+        "material_slots": 24
+      },
+      "04 | Fittings": {
+        "meshes": 14,
+        "tris": 81040,
+        "material_slots": 52
+      },
+      "04 | Islands": {
+        "meshes": 20,
+        "tris": 146212,
+        "material_slots": 75
+      },
+      "04 | Tables": {
+        "meshes": 29,
+        "tris": 159928,
+        "material_slots": 103
+      },
+      "04 | Till": {
+        "meshes": 4,
+        "tris": 44520,
+        "material_slots": 27
+      },
+      "04 | Wear": {
+        "meshes": 7,
+        "tris": 350,
+        "material_slots": 7
+      }
+    }
+  },
+  "ceramics": {
+    "total": {
+      "meshes": 403,
+      "tris": 1335170,
+      "material_slots": 1421
+    },
+    "groups": {
+      "02 Storefront": {
+        "meshes": 35,
+        "tris": 21304,
+        "material_slots": 80
+      },
+      "03 Furniture": {
+        "meshes": 17,
+        "tris": 48008,
+        "material_slots": 81
+      },
+      "05 Lighting": {
+        "meshes": 1,
+        "tris": 2376,
+        "material_slots": 1
+      },
+      "06 Optional shell": {
+        "meshes": 5,
+        "tris": 11340,
+        "material_slots": 15
+      },
+      "07 Optional ground": {
+        "meshes": 1,
+        "tris": 108,
+        "material_slots": 1
+      },
+      "08 Original ceramics": {
+        "meshes": 135,
+        "tris": 300644,
+        "material_slots": 366
+      },
+      "04 | Joinery": {
+        "meshes": 20,
+        "tris": 199824,
+        "material_slots": 82
+      },
+      "04 | Rear panels": {
+        "meshes": 14,
+        "tris": 55272,
+        "material_slots": 42
+      },
+      "04 | Shelf tickets": {
+        "meshes": 93,
+        "tris": 187860,
+        "material_slots": 465
+      },
+      "04 | Accents": {
+        "meshes": 8,
+        "tris": 76384,
+        "material_slots": 24
+      },
+      "04 | Fittings": {
+        "meshes": 14,
+        "tris": 81040,
+        "material_slots": 52
+      },
+      "04 | Islands": {
+        "meshes": 20,
+        "tris": 146212,
+        "material_slots": 75
+      },
+      "04 | Tables": {
+        "meshes": 29,
+        "tris": 159928,
+        "material_slots": 103
+      },
+      "04 | Till": {
+        "meshes": 4,
+        "tris": 44520,
+        "material_slots": 27
+      },
+      "04 | Wear": {
+        "meshes": 7,
+        "tris": 350,
+        "material_slots": 7
+      }
+    }
+  },
+  "controls": {
+    "Inventory": 547,
+    "Wear": 7,
+    "ShelfCards": 100,
+    "RearPanels": 14
+  },
+  "external": [
+    "//Materials/B04_Oak.jpg"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "floor":"12",
+  "rooms":{
+    "Archive":{"id":"1203"},
+    "Lounge":{"id":"1204"},
+    "Office":{"id":"1205","kind":"Room.Office"},
+    "Studio":{"id":"1206","kind":"Room.Studio"},
+    "Meeting":{"id":"1207","kind":"Room.Meeting"}
+  },
+  "orders":{
+    "Shop":{"id":"036","room":"Studio","items":["Item.Oolong","Item.BrownSugar"],"note":"Order.Options"},
+    "Alternate":{"id":"037","room":"Meeting","items":["Item.Oolong","Item.BrownSugar"],"note":"Order.Options"}
+  },
+  "demoRoute":"Studio"
+}

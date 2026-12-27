@@ -1,0 +1,82 @@
+{
+  "scene": "B_SH003_v03_C01.blend",
+  "lights": 11,
+  "default": {
+    "total": {
+      "meshes": 273,
+      "tris": 436556,
+      "material_slots": 858
+    },
+    "groups": {
+      "02 Storefront": {
+        "meshes": 35,
+        "tris": 21304,
+        "material_slots": 80
+      },
+      "03 Furniture": {
+        "meshes": 25,
+        "tris": 52568,
+        "material_slots": 93
+      },
+      "05 Lighting": {
+        "meshes": 7,
+        "tris": 13800,
+        "material_slots": 25
+      },
+      "06 Optional shell": {
+        "meshes": 5,
+        "tris": 11340,
+        "material_slots": 15
+      },
+      "07 Optional ground": {
+        "meshes": 1,
+        "tris": 108,
+        "material_slots": 1
+      },
+      "09 Glass and packaging": {
+        "meshes": 200,
+        "tris": 337436,
+        "material_slots": 644
+      }
+    }
+  },
+  "ceramics": {
+    "total": {
+      "meshes": 237,
+      "tris": 459808,
+      "material_slots": 655
+    },
+    "groups": {
+      "02 Storefront": {
+        "meshes": 35,
+        "tris": 21304,
+        "material_slots": 80
+      },
+      "03 Furniture": {
+        "meshes": 25,
+        "tris": 52568,
+        "material_slots": 93
+      },
+      "05 Lighting": {
+        "meshes": 7,
+        "tris": 13800,
+        "material_slots": 25
+      },
+      "06 Optional shell": {
+        "meshes": 5,
+        "tris": 11340,
+        "material_slots": 15
+      },
+      "07 Optional ground": {
+        "meshes": 1,
+        "tris": 108,
+        "material_slots": 1
+      },
+      "08 Original ceramics": {
+        "meshes": 164,
+        "tris": 360688,
+        "material_slots": 441
+      }
+    }
+  }
+}

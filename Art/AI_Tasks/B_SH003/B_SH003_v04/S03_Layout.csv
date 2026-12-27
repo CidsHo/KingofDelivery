@@ -1,0 +1,83 @@
+Instance,Mesh,Group,X_cm,Y_cm,Z_cm,Yaw_deg,Scale,Controls,Default_on
+SM_KOD_B03_Register_v04,SM_KOD_B03_S03_Register,04 | Fittings,320.0,400.0,98.0,0.0,1.0,,1
+SM_KOD_B03_S03_BarCloth,SM_KOD_B03_S03_BarCloth,04 | Stock,112.0,369.76,98.0,0.0,1.0,Inventory,1
+SM_KOD_B03_S03_Boiler,SM_KOD_B03_S03_Boiler,04 | Fittings,124.0,384.0,98.0,0.0,1.0,,1
+SM_KOD_B03_S03_Caddy,SM_KOD_B03_S03_Caddy,04 | Fittings,299.0,411.0,98.0,-8.0,1.0,,1
+SM_KOD_B03_S03_CardStand,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,229.0,560.71,59.0,3.1271,1.0,ShelfCards,1
+SM_KOD_B03_S03_CardStand.001,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,266.0,560.71,59.0,1.8145,1.0,ShelfCards,1
+SM_KOD_B03_S03_CardStand.002,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,256.0,560.71,108.0,-1.1627,1.0,ShelfCards,1
+SM_KOD_B03_S03_CardStand.003,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,229.0,560.71,157.0,-0.6513,1.0,ShelfCards,1
+SM_KOD_B03_S03_CardStand.004,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,266.0,560.71,157.0,2.8026,1.0,ShelfCards,1
+SM_KOD_B03_S03_CardStand.005,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,356.0,560.71,59.0,3.0232,1.0,ShelfCards,1
+SM_KOD_B03_S03_CardStand.006,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,329.0,560.71,108.0,0.1193,1.0,ShelfCards,1
+SM_KOD_B03_S03_CardStand.007,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,366.0,560.71,108.0,-2.143,1.0,ShelfCards,1
+SM_KOD_B03_S03_CardStand.008,SM_KOD_B03_S03_CardStand,04 | Shelf tickets,356.0,560.71,157.0,1.5719,1.0,ShelfCards,1
+SM_KOD_B03_S03_Cascade,SM_KOD_B03_S03_Cascade,04 | Stock,219.0,574.0,216.0,0.0,1.0,Inventory,1
+SM_KOD_B03_S03_Citrus,SM_KOD_B03_S03_Citrus,04 | Stock,340.0,581.0,59.0,-9.865,1.0,Inventory,1
+SM_KOD_B03_S03_Citrus.001,SM_KOD_B03_S03_Citrus,04 | Stock,389.0,580.0,157.0,-7.5369,1.0,Inventory,1
+SM_KOD_B03_S03_Citrus.002,SM_KOD_B03_S03_Citrus,04 | Stock,305.8,409.82,98.85,-34.0,1.0,Inventory,1
+SM_KOD_B03_S03_Cushion,SM_KOD_B03_S03_Cushion,04 | Stock,24.0,208.0,45.0,-2.0,1.0,Inventory,1
+SM_KOD_B03_S03_FloorRub,SM_KOD_B03_S03_FloorRub,04 | Wear,133.0,476.0,0.022,52.5868,0.83447,Wear,1
+SM_KOD_B03_S03_FloorRub.001,SM_KOD_B03_S03_FloorRub,04 | Wear,184.0,498.0,0.022,162.6841,1.10537,Wear,1
+SM_KOD_B03_S03_FloorRub.002,SM_KOD_B03_S03_FloorRub,04 | Wear,289.0,477.0,0.022,13.355,0.80082,Wear,1
+SM_KOD_B03_S03_FloorRub.003,SM_KOD_B03_S03_FloorRub,04 | Wear,237.0,308.0,0.022,83.1739,0.99157,Wear,1
+SM_KOD_B03_S03_FloorRub.004,SM_KOD_B03_S03_FloorRub,04 | Wear,332.0,346.0,0.022,92.9118,1.04065,Wear,1
+SM_KOD_B03_S03_FloorRub.005,SM_KOD_B03_S03_FloorRub,04 | Wear,307.0,67.0,0.022,9.6633,0.77491,Wear,1
+SM_KOD_B03_S03_FloorRub.006,SM_KOD_B03_S03_FloorRub,04 | Wear,151.0,378.0,98.015,-0.9385,0.34,Wear,1
+SM_KOD_B03_S03_FloorRub.007,SM_KOD_B03_S03_FloorRub,04 | Wear,204.0,378.0,98.015,1.6324,0.34,Wear,1
+SM_KOD_B03_S03_FloorRub.008,SM_KOD_B03_S03_FloorRub,04 | Wear,299.0,378.0,98.015,5.0212,0.34,Wear,1
+SM_KOD_B03_S03_FloorRub.009,SM_KOD_B03_S03_FloorRub,04 | Wear,317.0,378.0,98.015,4.1174,0.34,Wear,1
+SM_KOD_B03_S03_FruitJar,SM_KOD_B03_S03_FruitJar,04 | Stock,226.0,586.0,108.0,-0.6784,1.0,Inventory,1
+SM_KOD_B03_S03_FruitJar.001,SM_KOD_B03_S03_FruitJar,04 | Stock,275.0,585.0,157.0,-8.0369,1.0,Inventory,1
+SM_KOD_B03_S03_FruitJar.002,SM_KOD_B03_S03_FruitJar,04 | Stock,314.0,576.0,157.0,14.79,1.0,Inventory,1
+SM_KOD_B03_S03_FruitJar.003,SM_KOD_B03_S03_FruitJar,04 | Stock,334.0,569.0,157.0,-0.9236,1.0,Inventory,1
+SM_KOD_B03_S03_Herb,SM_KOD_B03_S03_Herb,04 | Stock,388.0,395.0,98.0,19.0,0.65,Inventory,1
+SM_KOD_B03_S03_Herb.001,SM_KOD_B03_S03_Herb,04 | Stock,89.0,116.0,74.0,60.0,0.55,Inventory,1
+SM_KOD_B03_S03_Herb.002,SM_KOD_B03_S03_Herb,04 | Stock,219.0,574.0,210.0,20.0,0.52,Inventory,1
+SM_KOD_B03_S03_Honey,SM_KOD_B03_S03_Honey,04 | Stock,275.0,569.0,108.0,5.9296,1.0,Inventory,1
+SM_KOD_B03_S03_Honey.001,SM_KOD_B03_S03_Honey,04 | Stock,314.0,582.0,59.0,-12.155,1.0,Inventory,1
+SM_KOD_B03_S03_Honey.002,SM_KOD_B03_S03_Honey,04 | Stock,327.0,577.0,59.0,-7.1238,1.0,Inventory,1
+SM_KOD_B03_S03_Honey.003,SM_KOD_B03_S03_Honey,04 | Stock,376.0,583.0,157.0,14.4601,1.0,Inventory,1
+SM_KOD_B03_S03_HouseCup,SM_KOD_B03_S03_HouseCup,04 | Stock,113.0,78.0,74.0,54.0,1.0,Inventory,1
+SM_KOD_B03_S03_HouseCup.001,SM_KOD_B03_S03_HouseCup,04 | Stock,98.0,283.0,74.0,191.0,1.0,Inventory,1
+SM_KOD_B03_S03_Inlay,SM_KOD_B03_S03_Inlay,04 | Fittings,100.0,370.0,95.1,0.0,1.0,,1
+SM_KOD_B03_S03_Inlay.001,SM_KOD_B03_S03_Inlay,04 | Fittings,200.0,370.0,95.1,0.0,1.0,,1
+SM_KOD_B03_S03_Inlay.002,SM_KOD_B03_S03_Inlay,04 | Fittings,300.0,370.0,95.1,0.0,1.0,,1
+SM_KOD_B03_S03_Jasmine,SM_KOD_B03_S03_Jasmine,04 | Stock,261.0,582.0,108.0,19.3525,1.0,Inventory,1
+SM_KOD_B03_S03_Jasmine.001,SM_KOD_B03_S03_Jasmine,04 | Stock,214.0,577.0,157.0,-1.9601,1.0,Inventory,1
+SM_KOD_B03_S03_Jasmine.002,SM_KOD_B03_S03_Jasmine,04 | Stock,247.0,587.0,157.0,3.6377,1.0,Inventory,1
+SM_KOD_B03_S03_LinenPad,SM_KOD_B03_S03_LinenPad,04 | Stock,25.0,319.0,45.0,9.0,1.0,Inventory,1
+SM_KOD_B03_S03_LinenPad.001,SM_KOD_B03_S03_LinenPad,04 | Stock,24.0,131.0,45.0,-3.0,1.0,Inventory,1
+SM_KOD_B03_S03_Magazine,SM_KOD_B03_S03_Magazine,04 | Fittings,160.0,405.0,98.0,0.0,1.0,,1
+SM_KOD_B03_S03_Oolong,SM_KOD_B03_S03_Oolong,04 | Stock,283.0,574.0,59.0,-15.6773,1.0,Inventory,1
+SM_KOD_B03_S03_Oolong.001,SM_KOD_B03_S03_Oolong,04 | Stock,282.0,583.0,108.0,1.0456,1.0,Inventory,1
+SM_KOD_B03_S03_Oolong.002,SM_KOD_B03_S03_Oolong,04 | Stock,233.0,578.0,157.0,-9.7015,1.0,Inventory,1
+SM_KOD_B03_S03_Oolong.003,SM_KOD_B03_S03_Oolong,04 | Stock,358.0,578.0,157.0,13.575,1.0,Inventory,1
+SM_KOD_B03_S03_Panel,SM_KOD_B03_S03_Panel,04 | Rear panels,200.0,560.0,0.0,0.0,1.0,RearPanels,1
+SM_KOD_B03_S03_Panel.001,SM_KOD_B03_S03_Panel,04 | Rear panels,300.0,560.0,0.0,0.0,1.0,RearPanels,1
+SM_KOD_B03_S03_Pot,SM_KOD_B03_S03_Pot,04 | Stock,388.0,395.0,98.0,19.0,0.65,Inventory,1
+SM_KOD_B03_S03_Pot.001,SM_KOD_B03_S03_Pot,04 | Stock,89.0,116.0,74.0,60.0,0.55,Inventory,1
+SM_KOD_B03_S03_Pot.002,SM_KOD_B03_S03_Pot,04 | Stock,219.0,574.0,210.0,20.0,0.52,Inventory,1
+SM_KOD_B03_S03_Pouch,SM_KOD_B03_S03_Pouch,04 | Stock,214.0,583.0,59.0,-13.7145,1.0,Inventory,1
+SM_KOD_B03_S03_Pouch.001,SM_KOD_B03_S03_Pouch,04 | Stock,255.0,580.0,59.0,4.4821,1.0,Inventory,1
+SM_KOD_B03_S03_Pouch.002,SM_KOD_B03_S03_Pouch,04 | Stock,316.0,583.0,108.0,18.9219,1.0,Inventory,1
+SM_KOD_B03_S03_Pouch.003,SM_KOD_B03_S03_Pouch,04 | Stock,357.0,582.0,108.0,-9.3755,1.0,Inventory,1
+SM_KOD_B03_S03_Press,SM_KOD_B03_S03_Press,04 | Fittings,176.0,397.0,98.0,0.0,1.0,,1
+SM_KOD_B03_S03_Printer,SM_KOD_B03_S03_Printer,04 | Fittings,359.0,410.0,98.0,0.0,1.0,,1
+SM_KOD_B03_S03_Rail,SM_KOD_B03_S03_Rail,04 | Fittings,200.0,560.0,0.0,0.0,1.0,,1
+SM_KOD_B03_S03_Rail.001,SM_KOD_B03_S03_Rail,04 | Fittings,300.0,560.0,0.0,0.0,1.0,,1
+SM_KOD_B03_S03_Refill,SM_KOD_B03_S03_Refill,04 | Stock,234.0,584.0,59.0,7.7807,1.0,Inventory,1
+SM_KOD_B03_S03_Refill.001,SM_KOD_B03_S03_Refill,04 | Stock,370.0,580.0,59.0,19.4482,1.0,Inventory,1
+SM_KOD_B03_S03_Refill.002,SM_KOD_B03_S03_Refill,04 | Stock,387.0,578.0,59.0,8.3003,1.0,Inventory,1
+SM_KOD_B03_S03_Refill.003,SM_KOD_B03_S03_Refill,04 | Stock,337.0,584.0,108.0,9.9321,1.0,Inventory,1
+SM_KOD_B03_S03_Relief0,SM_KOD_B03_S03_Relief0,04 | Fittings,399.7,274.0,137.0,-90.0,1.0,,1
+SM_KOD_B03_S03_Relief1,SM_KOD_B03_S03_Relief1,04 | Fittings,399.7,332.0,145.0,-90.0,1.0,,1
+SM_KOD_B03_S03_ServiceKit,SM_KOD_B03_S03_ServiceKit,04 | Fittings,0.0,0.0,0.0,0.0,1.0,,1
+SM_KOD_B03_S03_Stack15,SM_KOD_B03_S03_Stack15,04 | Stock,167.5,428.0,100.15,13.0,1.0,Inventory,1
+SM_KOD_B03_S03_Stack7,SM_KOD_B03_S03_Stack7,04 | Stock,167.5,413.0,100.15,-10.0,1.0,Inventory,1
+SM_KOD_B03_S03_TeaJar,SM_KOD_B03_S03_TeaJar,04 | Stock,213.0,571.0,108.0,15.4046,1.0,Inventory,1
+SM_KOD_B03_S03_TeaJar.001,SM_KOD_B03_S03_TeaJar,04 | Stock,234.0,570.0,108.0,17.143,1.0,Inventory,1
+SM_KOD_B03_S03_TeaJar.002,SM_KOD_B03_S03_TeaJar,04 | Stock,285.0,571.0,157.0,-6.0646,1.0,Inventory,1
+SM_KOD_B03_S03_TeaJar.003,SM_KOD_B03_S03_TeaJar,04 | Stock,384.0,577.0,108.0,-12.523,1.0,Inventory,1
+SM_KOD_B03_S03_TeaJar.004,SM_KOD_B03_S03_TeaJar,04 | Stock,327.0,586.0,157.0,-12.2556,1.0,Inventory,1
+SM_KOD_B03_S03_Tools,SM_KOD_B03_S03_Tools,04 | Stock,292.0,412.0,98.85,13.0,1.0,Inventory,1

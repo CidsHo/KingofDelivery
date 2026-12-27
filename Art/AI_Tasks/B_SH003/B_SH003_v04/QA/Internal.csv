@@ -1,0 +1,12 @@
+Order,PartA,PartB,TriangleContacts,PlannedSupport,VerticalGap_mm
+036,Bag,Ticket,0,0,
+037,Cup,Tray,0,0,
+037,Cup,Cup2,0,0,
+037,Cup,Receipt,0,0,
+037,Cup,Holder,0,0,
+037,Cup2,Tray,0,0,
+037,Cup2,Receipt,0,0,
+037,Cup2,Holder,0,0,
+037,Receipt,Tray,0,0,
+037,Holder,Tray,0,0,
+037,Holder,Receipt,0,1,0.001446
