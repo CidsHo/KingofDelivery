@@ -1,0 +1,232 @@
+{
+ "Gleditsia0": [
+  "SM_KOD_Gleditsia0",
+  8228,
+  1
+ ],
+ "Gleditsia1": [
+  "SM_KOD_Gleditsia1",
+  8228,
+  1
+ ],
+ "Planter21": [
+  "SM_KOD_Planter21",
+  26264,
+  2
+ ],
+ "binder_notebook": [
+  "SM_KOD_PH_binder_notebook",
+  9021,
+  7
+ ],
+ "binder_notebook_closed": [
+  "SM_KOD_PH_binder_notebook_closed",
+  9056,
+  5
+ ],
+ "carrot_cake": [
+  "SM_KOD_PH_carrot_cake",
+  13790,
+  5
+ ],
+ "croissant": [
+  "SM_KOD_PH_croissant",
+  1990,
+  13
+ ],
+ "desk_lamp_arm_01": [
+  "SM_KOD_PH_desk_lamp_arm_01",
+  24102,
+  7
+ ],
+ "hamburger_buns_01": [
+  "SM_KOD_PH_hamburger_buns_01",
+  3888,
+  6
+ ],
+ "hamburger_buns_02": [
+  "SM_KOD_PH_hamburger_buns_02",
+  3950,
+  6
+ ],
+ "hamburger_buns_03": [
+  "SM_KOD_PH_hamburger_buns_03",
+  3750,
+  2
+ ],
+ "office_notepads_a4_a": [
+  "SM_KOD_PH_office_notepads_a4_a",
+  120,
+  2
+ ],
+ "office_notepads_a4_b": [
+  "SM_KOD_PH_office_notepads_a4_b",
+  120,
+  2
+ ],
+ "office_notepads_a4_c": [
+  "SM_KOD_PH_office_notepads_a4_c",
+  120,
+  9
+ ],
+ "office_notepads_a4_stack": [
+  "SM_KOD_PH_office_notepads_a4_stack",
+  12,
+  1
+ ],
+ "office_notepads_note_sheet": [
+  "SM_KOD_PH_office_notepads_note_sheet",
+  120,
+  0
+ ],
+ "office_notepads_note_stack": [
+  "SM_KOD_PH_office_notepads_note_stack",
+  12,
+  8
+ ],
+ "office_notepads_sticky_sheet": [
+  "SM_KOD_PH_office_notepads_sticky_sheet",
+  18,
+  5
+ ],
+ "office_notepads_sticky_stack": [
+  "SM_KOD_PH_office_notepads_sticky_stack",
+  12,
+  9
+ ],
+ "office_notepads_yellow_pad": [
+  "SM_KOD_PH_office_notepads_yellow_pad",
+  12,
+  2
+ ],
+ "office_notepads_yellow_sheet": [
+  "SM_KOD_PH_office_notepads_yellow_sheet",
+  120,
+  0
+ ],
+ "potted_plant_01": [
+  "SM_KOD_PH_potted_plant_01",
+  176226,
+  6
+ ],
+ "potted_plant_02": [
+  "SM_KOD_PH_potted_plant_02",
+  69806,
+  7
+ ],
+ "potted_plant_04": [
+  "SM_KOD_PH_potted_plant_04",
+  8929,
+  9
+ ],
+ "strawberry_chocolate_cake": [
+  "SM_KOD_PH_strawberry_chocolate_cake",
+  27054,
+  4
+ ],
+ "Cup": [
+  "SM_KOD_CDL_Cup_Lite_v02",
+  1788,
+  10
+ ],
+ "Bag": [
+  "SM_KOD_CDL_Bag_Lite_v02",
+  4158,
+  1
+ ],
+ "Book09": [
+  "Book09",
+  284,
+  0
+ ],
+ "Book08": [
+  "Book08",
+  236,
+  0
+ ],
+ "Book07": [
+  "Book07",
+  170,
+  0
+ ],
+ "Book06": [
+  "Book06",
+  278,
+  0
+ ],
+ "Book05": [
+  "Book05",
+  188,
+  0
+ ],
+ "Book04": [
+  "Book04",
+  230,
+  0
+ ],
+ "Book03": [
+  "Book03",
+  272,
+  0
+ ],
+ "Book02": [
+  "Book02",
+  218,
+  0
+ ],
+ "Book01": [
+  "Book01",
+  170,
+  0
+ ],
+ "Book00": [
+  "Book00",
+  290,
+  0
+ ],
+ "Skyline0": [
+  "SM_KOD_Skyline0",
+  5608,
+  5
+ ],
+ "Skyline1": [
+  "SM_KOD_Skyline1",
+  9928,
+  11
+ ],
+ "Skyline2": [
+  "SM_KOD_Skyline2",
+  4114,
+  10
+ ],
+ "Skyline3": [
+  "SM_KOD_Skyline3",
+  7750,
+  2
+ ],
+ "Skyline4": [
+  "SM_KOD_Skyline4",
+  9700,
+  5
+ ],
+ "Skyline5": [
+  "SM_KOD_Skyline5",
+  7786,
+  6
+ ],
+ "Skyline6": [
+  "SM_KOD_Skyline6",
+  13576,
+  11
+ ],
+ "Skyline7": [
+  "SM_KOD_Skyline7",
+  5392,
+  10
+ ],
+ "Espresso2": [
+  "SM_KOD_Espresso2",
+  2650,
+  1
+ ]
+}

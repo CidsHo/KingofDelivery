@@ -1,0 +1,11 @@
+{
+"Portal":["云庭园  A 座","T O W E R     A"],
+"Lifts":["A","办公电梯","OFFICE LIFTS   →"],
+"Menu":["今天的咖啡","BEAN + BUN","咖啡","COFFEE","烘焙","BAKERY","单份","CUP","每日手作","BAKED HERE"],
+"Drinks":[["美式","Americano","16"],["燕麦拿铁","Oat latte","26"],["澳白","Flat white","22"],["冰滴咖啡","Cold brew","24"],["热可可","Hot chocolate","23"]],
+"Baked":[["海盐可颂","Croissant","12"],["芝麻餐包","Sesame roll","6"],["胡萝卜蛋糕","Carrot cake","48"],["草莓巧克力","Berry cake","56"]],
+"Labels":[["白桃","PEACH","春季限定","TEA"],["青柠","LIME","轻气泡","SODA"],["乌龙","OOLONG","原叶萃取","TEA"],["燕麦","OAT","谷物饮品","OAT"],["柑橘","CITRUS","橙味饼干","BITES"]],
+"Prices":[["青柠","Lime","5"],["白桃","Peach","6"],["燕麦","Oat","8"],["乌龙","Oolong","4"]],
+"Screen":["东立面","园区标准层","云庭园","EAST ELEVATION","TYPICAL PLAN","SITE STUDY","A  /  12","01    02    03","1 : 200","REV  07","2026.12"],
+"Programme":["接待","RECEPTION","01","研究","STUDY","02","深化","DETAIL","03"]
+}
