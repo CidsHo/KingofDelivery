@@ -1,0 +1,2 @@
+Busy=0, X=-33 mm, 249968 triangles, 1207, 会议室, Meeting Room, 空闲, Available
+Busy=1, X=-69 mm, 242796 triangles, 1207, 会议室, Meeting Room, 使用中, In use
