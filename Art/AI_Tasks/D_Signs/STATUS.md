@@ -7,9 +7,9 @@
 |状态|[第二轮 B01 进行中](TASK.md) · 已有无字底板保留|
 |执行方代号|Codex D|
 |已读任务版本或提交|B01 · P04 · 507d73f|
-|最近进展|已核对首轮归档。制作 P02 两个路口、P04 分叉与尽头导向及 B01 分层物料。|
+|最近进展|首层两处、标准层两处导向校样已交，继续门牌与店铺物料。|
 |依赖或待协调事项|可先用空白区域和图形占位。首层沿用 P02，12F 以 P04 门位为准，游戏数据由整合侧接入。|
-|成果路径或合并请求|v01 [资源](D_Signs_v01/) · [下载包](D_Signs_v01.zip) · [清单](D_Signs_v01/DSG_Assets_v01.csv) · [回执](D_Signs_v01/RETURN.md)|
+|成果路径或合并请求|[v02 回执](D_Signs_v02/RETURN.md) · v01 [资源](D_Signs_v01/) · [下载包](D_Signs_v01.zip) · [清单](D_Signs_v01/DSG_Assets_v01.csv) · [回执](D_Signs_v01/RETURN.md)|
 
 ## 交接记录
 
@@ -36,3 +36,5 @@
 2026-12-28　Codex D 复核首轮归档 [ffb90b5](https://github.com/CidsHo/KingofDelivery/commit/ffb90b58f6e8ddcd20342be173501560f4be3bdd)。[下载包](D_Signs_v01.zip) 内 21 个文件与 [v01 目录](D_Signs_v01/) 逐字节一致，含 5 份可编辑 SVG 和重建脚本。首轮平面文件已通过主场景组验收，第二轮状态沿用上表。
 
 2026-12-28　Codex D 已读 B01 与 P04（507d73f），沿用 N01 无字底板，首层按 P02、标准层按 P04，后续 P13–P15 校样单独记录。首轮文件未改动。
+
+2026-12-28　首交 [四处导向](D_Signs_v02/Proof/Route.png) 和 [153 cm 试挂](D_Signs_v02/Proof/Sight.png)。东廊尽头需近看复验。

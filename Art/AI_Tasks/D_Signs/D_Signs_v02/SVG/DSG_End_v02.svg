@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440mm" height="320mm" viewBox="0 0 1440 320">
+<g id="Base" inkscape:groupmode="layer" inkscape:label="Base"><rect x="0" y="0" width="1440" height="320" fill="#123D39" rx="0"/></g>
+<g id="Arrow" inkscape:groupmode="layer" inkscape:label="Arrow"><g transform="translate(164 160) rotate(0) scale(1.18)"><path d="M80 0H-80M-15 -65L-80 0L-15 65" stroke="#F6C572" fill="none" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<g id="NumberStudio" inkscape:groupmode="layer" inkscape:label="NumberStudio"><text x="601" y="245" font-size="229" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">1206</text></g>
+<g id="Zh" inkscape:groupmode="layer" inkscape:label="Zh"><text x="1150" y="150" font-size="90" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">设计工作室</text></g>
+<g id="En" inkscape:groupmode="layer" inkscape:label="En"><text x="1150" y="241" font-size="66" font-family="Noto Sans CJK SC" font-weight="400" fill="#FFF9E6" text-anchor="middle">Design Studio</text></g>
+</svg>

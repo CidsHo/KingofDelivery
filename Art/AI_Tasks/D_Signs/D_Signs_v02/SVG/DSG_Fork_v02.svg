@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="2000mm" height="340mm" viewBox="0 0 2000 340">
+<g id="Base" inkscape:groupmode="layer" inkscape:label="Base"><rect x="0" y="0" width="2000" height="340" fill="#123D39" rx="0"/><rect x="45" y="168" width="1910" height="4" fill="#59827A" rx="0"/></g>
+<g id="ArrowStudio" inkscape:groupmode="layer" inkscape:label="ArrowStudio"><g transform="translate(148 85) rotate(0) scale(0.68)"><path d="M80 0H-80M-15 -65L-80 0L-15 65" stroke="#F6C572" fill="none" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<g id="NumberStudio" inkscape:groupmode="layer" inkscape:label="NumberStudio"><text x="522" y="137" font-size="146" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">1206</text></g>
+<g id="ZhStudio" inkscape:groupmode="layer" inkscape:label="ZhStudio"><text x="1360" y="80" font-size="78" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">设计工作室</text></g>
+<g id="EnStudio" inkscape:groupmode="layer" inkscape:label="EnStudio"><text x="1360" y="143" font-size="53" font-family="Noto Sans CJK SC" font-weight="400" fill="#FFF9E6" text-anchor="middle">Design Studio</text></g>
+<g id="ArrowMeeting" inkscape:groupmode="layer" inkscape:label="ArrowMeeting"><g transform="translate(148 255) rotate(90) scale(0.68)"><path d="M80 0H-80M-15 -65L-80 0L-15 65" stroke="#F6C572" fill="none" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<g id="NumberMeeting" inkscape:groupmode="layer" inkscape:label="NumberMeeting"><text x="522" y="307" font-size="146" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">1207</text></g>
+<g id="ZhMeeting" inkscape:groupmode="layer" inkscape:label="ZhMeeting"><text x="1360" y="250" font-size="78" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">会议室</text></g>
+<g id="EnMeeting" inkscape:groupmode="layer" inkscape:label="EnMeeting"><text x="1360" y="313" font-size="53" font-family="Noto Sans CJK SC" font-weight="400" fill="#FFF9E6" text-anchor="middle">Meeting Room</text></g>
+</svg>

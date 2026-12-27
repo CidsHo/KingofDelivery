@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="2560mm" height="682mm" viewBox="0 0 2560 682">
+<g id="Base" inkscape:groupmode="layer" inkscape:label="Base"><rect x="0" y="0" width="2560" height="682" fill="#123D39" rx="0"/></g>
+<g id="Lift" inkscape:groupmode="layer" inkscape:label="Lift"><g transform="translate(2090 341) rotate(0) scale(1.43)"><path d="M-121 -125H121V125H-121Z" stroke="#FFF9E6" fill="none" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-46" cy="-48" r="23" fill="#FFF9E6"/><rect x="-68" y="-10" width="44" height="90" fill="#FFF9E6" rx="8"/><circle cx="46" cy="-48" r="23" fill="#FFF9E6"/><rect x="24" y="-10" width="44" height="90" fill="#FFF9E6" rx="8"/></g></g>
+<g id="Arrow" inkscape:groupmode="layer" inkscape:label="Arrow"><g transform="translate(460 341) rotate(0) scale(2.65)"><path d="M80 0H-80M-15 -65L-80 0L-15 65" stroke="#F6C572" fill="none" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<g id="Zh" inkscape:groupmode="layer" inkscape:label="Zh"><text x="1280" y="352" font-size="340" font-family="Noto Sans CJK SC" font-weight="700" fill="#FFF9E6" text-anchor="middle">A 座</text></g>
+<g id="En" inkscape:groupmode="layer" inkscape:label="En"><text x="1280" y="567" font-size="178" font-family="Noto Sans CJK SC" font-weight="400" fill="#FFF9E6" text-anchor="middle">Tower A</text></g>
+</svg>
