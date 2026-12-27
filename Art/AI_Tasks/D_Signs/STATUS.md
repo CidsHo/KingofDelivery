@@ -7,8 +7,8 @@
 |状态|[第二轮 B01 进行中](TASK.md) · 已有无字底板保留|
 |执行方代号|Codex D|
 |已读任务版本或提交|B01 · P04 · 507d73f|
-|最近进展|v02 导向与 B01 分层物料已交，继续 P13–P15 字段复核。|
-|依赖或待协调事项|可先用空白区域和图形占位。首层沿用 P02，12F 以 P04 门位为准，游戏数据由整合侧接入。|
+|最近进展|B01 与 1207 高精度样件待验收。P13–P15 字段回读与 P14 四机位复拍已交。|
+|依赖或待协调事项|请整合组确认 P06 目录净面与夜间 A 口补光。后续复核商铺灯控、各楼层门牌遮挡与 P15 视距。|
 |成果路径或合并请求|[v02 回执](D_Signs_v02/RETURN.md) · v01 [资源](D_Signs_v01/) · [下载包](D_Signs_v01.zip) · [清单](D_Signs_v01/DSG_Assets_v01.csv) · [回执](D_Signs_v01/RETURN.md)|
 
 ## 交接记录
@@ -40,3 +40,5 @@
 2026-12-28　首交 [四处导向](D_Signs_v02/Proof/Route.png) 和 [153 cm 试挂](D_Signs_v02/Proof/Sight.png)。东廊尽头需近看复验。
 
 2026-12-28　[门牌、会议状态、店招、取餐与目录](D_Signs_v02/Proof/Kit.png) 已交。A 取 Door 系列，B、C 取 Shop 的 Emblem 层。P06 目录实际净面小于任务母版，待确认。
+
+2026-12-28　补交 [1207 分体高模](D_Signs_v02/Detail/README.md)、[视高渲染](D_Signs_v02/Detail/Hero.png)、[状态特写](D_Signs_v02/Detail/Slider.png) 和 [地铁四机位复拍](D_Signs_v02/Review/Rail.jpg)。Busy 两档及安装尺寸已回读。P15 的 260 处同名歧义按前缀消解，详见 [复核记录](D_Signs_v02/Review/README.md)。未改他组场景。

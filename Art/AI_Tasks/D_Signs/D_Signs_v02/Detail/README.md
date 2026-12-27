@@ -1,5 +1,7 @@
 # 1207 会议室 · 高精度近景试件
 
+[走廊视高](Hero.png) · [滑块特写](Slider.png)
+
 [Blender 母版](DSG_Meeting_v02.blend) · [结构与状态测试](Checks.txt)
 
 ### 装配

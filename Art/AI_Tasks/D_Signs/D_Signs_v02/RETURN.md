@@ -33,3 +33,13 @@ West 沿用 P02 direction.py 净面，North 暂沿用同规格。Fork 和 End �
 |Directory|120×145 · 1440×1740|P04 北上示意，双梯、读图点、路径、箭头、目标分组。读图点暂按 P06 目录前约 65 cm。仅表示寻路，不作疏散依据|
 
 门号与功能分两块按高度组合。店名使用 Adobe Noto Serif CJK SC Bold 2.003，SIL OFL 1.1，来源同上。店徽矢量读取 v01，未改首轮。16 份源稿、79 个输出图层、36 个文字及数据字段。运行 `python verify.py` 复核合成与关字逐像素一致、透明通道、文字宽度和越界。100 px 宽以四位号和形状为主，功能小字需近看。无三维尺寸改动。P06 场景目录净面仅 106.9×131.6 cm，安装 120×145 cm 母版前请整合组确认留边，勿直接拉伸。
+
+## 近景精度与场景校对
+
+[1207 高精度 Blender 母版](Detail/DSG_Meeting_v02.blend) · [安装与操作](Detail/README.md) · [153 cm 视高](Detail/Hero.png) · [状态滑块近景](Detail/Slider.png)
+
+本次按近景评审需求新增独立试件，未替换 A 组底板。使用拉丝金属、内嵌压条、独立圆角、凹槽、十字紧固件和滑轨。开关行程 36 mm，Busy 驱动中英文及位置。高模仅供近景和后续烘焙，未做引擎端优化。图案仍保留平面无阴影版本。近景图在渲染后运行 `bash clean.sh Detail/Hero.png Detail/Slider.png` 降噪。
+
+[场景复核记录](Review/README.md) · [地铁原样、调整及关字](Review/Rail.jpg) · [八个门牌机位](Review/DoorCameras.csv) · [文字绑定](Review/Placement.csv)
+
+已完成 P13 房间与开放数据检查、P14 地铁四机位复拍、P15 两套词库逐对象匹配。尚需整合场景验证 P05 店灯与底板分别关闭、P13 八个门位实景遮挡、P15 商铺与限高牌视距。未更改项目主词表、业务数据或其他组的模型。
