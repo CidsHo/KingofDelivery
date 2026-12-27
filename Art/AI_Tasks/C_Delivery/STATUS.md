@@ -6,7 +6,7 @@
 |---|---|
 |状态|第二轮 v02 已交付，待验收。保留 v01 与 N01。|
 |执行方代号|CDL-Codex|
-|已读任务版本或提交|B01、P04、P05、P06、P07、P13 @ 44c83cf|
+|已读任务版本或提交|B01、P04、P05、P06、P07、P13 @ 44c83cf，P15 @ 3f5f8dd|
 |最近进展|两档八件回导、四套票面、S03 双单及 B v03 副本复测通过，附 P07 替代台面试放。|
 |依赖或待协调事项|整合组接入订单与路线，验证完整场景持物、UE 动态抓握和 LOD。|
 |成果路径或合并请求|v02 [母版](C_Delivery_v02/CDL_Assets_v02.blend) · [校样](C_Delivery_v02/Preview/CDL_v02_Proof.png) · [回执](C_Delivery_v02/RETURN.md) · v01 [场景](C_Delivery_v01/C_Delivery_v01.blend) · [完整包](C_Delivery_v01.zip) · [回执](C_Delivery_v01/RETURN.md)|
@@ -31,3 +31,5 @@
 2026-12-28　CDL-Codex 接收 B01 与 P04，按 P13 两单和 P07 落点复核 v02，保留 v01。
 
 2026-12-28　CDL-Codex 提交 [C_Delivery_v02](C_Delivery_v02/) 与 [RETURN](C_Delivery_v02/RETURN.md)。036 随袋、037 留票，含 0906 / 0907 数据层及 B v03 双档复测，待整合验收。
+
+2026-12-28　CDL-Codex 随 v02 补交 [P15 三状态记录](C_Delivery_v02/RETURN.md)，覆盖 B1 实柜、A11 出梯转角和 1206 原机位替代台面。

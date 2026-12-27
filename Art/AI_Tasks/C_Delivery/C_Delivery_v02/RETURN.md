@@ -51,3 +51,13 @@ P05 [灯控实录](Checks/Lighting.csv) 使用同机位、固定曝光 −1.48�
 ## 源文件与复现
 
 在完整仓库副本中运行 `bash Source/build.sh` 会重建同名产物。使用 Blender 4.3.2、Inkscape、Python 3、NumPy、Pillow、oidn 0.2.1。依赖项目 C v01、B v02/v03、D v01、A11_P1、Bilingual 与 Park_05/13。项目网格、店徽、文案与脚本沿用 KingofDelivery 仓库授权范围。轻量网格、冷凝及校样源件随包。字体 Noto Sans CJK SC（Google / Adobe，SIL OFL 1.1）需本地安装，仅修改矢量文字时使用。Intel Open Image Denoise（Apache 2.0）用于预览。未捆绑字体或软件。
+
+## P15 增补 · 3f5f8dd
+
+对照 [Board02](../../../Park_15/Board02.jpg)、Market、staging.py 和 South 路线，视高 1.53 m。仓库版 [P15 说明](../../../Park_15/README.md) 中 12F 为替身，未提供完整 Walk 库。以下区分实景和替代测试，未改交付台、门轴或园区文件。036 票保持独立网格。原图板未给取袋和转角特写，两处依据实际柜台与路线增设机位。
+
+1. [B1 取袋](Preview/CDL_v02_P15B1.png) 用 P15 Market 的 Unit tea counter，在内存副本去掉原简袋，沿原前袋底心 (−22.900,−36.915,−5.039) m 放置，实台面 [152/152、88/88](Checks/P15_B1.csv) 点支撑。票与收银机分开可见。此处不替代 P13 南街 S03 取件点。
+2. [乘梯后转角](Preview/CDL_v02_P15Turn.png) 用 A11_P1 走廊，取 12F 路点 (−12,−29)，由南转东，袋底高 90 cm，假设前伸 45、右偏 18 cm。向前看提绳位于右下方，票面出画，[低头看袋](Preview/CDL_v02_P15TurnLook.png) 复核同一持握位置。[转角包围盒](Checks/P15_Sweep.csv) 按手持偏距加袋票半对角线外扩 0.645 m，A11 静态网格包围盒无候选重叠。未含手臂和角色动画。
+3. [1206 放袋](Preview/CDL_v02_P15Handoff.png) 复用 P15 Handoff 的 20 mm 镜头、位置和朝向，使用 Fit 柜面替身。[两档底点](Checks/P15_Handoff.csv) 全部支撑，袋与票均入画。未复测完整包中的打印机、文件夹和移动座椅。
+
+复建增补图需同仓库 Park_15/Blocks/Market.blend 和 A11_P1/A_OF011_v01.blend，脚本见 [p15.py](Source/p15.py) 与 [sweep.py](Source/sweep.py)。

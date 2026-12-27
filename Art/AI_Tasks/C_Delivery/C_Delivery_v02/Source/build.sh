@@ -16,3 +16,6 @@ blender -b CDL_Fit_v02.blend --python-exit-code 1 -P Source/check.py
 SAMPLES=5 SIZE=88 blender -b CDL_S03_Near_v02.blend --python-exit-code 1 -P Source/shots.py -- 36Shop 37Shop 36Day 36Night 37Day 37Night 36Floor09 37Floor09 36Eye 37Eye
 python3 Source/finish.py "$OUT" 0
 python3 Source/proof.py
+
+bash Source/p15.sh
+blender -b ../../A_OF012/A_OF011_v01/A11_P1/A_OF011_v01.blend --python-exit-code 1 -P Source/sweep.py
