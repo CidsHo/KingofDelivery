@@ -1,0 +1,42 @@
+[
+  {
+    "name": "A01",
+    "bytes": 2614300,
+    "meshes": 4,
+    "meshNodes": 13,
+    "textureCount": 9,
+    "uniqueTriangles": 32246,
+    "sceneTriangles": 40736,
+    "cameras": 3
+  },
+  {
+    "name": "A12",
+    "bytes": 3561008,
+    "meshes": 11,
+    "meshNodes": 147,
+    "textureCount": 11,
+    "uniqueTriangles": 47776,
+    "sceneTriangles": 272310,
+    "cameras": 5
+  },
+  {
+    "name": "Concourse",
+    "bytes": 6450228,
+    "meshes": 9,
+    "meshNodes": 23,
+    "textureCount": 17,
+    "uniqueTriangles": 58380,
+    "sceneTriangles": 111700,
+    "cameras": 5
+  },
+  {
+    "name": "Platform",
+    "bytes": 2443052,
+    "meshes": 2,
+    "meshNodes": 4,
+    "textureCount": 8,
+    "uniqueTriangles": 13500,
+    "sceneTriangles": 18204,
+    "cameras": 3
+  }
+]

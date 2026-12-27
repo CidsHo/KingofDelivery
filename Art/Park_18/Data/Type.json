@@ -1,0 +1,82 @@
+{
+  "route": [
+    "云庭园",
+    "YUNTING PARK"
+  ],
+  "east": [
+    "东桥",
+    "EAST BRIDGE"
+  ],
+  "terminal1": [
+    "南湾",
+    "SOUTH BAY"
+  ],
+  "terminal2": [
+    "水岸",
+    "WATERFRONT"
+  ],
+  "out": [
+    "出口",
+    "WAY OUT"
+  ],
+  "platform": [
+    "站台",
+    "PLATFORM"
+  ],
+  "mall": [
+    "商场",
+    "MALL"
+  ],
+  "station": [
+    "云庭园站",
+    "YUNTING PARK STATION"
+  ],
+  "visitor": [
+    "",
+    "VISITORS"
+  ],
+  "security": [
+    "",
+    "ACCESS"
+  ],
+  "conv": [
+    "",
+    "DAY / 24"
+  ],
+  "cafe": [
+    "",
+    "BEAN + BUN"
+  ],
+  "open": [
+    "",
+    "1206"
+  ],
+  "meet": [
+    "",
+    "1207"
+  ],
+  "tower": [
+    "A 座",
+    "TOWER A"
+  ],
+  "coffee": [
+    "咖啡",
+    "COFFEE"
+  ],
+  "tea": [
+    "茶",
+    "TEA"
+  ],
+  "bakery": [
+    "烘焙",
+    "BAKERY"
+  ],
+  "line": [
+    "线路",
+    "LINE"
+  ],
+  "confirm": [
+    "通过",
+    "06 / OK"
+  ]
+}

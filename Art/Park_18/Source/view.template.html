@@ -1,0 +1,212 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>云庭园 · P18 空间校核</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#14201f;color:#ebefe8;font:14px/1.5 system-ui,sans-serif}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}button,select,a{background:#213632eb;color:inherit;border:1px solid #80998d77;border-radius:5px;padding:.58em .78em;font:inherit;cursor:pointer}button:hover,select:hover,a:hover{background:#47665b}button[aria-pressed=true]{background:#e8cd8f;color:#162827}header,footer{position:absolute;display:flex;align-items:center;gap:6px;left:2.4vw;max-width:95vw;flex-wrap:wrap}header{top:2.4vh}footer{bottom:2.5vh}b,.tag{background:#142521eb;border-radius:5px;padding:.6em .85em}b{letter-spacing:.09em}#info{opacity:.94}#error{position:absolute;left:4vw;top:35%;background:#122820;padding:1em;max-width:90vw}#pad{display:grid;grid-template-columns:repeat(3,44px);gap:2px;position:absolute;right:3vw;bottom:2.5vh}#pad button{touch-action:none;height:40px}#pad button:first-child{grid-column:2/4;width:44px}small{opacity:.8} @media(max-width:820px){body{font-size:12px}footer{max-width:55vw}#info{display:none}header b{display:none}header{gap:3px}}</style>
+<canvas id="stage"></canvas>
+<header><b>P18　云庭园</b><button id="onboard">光照图与平面</button><div id="tabs"></div><select id="spots" aria-label="机位"></select><button id="home">复位</button><button id="people" aria-pressed="true">1.75 m 人模</button><button id="night">夜间</button><button id="save">导出 GLB</button></header>
+<footer><span class="tag" id="metric"></span><span class="tag" id="info">拖动环视　WASD 移动　Q / E 升降　← → 切换机位　<small>自由观察，无碰撞</small></span></footer>
+<div id="pad"><button data-key="w">↑</button><button data-key="a">←</button><button data-key="s">↓</button><button data-key="d">→</button></div>
+<div id="error" hidden></div>
+<script>'use strict';(()=>{
+/*SCENE*/
+const el=id=>document.getElementById(id),stage=el('stage'),spots=el('spots')
+try{
+const gl=stage.getContext('webgl2',{antialias:true,alpha:false})
+if(!gl)throw Error('需要支持 WebGL 2 的浏览器。仓库 README 中提供静态视图。')
+const program=gl.createProgram()
+function shader(type,src){let sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(program,sh)}
+shader(gl.VERTEX_SHADER,`#version 300 es
+layout(location=0) in vec3 pos;
+layout(location=1) in vec3 normal;
+layout(location=2) in vec2 tc;
+uniform vec3 offset,eye,forward,rightward,up;
+uniform vec2 spin,lens;
+out vec3 point,norm;
+out vec2 uv;
+void main(){
+mat2 b=mat2(spin.x,spin.y,-spin.y,spin.x);
+point=vec3(b*pos.xy,pos.z)+offset;
+norm=vec3(b*normal.xy,normal.z);
+uv=tc;
+vec3 d=point-eye;
+float z=dot(forward,d);
+gl_Position=vec4(dot(rightward,d)*lens.x,dot(up,d)*lens.y,z*1.0004-.080016,z);
+}`)
+shader(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;
+uniform vec3 eye;
+uniform vec4 albedo;
+uniform vec4 coeff;
+uniform float mode,night;
+uniform sampler2D tex;
+in vec3 point,norm;
+in vec2 uv;
+out vec4 outColor;
+void main(){
+vec3 n=normalize(norm)*(gl_FrontFacing?1.:-1.);
+vec3 V=normalize(eye-point),r=reflect(-V,n);
+float rim=pow(1.-abs(clamp(dot(V,n),-1.,1.)),4.);
+float X=point.x,Y=point.y,Z=point.z;
+float l=.69+.245*n.z+.115*n.x-.092*n.y;
+float warm=.018;
+if(mode<1.5){
+float w=clamp(exp((X-(mode<.5?-1.:6.))*.14)+exp(((mode<.5?-36.:-41.)-Y)*.15),0.,1.35);
+l+=(.21*w+.093*n.x-.078*n.y)*(1.-night);
+l*=1.-.31*night;
+if(mode<.5){
+float a=X+.62*Y-1.3*Z;
+float sunshine=clamp((-27.-Y+Z)*.39,0.,1.)*clamp((X+18.)*.52,0.,1.);
+l+=sunshine*clamp(1.78-abs(sin(a*1.44))*1.8,0.,1.)*max(0.,.25*n.x-.59*n.y+.66*n.z)*.46*(1.-night);
+l+=.12*exp(-.55*(Y+21.2)*(Y+21.2));
+}else{
+l+=.046*cos((Y+23.92)*1.01);
+}
+warm+=night*.063;
+}else{l+=.063+.076*cos((Y-.26)*1.83)+.062*cos(X*1.07);warm=Y<-.32?.057:-.008;}
+l-=.1*exp(-max(Z,0.)*3.)*(1.-abs(n.z));
+float band=sin(r.x*9.1-r.y*2.+r.z*5.);
+l+=coeff.x*(.14*band+.23*r.z-.065);
+float shine=coeff.x*(.12+.14*rim+.24*pow(abs(band),12.)+.29*pow(max(r.z,0.),8.));
+if(coeff.y>0.)l=max(l,.91+coeff.y*.49);
+vec3 base=albedo.rgb*texture(tex,uv).rgb;
+float alpha=albedo.a;
+if(alpha<1.){shine+=rim*.28+.04;l=.95;alpha+=.18*rim;}
+vec3 c=base*l*vec3(1.+warm,1.,1.-warm)+shine+.012;
+c=mix(c,vec3(.72,.8,.83)*(1.-night*.82),smoothstep(15.,90.,distance(eye,point))*.46);
+outColor=vec4(c,alpha);
+}`)
+gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program))
+gl.useProgram(program)
+const loc={},U=n=>loc[n]??=gl.getUniformLocation(program,n),buffer=(target,arr)=>{gl.bindBuffer(target,gl.createBuffer());gl.bufferData(target,arr,gl.STATIC_DRAW)}
+let calls={},texs={}
+for(let [id,k] of Object.entries(kit)){
+ calls[id]=[]
+ for(let [key,g] of Object.entries(k.pr)){
+ let vao=gl.createVertexArray();gl.bindVertexArray(vao)
+ buffer(gl.ARRAY_BUFFER,new Float32Array(g.v));buffer(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(g.f))
+ for(let a=0;a<3;a++){gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,a==2?2:3,gl.FLOAT,false,32,a*12)}
+ let m=mats[key],img=m.img||'white'
+ if(!texs[img]){
+ let t=texs[img]=gl.createTexture(),im=images[img]||{w:1,h:1,p:new Uint8Array([255,255,255])}
+ gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1)
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,im.w,im.h,0,gl.RGB,gl.UNSIGNED_BYTE,im.p)
+ gl.generateMipmap(gl.TEXTURE_2D)
+ }
+ calls[id].push({vao,size:g.f.length,color:[...rgb(m.c).map(x=>x/255),m.a],coeff:[m.m,m.e,m.r,0],tex:texs[img]})
+ }
+}
+let titles={A01:['A 座大堂','22 × 16 m · 净高 8.60 m'],A12:['办公层','36 工位 · 12 席会议'],Concourse:['站厅','宽闸 1.03 m · 两间闸外店'],Platform:['站台','三跨屏蔽门 · 平面线路图']}
+let S,idx=0,eye,yaw,pitch,focal,night=0,people=true,dirty=true,drag=null,keys={},buttons={}
+function selectView(i){
+ idx=(i+S.cams.length)%S.cams.length;spots.value=String(idx)
+ let [name,p,t,f]=S.cams[idx],d=sub(t,p);eye=p.slice();focal=f
+ yaw=Math.atan2(d[0],d[1]);pitch=Math.atan2(d[2],Math.hypot(...d.slice(0,2)));dirty=true
+}
+function selectSpace(k){
+ S=scenes[k];spots.replaceChildren()
+ for(let j in titles)buttons[j].setAttribute('aria-pressed',String(j==k))
+ S.cams.forEach(([name],i)=>spots.add(new Option(name,i)))
+ el('metric').textContent=titles[k][1]
+ el('night').hidden=S.env=='rail'
+ selectView(0)
+}
+for(let [k,[title]] of Object.entries(titles)){
+ let b=buttons[k]=document.createElement('button');b.textContent=title;b.onclick=()=>selectSpace(k);el('tabs').append(b)
+}
+selectSpace('A01')
+spots.onchange=()=>selectView(+spots.value);el('home').onclick=()=>selectView(idx)
+el('people').onclick=()=>{people=!people;el('people').setAttribute('aria-pressed',String(people));dirty=true}
+el('night').onclick=()=>{night=1-night;el('night').textContent=night?'日间':'夜间';dirty=true}
+el('save').onclick=()=>{
+ let url=URL.createObjectURL(new Blob([exportGLB(S)],{type:'model/gltf-binary'})),a=document.createElement('a')
+ a.href=url;a.download=S.name+'.glb';a.click();setTimeout(()=>URL.revokeObjectURL(url),15000)
+}
+window.onkeydown=e=>{if(e.target==spots)return;let k=e.key.toLowerCase();keys[k]=1;if(k=='arrowleft'||k=='arrowright')selectView(idx+(k=='arrowleft'?-1:1))}
+window.onkeyup=e=>keys[e.key.toLowerCase()]=0
+window.onblur=()=>{keys={};drag=null}
+for(let b of document.querySelectorAll('[data-key]')){
+ b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);keys[b.dataset.key]=1}
+ b.onpointercancel=b.onlostpointercapture=b.onpointerup=()=>keys[b.dataset.key]=0
+}
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY];spots.blur()}
+stage.onpointerup=stage.onpointercancel=()=>drag=null
+stage.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.004;pitch=clamp(pitch-(e.clientY-drag[1])*.004,-1.48,1.48);drag=[e.clientX,e.clientY];dirty=true}
+stage.onwheel=e=>{e.preventDefault();focal=clamp(focal*Math.exp(-e.deltaY*.001),17,48);dirty=true}
+window.onresize=()=>dirty=true
+gl.enable(gl.DEPTH_TEST);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)
+let last=0
+function frame(now){
+ let dt=clamp((now-last)*.001,0,.05)*(keys.shift?4.6:1.87);last=now
+ let fw=(keys.w||0)-(keys.s||0),side=(keys.d||0)-(keys.a||0),height=(keys.e||0)-(keys.q||0)
+ if(fw||side||height){eye[0]+=dt*(fw*sin(yaw)+side*cos(yaw));eye[1]+=dt*(fw*cos(yaw)-side*sin(yaw));eye[2]+=dt*height;dirty=true}
+ requestAnimationFrame(frame);if(!dirty)return;dirty=false
+ let dpr=Math.min(2,devicePixelRatio||1),w=Math.round(innerWidth*dpr),h=Math.round(innerHeight*dpr)
+ if(stage.width!=w||stage.height!=h){stage.width=w;stage.height=h}
+ gl.viewport(0,0,w,h);gl.depthMask(true)
+ let time=S.env=='rail'?0:night
+ if(time)gl.clearColor(.055,.11,.164,1);else gl.clearColor(.846,.908,.935,1)
+ gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ let F=[sin(yaw)*cos(pitch),cos(yaw)*cos(pitch),sin(pitch)],R=[cos(yaw),-sin(yaw),0],f=focal/18
+ gl.uniform3fv(U('eye'),eye);gl.uniform3fv(U('forward'),F);gl.uniform3fv(U('rightward'),R);gl.uniform3fv(U('up'),cross(R,F))
+ gl.uniform2f(U('lens'),f*Math.max(1,1.2*h/w),f*Math.max(w/h,1.2))
+ gl.uniform1f(U('night'),time);gl.uniform1f(U('mode'),S.name=='A01'?0:S.name=='A12'?1:2)
+ for(let glass of [false,true]){
+ if(glass)gl.enable(gl.BLEND);else gl.disable(gl.BLEND)
+ gl.depthMask(!glass)
+ for(let [id,x,y,z,a,kind]of S.nodes){
+ if(!people&&kind=='scale')continue
+ gl.uniform3f(U('offset'),x,y,z);gl.uniform2f(U('spin'),cos(a),sin(a))
+ for(let call of calls[id]){
+ if(glass!=(call.color[3]<1))continue
+ gl.bindVertexArray(call.vao);gl.bindTexture(gl.TEXTURE_2D,call.tex)
+ gl.uniform4fv(U('albedo'),call.color);gl.uniform4fv(U('coeff'),call.coeff)
+ gl.drawElements(gl.TRIANGLES,call.size,gl.UNSIGNED_INT,0)
+ }
+ }
+ }
+}
+requestAnimationFrame(frame)
+}catch(err){el('error').hidden=false;el('error').textContent=err.message}
+})();</script><style>
+#board{position:fixed;inset:0;background:#12221f;z-index:4}
+#board:not([hidden]){display:flex;flex-direction:column}
+#board nav{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:16px 3vw}
+#board img{display:block;min-height:0;width:100%;height:100%;object-fit:contain}
+#sheet{flex:1;min-height:0;overflow:auto}
+#sheet.full img{width:auto;height:auto;max-width:none;margin:auto}
+#board nav:last-child{justify-content:center}
+#board p{margin:0 auto;text-align:center;font-size:14px;max-width:64%}
+#board select{max-width:54vw}
+#onboard,#back3{background:#ddc999;color:#162c27}
+</style><section id="board" hidden><nav><b>云庭园　/　空间审查</b><select aria-label="图册" id="pick"></select><button id="back3">返回 3D</button></nav><div id="sheet"><img id="plate" alt="审查图"></div><nav><button id="prevPic">上一张</button><p id="note"></p><button id="nextPic">下一张</button></nav></section>
+<script>
+(()=>{
+const data=/*PANELS*/[],get=id=>document.getElementById(id),panel=get('board'),picker=get('pick')
+let num=0
+data.forEach(([name],i)=>picker.add(new Option(name,i)))
+const show=i=>{
+ if(!data.length)return
+ num=(i+data.length)%data.length
+ panel.hidden=false
+ picker.value=String(num)
+ get('sheet').className=''
+ get('plate').src=data[num][2]
+ get('note').textContent=data[num][1]
+ get('plate').alt=data[num][0]
+}
+get('plate').onclick=()=>get('sheet').classList.toggle('full')
+get('prevPic').onclick=()=>show(num-1)
+get('nextPic').onclick=()=>show(num+1)
+get('back3').onclick=()=>panel.hidden=true
+get('onboard').onclick=()=>show(num)
+get('onboard').hidden=!data.length
+picker.onchange=()=>show(+picker.value)
+window.addEventListener('keydown',e=>{
+ if(panel.hidden)return
+ if(['Escape','ArrowRight','ArrowLeft'].includes(e.key)){
+ e.preventDefault();e.stopImmediatePropagation()
+ if(e.key=='Escape')panel.hidden=true
+ else show(num+(e.key=='ArrowLeft'?-1:1))
+ }
+},true)
+if(!get('error').hidden)show(0)
+})()
+</script></html>

@@ -1,0 +1,20 @@
+Chromium headless / WebGL 2 / no viewer error
+22 × 16 m · 净高 8.60 m
+plate 0 01　入口与电梯厅
+plate 1 02　大堂平面
+plate 2 03　1206 开放办公
+plate 3 04　1207 会议室
+plate 4 05　东侧租区平面
+plate 5 06　商场接驳站厅
+plate 6 07　闸机近景
+plate 7 08　西侧便利店
+plate 8 09　咖啡烘焙档
+plate 9 10　站厅平面
+plate 10 11　站台门和线路图
+A01 3
+A12 5
+Concourse 5
+Platform 3
+A12 browser GLB 3561004 bytes
+v24.22.3
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)

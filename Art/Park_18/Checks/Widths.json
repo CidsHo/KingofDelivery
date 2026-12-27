@@ -1,0 +1,265 @@
+{
+  "A01": [
+    {
+      "name": "入口至西梯",
+      "leg": 1,
+      "a": [
+        -12,
+        -36
+      ],
+      "b": [
+        -12,
+        -31
+      ],
+      "goal": 1.39,
+      "clearWidth": 2.934,
+      "obstacle": "A01_shell / glass"
+    },
+    {
+      "name": "入口至西梯",
+      "leg": 2,
+      "a": [
+        -12,
+        -31
+      ],
+      "b": [
+        -13.46,
+        -28
+      ],
+      "goal": 1.39,
+      "clearWidth": 4.7261,
+      "obstacle": "LobbyLane / signal"
+    },
+    {
+      "name": "入口至西梯",
+      "leg": 3,
+      "a": [
+        -13.46,
+        -28
+      ],
+      "b": [
+        -13.46,
+        -21.47
+      ],
+      "goal": 1.39,
+      "clearWidth": 1.396,
+      "obstacle": "LobbyLane / brass"
+    }
+  ],
+  "A12": [
+    {
+      "name": "西梯至1206",
+      "leg": 1,
+      "a": [
+        -13.46,
+        -21.17
+      ],
+      "b": [
+        -13.46,
+        -23.796
+      ],
+      "goal": 1.36,
+      "clearWidth": 2.0291,
+      "obstacle": "A12_shell / alloy"
+    },
+    {
+      "name": "西梯至1206",
+      "leg": 2,
+      "a": [
+        -13.46,
+        -23.796
+      ],
+      "b": [
+        -7.95,
+        -23.796
+      ],
+      "goal": 1.36,
+      "clearWidth": 1.376,
+      "obstacle": "A12_shell / rim"
+    },
+    {
+      "name": "开放区至1207",
+      "leg": 1,
+      "a": [
+        -7.95,
+        -23.796
+      ],
+      "b": [
+        -7.95,
+        -26.91
+      ],
+      "goal": 1.33,
+      "clearWidth": 1.853,
+      "obstacle": "A12_shell / slate"
+    },
+    {
+      "name": "开放区至1207",
+      "leg": 2,
+      "a": [
+        -7.95,
+        -26.91
+      ],
+      "b": [
+        -1.35,
+        -26.91
+      ],
+      "goal": 1.33,
+      "clearWidth": 1.988,
+      "obstacle": "A12_shell / rim"
+    },
+    {
+      "name": "开放区至1207",
+      "leg": 3,
+      "a": [
+        -1.35,
+        -26.91
+      ],
+      "b": [
+        -1.35,
+        -32.91
+      ],
+      "goal": 1.33,
+      "clearWidth": 1.468,
+      "obstacle": "A12_shell / rim"
+    },
+    {
+      "name": "开放区至1207",
+      "leg": 4,
+      "a": [
+        -1.35,
+        -32.91
+      ],
+      "b": [
+        1.8,
+        -32.91
+      ],
+      "goal": 1.33,
+      "clearWidth": 1.468,
+      "obstacle": "A12_shell / rim"
+    },
+    {
+      "name": "开放区至1207",
+      "leg": 5,
+      "a": [
+        1.8,
+        -32.91
+      ],
+      "b": [
+        1.8,
+        -35.22
+      ],
+      "goal": 1.33,
+      "clearWidth": 1.344,
+      "obstacle": "A12_shell / rim"
+    }
+  ],
+  "Concourse": [
+    {
+      "name": "闸外通道",
+      "leg": 1,
+      "a": [
+        -18.72,
+        -4.9
+      ],
+      "b": [
+        -18.72,
+        5.34
+      ],
+      "goal": 1.02,
+      "clearWidth": 1.0272,
+      "obstacle": "Concourse_shell / nickel"
+    },
+    {
+      "name": "闸外通道",
+      "leg": 2,
+      "a": [
+        -18.72,
+        5.34
+      ],
+      "b": [
+        -18.72,
+        9.5
+      ],
+      "goal": 1.02,
+      "clearWidth": 1.027,
+      "obstacle": "Concourse_shell / nickel"
+    },
+    {
+      "name": "便利店",
+      "leg": 1,
+      "a": [
+        -18.72,
+        1.75
+      ],
+      "b": [
+        -25.78,
+        1.75
+      ],
+      "goal": 1.46,
+      "clearWidth": 3.2605,
+      "obstacle": "Concourse_shell / rim"
+    },
+    {
+      "name": "便利店",
+      "leg": 2,
+      "a": [
+        -25.78,
+        1.75
+      ],
+      "b": [
+        -25.78,
+        -2.43
+      ],
+      "goal": 1.46,
+      "clearWidth": 1.926,
+      "obstacle": "Concourse_shell / mist"
+    },
+    {
+      "name": "烘焙档",
+      "leg": 1,
+      "a": [
+        -18.72,
+        1.75
+      ],
+      "b": [
+        -11.6,
+        1.75
+      ],
+      "goal": 0.96,
+      "clearWidth": 3.209,
+      "obstacle": "Concourse_shell / rim"
+    },
+    {
+      "name": "烘焙档",
+      "leg": 2,
+      "a": [
+        -11.6,
+        1.75
+      ],
+      "b": [
+        -11.6,
+        -0.8
+      ],
+      "goal": 0.96,
+      "clearWidth": 1.103,
+      "obstacle": "Bakery / stone"
+    }
+  ],
+  "Platform": [
+    {
+      "name": "沿站台走",
+      "leg": 1,
+      "a": [
+        -26.42,
+        11.04
+      ],
+      "b": [
+        -9.55,
+        11.04
+      ],
+      "goal": 2.4,
+      "clearWidth": 3.778,
+      "obstacle": "Platform_shell / rim"
+    }
+  ]
+}
