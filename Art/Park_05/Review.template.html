@@ -1,0 +1,163 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>King of Delivery · A 座的一天</title>
+<style>
+:root{color-scheme:dark;--paper:#f5f1e9;--quiet:#a5b7bf;--edge:#35464f;--tint:#ffc789;--panel:#17242c;--ground:#101b22}*{box-sizing:border-box}
+body{margin:0 auto;width:min(94%,1520px);background:var(--ground);font:16px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--paper)}
+header,footer,.row,#clocktools,.steps,.zones div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:20px 0}header{border-bottom:1px solid var(--edge)}header strong{font:600 14px/1.6 system-ui;letter-spacing:2.3px}header small{color:var(--tint);padding-left:8px}
+button,select{font:inherit;color:inherit;background:#20333d;border:1px solid transparent;border-radius:6px;padding:9px 14px;cursor:pointer}
+button:hover,select:hover{border-color:#87aab7}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:3px}
+button.chosen{background:var(--tint);color:#202527;font-weight:640}nav{display:flex;gap:7px}
+main{margin:24px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,25%);gap:2.7vw}
+figure{position:relative;margin:0;min-width:0}#pic{display:block;width:100%;aspect-ratio:5/3;object-fit:contain;cursor:zoom-in;background:#091215;border-radius:7px}
+#photobox.zoom{position:fixed;inset:0;z-index:4;display:grid;place-items:center;background:#091215}#photobox.zoom img{height:100dvh;cursor:zoom-out}#photobox.zoom .row{display:none}
+figure .row{margin-top:13px}small,footer,p,figcaption{color:var(--quiet);font-size:14px}figcaption{margin-top:14px;line-height:1.8}
+h1{font-weight:600;font-size:clamp(24px,2.35vw,39px);line-height:1.28;letter-spacing:1px;margin:9px 0 18px}
+h2,.tag{font-size:13px;letter-spacing:1.65px;text-transform:uppercase;color:var(--tint);font-weight:600}h2{margin-top:24px}
+#locations{display:grid;gap:7px}#locations button{text-align:left;display:flex;justify-content:space-between;width:100%}
+#locations button span{font-size:13px;align-self:center;opacity:.74}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:7px}.steps button{font-variant-numeric:tabular-nums;padding:9px 6px;font-size:15px}.controls{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;margin-top:14px}input{accent-color:var(--tint);width:100%;cursor:pointer;margin:0}
+#clocktools{margin-top:12px}#clock{font-size:32px;font-weight:500;letter-spacing:2px;font-variant-numeric:tabular-nums;color:var(--tint)}
+#canvas{width:100%;display:block;background:var(--panel);border-radius:8px}footer{border-top:1px solid var(--edge);font-size:13px}
+.zones div{border-bottom:1px solid var(--edge);height:44px;flex-wrap:nowrap;font-size:14px}.zones div strong{font-weight:500;min-width:68px}.zones div label{flex:1;background:#243944;height:4px}.zones div i{display:block;height:4px;background:var(--tint)}.zones div b{font:13px ui-monospace,monospace;min-width:35px;text-align:right}.zones select{font-size:13px;padding:3px 4px}.zones select.manual{color:var(--tint);border-color:#ab7e48}
+#schedule h1{font-size:27px;margin-bottom:6px}[hidden]{display:none!important}.thin{font-size:13px;padding:6px 12px}#tsteps{display:flex;gap:6px;flex-wrap:wrap}#tsteps button{font-size:14px;padding:6px 10px}
+@media(max-width:940px){main{grid-template-columns:1fr;gap:18px}#locations{grid-template-columns:1fr 1fr}#locations button{padding:8px 10px}header,footer{padding:14px 0}main{margin:14px 0}.steps{grid-template-columns:repeat(auto-fit,minmax(124px,1fr))}.controls{gap:9px}.zones div{height:44px}h2{margin:13px 0 7px}h1{margin-bottom:10px}#clock{font-size:23px}}
+@media(max-width:490px){body{font-size:14px}small,figcaption,p{font-size:13px}#locations button span{font-size:11px}#locations{gap:5px}#clocktools{gap:7px}nav{width:100%}nav button{flex:1}.row button{padding:6px 10px}button,select{padding:8px 11px}figure .row{gap:5px}.controls{grid-template-columns:auto minmax(80px,1fr) auto}}
+</style>
+<header><strong>KING OF DELIVERY <small>园区 / P05</small></strong><nav><button id="photos" class="chosen">机位对照</button><button id="timer">全天试灯</button></nav></header>
+<main id="review">
+<div>
+<figure id="photobox"><img id="pic" alt=""><div class="row"><small id="cap"></small><button class="thin" id="full">放大画面 ↗</button></div></figure>
+<figcaption id="explain"></figcaption>
+</div>
+<aside>
+<div class="tag">A 座 · 昼夜样段</div>
+<h1 id="heading"></h1>
+<div id="times" class="steps"></div>
+<h2>切换机位</h2><div id="locations"></div>
+<p>保留相机位置和曝光，比较光线变化。选择工作室或东窗机位可单独关闭 1206 的灯。</p>
+</aside></main>
+<main id="schedule" hidden>
+<div>
+<canvas id="canvas" width="1260" height="852" aria-label="按当前时刻显示街区亮灯和十二层分区的示意图"></canvas>
+<div class="controls"><output id="clock"></output><input aria-label="预览时间" id="minute" type="range" min="0" max="1439" step="1" value="1095"><button id="play">播放</button></div>
+<div id="clocktools"><div id="tsteps"><button data-t="340">清晨</button><button data-t="600">白天</button><button data-t="1095">黄昏</button><button data-t="1290">夜间</button><button data-t="1439">午夜前</button></div><button class="thin" id="clear">全部恢复自动</button></div>
+<figcaption>示意图使用与 Blender 相同的时间曲线。百分比表示各组的控制强度。预览一天需 72 秒，播放速度及亮灯时间均可供讨论。切回机位对照查看实际渲染。</figcaption>
+</div>
+<aside>
+<div class="tag">照明分组 / 12 路</div><h1>分区试灯</h1>
+<div id="switches" class="zones"></div>
+<p>“自动”跟随时间。改为“亮”或“灭”会暂时覆盖该组曲线。灯光开关与通行权限分开。</p>
+</aside></main>
+<footer><span id="tips">← → 切换光照　·　↑ ↓ 切换机位　·　Esc 退出放大</span><span>BLENDER 4.3　/　A 座　12F ＋ 南门</span></footer>
+<script>
+const data=__IMAGE_DATA__,profile=__SCENE_PROFILE__,q=id=>document.getElementById(id)
+const scenes=[
+['Gate','南门过街点','街道','看过街线、树下照明和入口雨棚。塔楼从二层起上下对齐，上层远景采用分组亮窗。'],
+['Walk','雨棚下的入口','首层','沿斑马线走向入口。对照店内照明与前厅灯带，检查入门动线在夜间是否清楚。'],
+['East','多租户东廊','12F','从电梯厅转入东廊。1208、1209、1210 的玻璃门后按各自时段亮灯，公共通道独立照明。'],
+['Studio','1206 工作室','12F','从室内看向东窗。夜间与熄灯使用相同时刻，单独关闭本租区，保留室外光和公共区照明。'],
+['Window','东窗外侧','剖面观察','左侧是东廊尽头，右侧为 1206。比较 21:30 开灯与熄灯时的两个空间。此机位悬在窗外，用于检查室内外一致性。']
+]
+const states=[['Day','10:00 白天'],['Dusk','18:15 黄昏'],['Night','21:30 夜间'],['Off','21:30 熄灯']]
+let si=0,ti=1,view=0,playing=false,tm=1095
+function button(el,txt,call,on){let b=document.createElement('button');b.innerHTML=txt;b.onclick=call;b.classList.toggle('chosen',on);el.append(b)}
+function show(a,b){
+ si=(a+5)%5;const n=si>=3?4:3;ti=(b+n)%n
+ let [id,title,tag,detail]=scenes[si], [k,label]=states[ti]
+ q('heading').textContent=title
+ q('pic').alt=title+' '+label;q('pic').src=data[id+'_'+k]
+ q('cap').textContent=label+'　/　'+(si===4?'窗外观测':'视高 1.53 m')+'　/　'+(si<2?'−0.49':'−0.56')+' EV'
+ q('explain').textContent=detail;q('times').replaceChildren();q('locations').replaceChildren()
+ states.slice(0,n).forEach(([l,t],i)=>button(q('times'),t,()=>show(si,i),ti===i))
+ scenes.forEach(([key,t,z],i)=>button(q('locations'),t+'<span>'+z+'</span>',()=>show(i,(i<3&&ti===3)?2:ti),si===i))
+}
+function tab(v){
+ view=v;playing=false;q('play').textContent='播放';q('review').hidden=!!v;q('schedule').hidden=!v
+ q('photos').classList.toggle('chosen',!v);q('timer').classList.toggle('chosen',!!v)
+ q('tips').textContent=v?'时间曲线预览　·　手动开关只影响本页示意图':'← → 切换光照　·　↑ ↓ 切换机位　·　Esc 退出放大'
+ if(v){tm=[600,1095,1290,1290][ti];draw()}
+}
+q('photos').onclick=()=>tab(0);q('timer').onclick=()=>tab(1)
+q('pic').onclick=q('full').onclick=()=>q('photobox').classList.toggle('zoom')
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')q('photobox').classList.remove('zoom')
+ if(view || !['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))return
+ e.preventDefault();const j=(si+(e.key==='ArrowDown'?1:e.key==='ArrowUp'?-1:0)+5)%5
+ show(j,ti===3&&j<3?2:ti+(e.key==='ArrowLeft'?-1:e.key==='ArrowRight'?1:0))
+})
+const labels=['1206','1208','1209','1210','公共走廊','南门前厅','临街商铺','店招灯带','路灯','远景早班','远景晚班','远景常亮']
+const zones=Object.keys(profile.channels),manual={},canvas=q('canvas'),ctx=canvas.getContext('2d')
+zones.forEach((k,i)=>{
+ const row=document.createElement('div');row.innerHTML='<strong>'+labels[i]+'</strong><label><i id="bar'+i+'"></i></label><b id="amt'+i+'"></b><select id="'+k+'" aria-label="'+labels[i]+'"><option value="-1">自动</option><option value="1">亮</option><option value="0">灭</option></select>'
+ q('switches').append(row)
+ q(k).onchange=e=>{manual[k]=+e.target.value;draw()}
+})
+function lerp(keys,t){
+ let i=1;while(i<keys.length-1 && t>keys[i][0])i++
+ let a=keys[i-1],b=keys[i],r=(t-a[0])/(b[0]-a[0]);return a.slice(1).map((v,j)=>v+(b[j+1]-v)*r)
+}
+function rgb(c){return 'rgb('+c.map(v=>Math.round(Math.min(255,Math.max(v,0)))).join(',')+')'}
+function mix(a,b,t){return rgb(a.map((v,i)=>v*(1-t)+t*b[i]))}
+function rect(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(x,y,w,h)}
+function word(x,y,t,size,c='#faf2df',align='left'){ctx.fillStyle=c;ctx.textAlign=align;ctx.font='500 '+size+'px system-ui,"Microsoft YaHei"';ctx.fillText(t,x,y)}
+function draw(){
+ let t=Math.floor(tm)%1440,s=lerp(profile.sky,t),l=zones.map((k,i)=>{
+ let ov=manual[k]??-1,v=ov<0?lerp(profile.channels[k],t)[0]:ov
+ q('bar'+i).style.width=q('amt'+i).textContent=Math.round(v*100)+'%';q(k).classList.toggle('manual',ov>=0);return v
+ })
+ q('minute').value=t;q('clock').textContent=[Math.floor(t/60),t%60].map(n=>String(n).padStart(2,'0')).join(':')
+ let a=Math.min(1,s[6]/1.36)
+ const sky=ctx.createLinearGradient(0,0,0,398)
+ for(let j=0;j<2;j++)sky.addColorStop(j,rgb(s.slice(j?10:7,j?13:10).map(v=>Math.pow(v*s[6],.56)*155)))
+ rect(0,0,1260,500,sky)
+ function city(x,y,w,h,n,m,seed){
+  rect(x,y,w,h,mix([17,31,44],[98,119,128],a))
+  const dx=(w-10)/n,dy=(h-8)/m
+  for(let f=0;f<m;f++)for(let i=0;i<n;i++){
+   const key=Math.floor(i/2)+f*17+seed,k=[0,1,0,3,1,2,0,3,1,0,2,3,0][(key*7+Math.floor(f/2))%13]
+   const level=(k===3?0:l[9+k])*(1-a*.83)
+   rect(x+7+i*dx,y+6+f*dy,dx-4,dy-6,mix([21+67*a,42+90*a,62+108*a],k===2?[210,231,248]:[255,211,144],level))
+  }
+ }
+ city(-48,162,273,237,9,9,1);city(106,84,212,314,8,12,3)
+ city(912,127,219,288,9,11,2);city(1055,209,284,212,10,8,4)
+ city(411,32,438,355,14,13,9)
+ rect(405,24,450,10,mix([40,55,64],[193,190,171],a))
+ for(let i=0;i<8;i++)rect(413+60*i,35,4,348,mix([52,69,80],[204,188,163],a))
+ rect(289,371,682,88,'#1b2b33');rect(279,363,702,11,'#817766')
+ for(let j=0;j<19;j++)rect(303+j*35,402,31,51,mix([36+50*a,57+69*a,68+74*a],[255,181,96],l[6]))
+ for(let i of [304,733])rect(i,386,224,6,mix([69,74,75],[255,196,106],l[7]))
+ rect(544,385,172,74,'#29393c');rect(552,393,156,65,mix([36,62,73],[246,182,105],l[5]))
+ rect(530,382,200,8,mix([114,101,84],[255,220,157],l[5]))
+ for(let i of [585,675])rect(i,395,4,65,'#342f2b')
+ rect(0,459,1260,76,mix([21,32,46],[91,106,114],a))
+ for(let i=0;i<5;i++)rect(551-8*i,462+10*i+i*i,158+16*i,4+i,mix([106,114,114],[220,218,195],a))
+ for(let x of [177,1083]){
+  rect(x,313,5,159,'#28404b');rect(x,311,55,6,'#293c42');rect(x+27,316,26,4,mix([80,80,75],[255,239,188],l[8]))
+  const g=ctx.createRadialGradient(x+39,317,2,x+39,317,90);g.addColorStop(0,'rgba(255,210,130,'+l[8]*.6+')');g.addColorStop(1,'transparent');rect(x-55,220,188,191,g)
+ }
+ rect(0,535,1260,317,'#182a34')
+ word(38,583,'A 座 12F   /   东廊分区',27);word(1215,582,'控制示意   ·   北向上',21,'#adc1c6','right')
+ const parts=[['1208',2,1],['1209',2,2],['1210',2.05,3],['1206',2.22,0]]
+ let x=210
+ for(const [name,w,k] of parts){
+  const width=Math.round(w*110),v=l[k]
+  rect(x,612,width-7,134,mix([36,57,68],[196,138,73],v))
+  word(x+19,659,name,31);word(x+19,699,Math.round(v*100)+'%',23)
+  rect(x+42,737,58,9,'#182a34')
+  x+=width
+ }
+ rect(x-10,618,5,120,'#b8d5df')
+ rect(35,612,167,196,mix([36,57,68],[166,117,70],l[4]));rect(198,753,x-205,55,mix([36,57,68],[166,117,70],l[4]))
+ word(66,671,'候梯厅',24);word(244,790,'东廊   '+Math.round(l[4]*100)+'%',22)
+ word(1209,696,'东窗',22,'#adc1c6','right')
+}
+let prev
+function tick(now){if(!playing)return;tm=(tm+Math.min(100,now-prev)/50)%1440;prev=now;draw();requestAnimationFrame(tick)}
+q('play').onclick=()=>{playing=!playing;q('play').textContent=playing?'暂停':'播放';if(playing){prev=performance.now();requestAnimationFrame(tick)}}
+q('minute').oninput=e=>{tm=+e.target.value;draw()}
+q('clear').onclick=()=>{zones.forEach(k=>{manual[k]=-1;q(k).value=-1});draw()}
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tm=+b.dataset.t;draw()})
+show(0,1)
+</script></html>

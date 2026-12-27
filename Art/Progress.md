@@ -4,7 +4,11 @@
 
 [生产规范](ProductionStandards.md) · [分工总览](AI_Tasks/README.md) · [房型与套件规划](ArtPlan.md) · [B01 玩家视角样片](Bilingual/README.md)
 
-**当前里程碑　[P04 · A 座直立立面和 B 方案多租户样段](Park_04/README.md)**　保留 P03 街坊、取餐店与过街口。A 座首层外扩，二层至屋面用同一条轮廓。12F 选用临东窗的 1206，在东廊沿线试拼三个可换装的租区。
+**当前里程碑　[P05 · 南门至 1206 的昼夜照明试验](Park_05/README.md)**　两份完整场景共用一套 24 小时曲线，五个机位对照白天、黄昏和夜间。单独关闭 1206 后，公共通道和相邻租区的控制值保持不变。所有时段均为美术测试值。
+
+[南门黄昏](Park_05/Views/Gate_Dusk.jpg) · [工作室夜间](Park_05/Views/Studio_Night.jpg) · [东窗开灯](Park_05/Views/Window_Night.jpg) · [东窗熄灯](Park_05/Views/Window_Off.jpg) · [曲线与复现](Park_05/README.md)
+
+**沿用基准　[P04 · A 座直立立面和 B 方案多租户样段](Park_04/README.md)**　保留 P03 街坊、取餐店与过街口。A 座首层外扩，二层至屋面用同一条轮廓。12F 选用临东窗的 1206，在东廊沿线试拼三个可换装的租区。
 
 [南门街景](Park_04/Site/Street.jpg) · [已确认的 A 座外观基准](Park_04/Site/Close.jpg) · [立面对照](Park_04/Site/Elevation.png) · [分租平面](Park_04/Floor/FloorB.png) · [门位表](Park_04/Floor/Tenants.json) · [上版对照](Park_03/README.md) · [首层送餐路线](Park_02/README.md#玩家路线)
 
@@ -13,7 +17,7 @@
 |P04 外形|[34 处轮廓](Park_04/Site/Lots.csv)沿用 P03，A 座撤去两道退台。五层商业矩形外包合计 7,584 m²，减少 2,944 m²|校准首层出挑、结构与后勤。商业 2–5F 仅有外壳|
 |首层街段|沿用 P02 的 S03 至南门 49 米、[内街与大堂](Park_02/README.md)。4 铺 3 开 1 闭。闸机最窄 143.6 厘米|P02 合模存档保留旧楼层，尚未将新东廊合回整条路线|
 |12F 分租|1208–1210 固定门位，四人工位、六人洽谈和材料展示轮换。[默认](Park_04/Floor/Modules_default.csv) · [替换](Park_04/Floor/Modules_swap.csv)|这三间为闭门展示，编号用于测试。1205、1207 仅预留，整层未精装|
-|昼夜变化|已记录设计需求和美术检查项。P04 近景仅确定 A 座外观方向|先用南门与 1206 东窗对照白天、黄昏、夜间。尚无 UE 时间驱动或夜景验收结果|
+|昼夜变化|[12 组照明](Park_05/Profile.json)，17 张 Blender 机位图，[3 份场景重开检查](Park_05/Checks/Reload.csv)。已导出 [26 条时间曲线](Park_05/P05_CurveTable.csv)|UE 导入、实际曝光、远景切换及帧时间待验证。首层和 12F 分场景演示|
 |036 试走|1206 已移至东窗。[开门试装](Park_04/Floor/Door.jpg)从出梯点到门心 26.06 米。三版均通过 [60 厘米静态检查](Park_04/Floor/A12_Fit_Check.csv)，延伸至门内 40 厘米|未测门扇扫掠、持物和 UE 胶囊体。待接 037 与 1207|
 |分包|首轮四组已交，A 走廊 P0 已交。A、C、D 更新为 P04 门位，B 延续 S03 和 C01|A 的 P1 和 B、C、D 的 B01 尚无新回执。本批主场景试拼单独统计|
 
@@ -79,6 +83,7 @@
 |结构白盒|70 件 FBX，4 个空间共 302 条摆放记录，实际调用 42 种模型|云端 `KOD-01_Blockout/` · [拼装图](KOD-01_Blockout/Preview_02.png)|
 |四人工位写实样板|早期 8 件 FBX，v0.2 增加材质磨损、陈设和同机位复拍|云端 `OF_002/`、`OF_002_v02/` · [全景](OF_002_v02/Office.png)|
 |1205 与 1207|[20 件 FBX 清单](Rooms_02/Catalog.csv) · [29 条摆放](Rooms_02/Layout.csv) · [6 个机位](Rooms_02/Cameras.csv)|云端 `Rooms_02/` 保留源文件和贴图，仓库有[试放记录](Rooms_02/README.md)|
+|P05 昼夜|[试灯文件](Park_05/Scenes/P05_Kit.blend)、[检查记录](Park_05/Checks/Floor.csv)与时间曲线|云端 `Park_05/Scenes/` 内为 Street、Floor 和 Kit 三份独立源件|
 |P04 多租户|[街区模型](Park_04/Site/P04_District.blend)与 12F [默认](Park_04/Floor/A12_Kit.blend)、[换装](Park_04/Floor/A12_Swap.blend)|云端 `Park_04/Floor/A12_Fit.blend` 含 B01 工作室|
 |P02 试排|[五层商业与三座塔楼](Park_02/README.md)、内街、大堂、12F 试走|云端 `Park_02/Compact/Route036.blend`，保留解压目录|
 |B01 双语物料|5 个空间、1 套包装、7 张评审图。首版中文、英文单语排版各 59 处|云端 `Bilingual_01/` 保留完整源场景，仓库有[校样与工具](Bilingual/README.md)|
@@ -100,6 +105,7 @@
 
 |日期|批次或事件|证据与后续|
 |---|---|---|
+|2026-12-27|P05 首轮试灯|[街道与楼层](Park_05/README.md)完成三时段静态试拍和 1206 独立熄灯。A、B、C、D 任务卡增加分区照明复核说明，原回执状态不变。|
 |2026-12-27|昼夜变化|按[规范 1.4](ProductionStandards.md)预留分区灯光与远近景联动。玩法时段、引擎实现和分时段复拍待处理。|
 |2026-12-27|A 座外观方向确认|采用 [P04 近景](Park_04/Site/Close.jpg)，已写入[规范 1.3.1](ProductionStandards.md)。下一步用 1206 东窗核对幕墙、隔墙和室内灯光。标准层 B 仍在试拼。|
 |2026-12-27|P04 立面与东廊|[B 方案](Park_04/README.md)进入试拼，更新 A、C、D 任务及生产规范 1.3。|

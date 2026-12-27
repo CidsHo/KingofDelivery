@@ -1,0 +1,157 @@
+State,Minute,Zone,Object,Intensity
+Day,600,City_Early,emit/P05 Distant City_Early,0.3328
+Day,600,City_Late,emit/P05 Distant City_Late,0.5075
+Day,600,City_AllNight,emit/P05 Distant City_AllNight,0.21
+Day,600,Mall_Entry,light/Vestibule light,106.639999
+Day,600,Mall_Entry,light/Vestibule light.001,106.639999
+Day,600,Mall_Entry,light/Vestibule light.002,106.639999
+Day,600,Mall_Entry,light/Vestibule light.003,106.639999
+Day,600,Mall_Entry,emit/Backlit cream,0.3906
+Day,600,Mall_Entry,emit/Opaline ribbon,2.48
+Day,600,Road,emit/ST | cold,0.0
+Day,600,Mall_Entry,emit/ST | lit,3.1
+Day,600,Mall_Entry,emit/P05 Entry linear,3.72
+Day,600,Mall_Sign,emit/P05 Retail fascia,0.72
+Day,600,Mall_Shops,emit/P05 Pendant,4.44
+Day,600,Mall_Entry,light/Mall_Entry lamp,85.559998
+Day,600,Mall_Entry,light/Mall_Entry lamp.001,85.559998
+Day,600,Mall_Entry,light/Mall_Entry lamp.002,85.559998
+Day,600,Mall_Entry,light/Mall_Entry lamp.003,126.480003
+Day,600,Mall_Entry,light/Mall_Entry lamp.004,126.480003
+Day,600,Mall_Entry,light/Mall_Entry lamp.005,126.480003
+Day,600,Mall_Shops,light/Mall_Shops lamp,299.700012
+Day,600,Mall_Shops,light/Mall_Shops lamp.001,83.25
+Day,600,Mall_Shops,light/Mall_Shops lamp.002,266.399994
+Day,600,Mall_Shops,light/Mall_Shops lamp.003,74.0
+Day,600,Mall_Shops,light/Mall_Shops lamp.004,233.100006
+Day,600,Mall_Shops,light/Mall_Shops lamp.005,64.75
+Day,600,Mall_Shops,light/Mall_Shops lamp.006,133.199997
+Day,600,Mall_Shops,light/Mall_Shops lamp.007,37.0
+Day,600,Mall_Shops,light/Mall_Shops lamp.008,133.199997
+Day,600,Mall_Shops,light/Mall_Shops lamp.009,37.0
+Day,600,Road,light/Road lamp,0.0
+Day,600,Road,light/Road lamp.001,0.0
+Day,600,Road,light/Road lamp.002,0.0
+Day,600,Road,light/Road lamp.003,0.0
+Day,600,Road,light/Road lamp.004,0.0
+Day,600,Road,light/Road lamp.005,0.0
+Day,600,Road,light/Road lamp.006,0.0
+Day,600,Road,light/Road lamp.007,0.0
+Day,600,Road,light/Road lamp.008,0.0
+Day,600,Road,light/Road lamp.009,0.0
+Day,600,Road,light/Road lamp.010,0.0
+Day,600,Road,light/Road lamp.011,0.0
+Day,600,Road,light/Road lamp.012,0.0
+Day,600,Road,light/Road lamp.013,0.0
+Day,600,Road,light/Road lamp.014,0.0
+Day,600,Road,light/Road lamp.015,0.0
+Day,600,Road,light/Road lamp.016,0.0
+Day,600,Mall_Sign,light/Mall_Sign lamp,15.48
+Day,600,Mall_Sign,light/Mall_Sign lamp.001,15.48
+Day,600,Mall_Sign,light/Mall_Sign lamp.002,15.48
+Day,600,Mall_Sign,light/Mall_Sign lamp.003,15.48
+Day,600,Mall_Sign,light/Mall_Sign lamp.004,15.48
+Dusk,1095,City_Early,emit/P05 Distant City_Early,1.28
+Dusk,1095,City_Late,emit/P05 Distant City_Late,1.45
+Dusk,1095,City_AllNight,emit/P05 Distant City_AllNight,0.994615
+Dusk,1095,Mall_Entry,light/Vestibule light,172.0
+Dusk,1095,Mall_Entry,light/Vestibule light.001,172.0
+Dusk,1095,Mall_Entry,light/Vestibule light.002,172.0
+Dusk,1095,Mall_Entry,light/Vestibule light.003,172.0
+Dusk,1095,Mall_Entry,emit/Backlit cream,0.63
+Dusk,1095,Mall_Entry,emit/Opaline ribbon,4.0
+Dusk,1095,Road,emit/ST | cold,13.0
+Dusk,1095,Mall_Entry,emit/ST | lit,5.0
+Dusk,1095,Mall_Entry,emit/P05 Entry linear,6.0
+Dusk,1095,Mall_Sign,emit/P05 Retail fascia,4.0
+Dusk,1095,Mall_Shops,emit/P05 Pendant,6.0
+Dusk,1095,Mall_Entry,light/Mall_Entry lamp,138.0
+Dusk,1095,Mall_Entry,light/Mall_Entry lamp.001,138.0
+Dusk,1095,Mall_Entry,light/Mall_Entry lamp.002,138.0
+Dusk,1095,Mall_Entry,light/Mall_Entry lamp.003,204.0
+Dusk,1095,Mall_Entry,light/Mall_Entry lamp.004,204.0
+Dusk,1095,Mall_Entry,light/Mall_Entry lamp.005,204.0
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp,405.0
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.001,112.5
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.002,360.0
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.003,100.0
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.004,315.0
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.005,87.5
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.006,180.0
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.007,50.0
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.008,180.0
+Dusk,1095,Mall_Shops,light/Mall_Shops lamp.009,50.0
+Dusk,1095,Road,light/Road lamp,520.0
+Dusk,1095,Road,light/Road lamp.001,520.0
+Dusk,1095,Road,light/Road lamp.002,520.0
+Dusk,1095,Road,light/Road lamp.003,520.0
+Dusk,1095,Road,light/Road lamp.004,520.0
+Dusk,1095,Road,light/Road lamp.005,520.0
+Dusk,1095,Road,light/Road lamp.006,520.0
+Dusk,1095,Road,light/Road lamp.007,520.0
+Dusk,1095,Road,light/Road lamp.008,52.0
+Dusk,1095,Road,light/Road lamp.009,52.0
+Dusk,1095,Road,light/Road lamp.010,52.0
+Dusk,1095,Road,light/Road lamp.011,52.0
+Dusk,1095,Road,light/Road lamp.012,25.0
+Dusk,1095,Road,light/Road lamp.013,25.0
+Dusk,1095,Road,light/Road lamp.014,25.0
+Dusk,1095,Road,light/Road lamp.015,25.0
+Dusk,1095,Road,light/Road lamp.016,935.0
+Dusk,1095,Mall_Sign,light/Mall_Sign lamp,86.0
+Dusk,1095,Mall_Sign,light/Mall_Sign lamp.001,86.0
+Dusk,1095,Mall_Sign,light/Mall_Sign lamp.002,86.0
+Dusk,1095,Mall_Sign,light/Mall_Sign lamp.003,86.0
+Dusk,1095,Mall_Sign,light/Mall_Sign lamp.004,86.0
+Night,1290,City_Early,emit/P05 Distant City_Early,0.0
+Night,1290,City_Late,emit/P05 Distant City_Late,1.45
+Night,1290,City_AllNight,emit/P05 Distant City_AllNight,1.23
+Night,1290,Mall_Entry,light/Vestibule light,172.0
+Night,1290,Mall_Entry,light/Vestibule light.001,172.0
+Night,1290,Mall_Entry,light/Vestibule light.002,172.0
+Night,1290,Mall_Entry,light/Vestibule light.003,172.0
+Night,1290,Mall_Entry,emit/Backlit cream,0.63
+Night,1290,Mall_Entry,emit/Opaline ribbon,4.0
+Night,1290,Road,emit/ST | cold,13.0
+Night,1290,Mall_Entry,emit/ST | lit,5.0
+Night,1290,Mall_Entry,emit/P05 Entry linear,6.0
+Night,1290,Mall_Sign,emit/P05 Retail fascia,4.0
+Night,1290,Mall_Shops,emit/P05 Pendant,6.0
+Night,1290,Mall_Entry,light/Mall_Entry lamp,138.0
+Night,1290,Mall_Entry,light/Mall_Entry lamp.001,138.0
+Night,1290,Mall_Entry,light/Mall_Entry lamp.002,138.0
+Night,1290,Mall_Entry,light/Mall_Entry lamp.003,204.0
+Night,1290,Mall_Entry,light/Mall_Entry lamp.004,204.0
+Night,1290,Mall_Entry,light/Mall_Entry lamp.005,204.0
+Night,1290,Mall_Shops,light/Mall_Shops lamp,405.0
+Night,1290,Mall_Shops,light/Mall_Shops lamp.001,112.5
+Night,1290,Mall_Shops,light/Mall_Shops lamp.002,360.0
+Night,1290,Mall_Shops,light/Mall_Shops lamp.003,100.0
+Night,1290,Mall_Shops,light/Mall_Shops lamp.004,315.0
+Night,1290,Mall_Shops,light/Mall_Shops lamp.005,87.5
+Night,1290,Mall_Shops,light/Mall_Shops lamp.006,180.0
+Night,1290,Mall_Shops,light/Mall_Shops lamp.007,50.0
+Night,1290,Mall_Shops,light/Mall_Shops lamp.008,180.0
+Night,1290,Mall_Shops,light/Mall_Shops lamp.009,50.0
+Night,1290,Road,light/Road lamp,520.0
+Night,1290,Road,light/Road lamp.001,520.0
+Night,1290,Road,light/Road lamp.002,520.0
+Night,1290,Road,light/Road lamp.003,520.0
+Night,1290,Road,light/Road lamp.004,520.0
+Night,1290,Road,light/Road lamp.005,520.0
+Night,1290,Road,light/Road lamp.006,520.0
+Night,1290,Road,light/Road lamp.007,520.0
+Night,1290,Road,light/Road lamp.008,52.0
+Night,1290,Road,light/Road lamp.009,52.0
+Night,1290,Road,light/Road lamp.010,52.0
+Night,1290,Road,light/Road lamp.011,52.0
+Night,1290,Road,light/Road lamp.012,25.0
+Night,1290,Road,light/Road lamp.013,25.0
+Night,1290,Road,light/Road lamp.014,25.0
+Night,1290,Road,light/Road lamp.015,25.0
+Night,1290,Road,light/Road lamp.016,935.0
+Night,1290,Mall_Sign,light/Mall_Sign lamp,86.0
+Night,1290,Mall_Sign,light/Mall_Sign lamp.001,86.0
+Night,1290,Mall_Sign,light/Mall_Sign lamp.002,86.0
+Night,1290,Mall_Sign,light/Mall_Sign lamp.003,86.0
+Night,1290,Mall_Sign,light/Mall_Sign lamp.004,86.0
