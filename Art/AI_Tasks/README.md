@@ -1,5 +1,7 @@
 # KingofDelivery 并行美术任务
 
+**[P15 · 地下直连与公共层](../Park_15/README.md)**　[A、C 已接手，B 已首交 S03，D 续作待接收](../District/Work.md)。用 Inspect/Junction.blend 配合 Park_15/Blocks 六个库检查站台、内街、地下车库和架空阳台。全程坐标见[路径表](../Park_15/Checks/Paths.csv)。已开工的分件保留原版基准，交回时补充 P15 接口复核结果。
+
 **[P14 · 公共空间更新](../Park_14/README.md)**　户外试拼从 Park_14/Inspect/Visit.blend 开始，连同同级 Blocks 下三个库一起下载。沿用 A、B、C、D 的现有任务，D 可对照[站口词条](../Park_14/Type/Copy.csv)复核公共导视和独立关字。
 
 **[P13 · 商业区装配版](../Park_13/README.md)**　新回执请写明替换了哪个分区和开关。A 复核西侧客梯，B 对照 S03 双订单和门头，C 复测包装落点，D 按跨层门牌表校字。主场景和三组内部续作已交付，详见[分工实录](../District/Work.md)。

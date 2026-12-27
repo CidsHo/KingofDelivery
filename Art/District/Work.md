@@ -1,5 +1,7 @@
 # 首期园区 · 整合分工和交接
 
+**P15 · 2026-12-28**　整合组交付[联通场景及分件](../Park_15/README.md)。[A](../AI_Tasks/A_OF012/STATUS.md) 已接 OF_013，[B](../AI_Tasks/B_SH003/STATUS.md) 已[首交 S03 双订单](https://github.com/CidsHo/KingofDelivery/blob/80b1427/Art/AI_Tasks/B_SH003/B_SH003_v03/RETURN.md)，与本期 South 路线起点相符，待单独装配复核，C01 仍在制作，[C](../AI_Tasks/C_Delivery/STATUS.md) 已接包装 v02。[D](../AI_Tasks/D_Signs/STATUS.md) 补齐首轮归档核验，第二轮仍待接收。沿用各组已读基准，增加 P15 候梯、背面、持物、转向和双语灯箱复核位置。
+
 **P14 · 2026-12-28**　整合组在[原总装](../Park_13/README.md)基础上交付[站体与景观](../Park_14/README.md)、入库用静态分件、6 条相机路线和全区复查。地面、车站和绿地同步替换。A、B、C、D 各组未见新回执，沿用原任务编号。将新增站名、出口与关字样例补充到 D 组现有任务中。
 
 **2026-12-28**　表内整合组交付均已验收。外部 A、B 维持第三轮待接收，C、D 维持第二轮待接收。本次已将新基准写入四组任务卡，不改动原回执或代填签收。外部分件后续可独立替换。

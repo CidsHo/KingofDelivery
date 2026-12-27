@@ -1,5 +1,11 @@
 # 首期商业区 · 区域交付索引
 
+## P15 · 从站台到 1206
+
+[场景与相机](../Park_15/README.md) · [B1](../Park_15/B1.svg) · [车位](../Park_15/Bays.csv) · [34 个交换件](../Park_15/Exchange/Map.csv) · [试走预览](../Park_15/Review.html)
+
+本版整合直达办公梯、经商场回首层、四面地面入口、两层车库和后勤楼梯，另有 6F 阳台和屋顶检修路线。云端完整包 KOD_P15_Park.zip 使用 Scenes/Walk.blend，仓库精简版使用 Inspect/Junction.blend 和六个 Blocks。保持两版各自的相对路径。
+
 [生产进度](../Progress.md) · [分工实录](Work.md) · [首期地块表](../Park_04/Site/Lots.csv) · [外形与标高](../Park_04/Site/Envelope.csv) · [制作规范](../ProductionStandards.md)
 
 ## P14 新版总装

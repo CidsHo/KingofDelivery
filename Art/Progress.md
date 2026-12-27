@@ -1,5 +1,13 @@
 # KingofDelivery 美术生产进度
 
+## P15 · 2026-12-28　地铁直连商场、停车和竖向探索
+
+[交付说明](Park_15/README.md) · [离线预览](Park_15/Review.html) · [站台到 1206](Park_15/Board01.jpg) · [店铺与后勤](Park_15/Board02.jpg) · [车库和公共层](Park_15/Board03.jpg) · [行程](Park_15/Checks/Journeys.csv)
+
+- 站厅闸外南口接 B1 内街。8 家铺位可进入，4 家深铺前后均有门。补齐收货、暂存、反向导视及进 1206 的持物空间。站台到交付台的水平投影约 106 m，换乘商场客梯走首层约 192 m。
+- 南路接入 B2、B3，两层 80 位，其中 10 位设充电设施。增设地下安全梯、6F 北侧架空阳台与屋面巡检回路。新增 14 条试走相机、双向车辆参考线、34 份静态交换件及分层地图。
+- 本期为 Blender 总装和静态复核。车辆、坡道会车、门禁、楼层运行、碰撞和性能仍需 UE 联调。主线新增签收记录。A 已接 OF_013，B 已首交 S03 双订单、C01 制作中，C 已接收第二轮，D 补齐首轮归档核验、第二轮待接收。P15 复核点已补到现有任务卡。
+
 **最近人工核对 2026-12-28**　主场景整合组维护 · 依据 [P01 首批交付](https://github.com/CidsHo/KingofDelivery/commit/8edf573eb8d35e420843db6e21e19eea0564cffa)、各组回执和本批云端源件
 
 [生产规范](ProductionStandards.md) · [分工总览](AI_Tasks/README.md) · [房型与套件规划](ArtPlan.md) · [B01 玩家视角样片](Bilingual/README.md)

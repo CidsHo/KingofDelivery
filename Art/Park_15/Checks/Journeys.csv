@@ -1,0 +1,17 @@
+Route,Horizontal_m,Camera_m,LiftCuts
+Metro,106.38,108.001,1
+EastPlatform,134.2,135.821,1
+Retail,191.82,193.541,2
+ConcourseStair,202.866,205.95,1
+Coffee,129.96,131.581,1
+South,133.02,133.12,1
+North,132.526,132.626,1
+East,111.1,111.2,1
+West,148.526,148.626,1
+Blue,70.68,70.78,1
+Ochre,70.68,70.78,1
+Fire,142.84,144.733,1
+Loggia,90.492,90.592,1
+Roof,209.48,209.58,1
+DriveIn,228.504,229.434,0
+DriveOut,241.433,242.362,0
