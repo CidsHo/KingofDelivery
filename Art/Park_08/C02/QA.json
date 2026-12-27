@@ -1,0 +1,88 @@
+{
+  "asset": "C02",
+  "anchor_cm": [
+    -800,
+    -4400,
+    0
+  ],
+  "yaw_deg": 180,
+  "local_mesh_bounds_cm": [
+    [
+      0.0,
+      0.0,
+      -10.5
+    ],
+    [
+      800.0,
+      780.0,
+      480.0
+    ]
+  ],
+  "nominal_cm": [
+    800,
+    780,
+    480
+  ],
+  "route_local_cm": [
+    [
+      400,
+      0,
+      0
+    ],
+    [
+      400,
+      450,
+      0
+    ],
+    [
+      400,
+      482,
+      0
+    ]
+  ],
+  "route_world_cm": [
+    [
+      -1200,
+      -4400,
+      0
+    ],
+    [
+      -1200,
+      -4850,
+      0
+    ],
+    [
+      -1200,
+      -4882,
+      0
+    ]
+  ],
+  "bottom_clear_cm": 350.0,
+  "entry_cm": 258.7,
+  "min_walk_cm": 258.7,
+  "stance_overlaps": [],
+  "drop_size_cm": [
+    34,
+    22,
+    45
+  ],
+  "drop_local_cm": [
+    395,
+    530,
+    98
+  ],
+  "drop_world_cm": [
+    -1195,
+    -4930,
+    98
+  ],
+  "drop_support": [
+    "C02 Counter"
+  ],
+  "drop_overlaps": [],
+  "stock_count": 1675,
+  "objects": 1432,
+  "triangles": 153092,
+  "materials": 42,
+  "status": "P08 local, static samples"
+}

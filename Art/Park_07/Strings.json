@@ -1,0 +1,19 @@
+{
+ "Studio":["建筑设计","Architecture"],
+ "Accounts":["财务服务","Accounting"],
+ "Library":["城市书房","Reading room"],
+ "Photo":["摄影工作室","Photo studio"],
+ "West":["项目部","Projects"],
+ "South":["联合办公","Coworking"],
+ "Lounge":["休息区","Lounge"],
+ "Sprint":["研讨室","Workshop"],
+ "North":["北廊","North wing"],
+ "Stairs":["楼梯","Stairs"],
+ "Wash":["洗手间","Restrooms"],
+ "Utility":["设备间","Service"],
+ "Staff":["员工通道","Staff only"],
+ "Lift":["电梯厅","Lifts"],
+ "Copy":["文印","Print"],
+ "Archive":["档案室","Records"],
+ "Floor":["楼层","Floor"]
+}

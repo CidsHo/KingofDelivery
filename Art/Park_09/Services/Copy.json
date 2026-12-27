@@ -1,0 +1,10 @@
+{
+  "Tech": {
+    "Front": ["电子维修", "Device repair"],
+    "Desk": ["检测与取件", "Service desk"]
+  },
+  "Salon": {
+    "Front": ["理发店", "Hair studio"],
+    "Desk": ["预约接待", "Reception"]
+  }
+}

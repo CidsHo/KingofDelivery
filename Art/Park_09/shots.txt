@@ -1,0 +1,8 @@
+L2_Main,Day,55,4
+L3_West,Day,53,4
+L4_Theme,Day,53,4
+L5_Theme,Day,54,4
+L3_Flight,Day,53,4
+L2_Theme,Day,51,4
+L3_Theme,Day,51,4
+L2_Main,Night,54,4

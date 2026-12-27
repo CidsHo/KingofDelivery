@@ -1,0 +1,14 @@
+{
+  "asset": "C",
+  "main_floor": 9,
+  "storeys": 15,
+  "height": 55.8,
+  "aperture_levels": 14,
+  "objects": 816,
+  "lights": 18,
+  "triangles": 117358,
+  "routes": 29,
+  "segments": 88,
+  "blocked": [],
+  "drop_blocked": []
+}

@@ -1,0 +1,4 @@
+Shot,X_cm,Y_cm,Z_cm,TargetX_cm,TargetY_cm,TargetZ_cm,Lens_mm,ShiftY
+C02_Front,400,-397,153,400,154,153,18.62,0.114
+C02_Inside,374,86,153,411,558,146,17.85,0.004
+C02_Hand,388,434,153,419,554,119,23,0

@@ -1,0 +1,112 @@
+{
+  "H01": {
+    "Fascia": {
+      "zh": "01 号楼",
+      "en": "RESIDENCES 01"
+    },
+    "Service": {
+      "zh": "包裹代收",
+      "en": "PARCELS"
+    }
+  },
+  "H02": {
+    "Fascia": {
+      "zh": "02 号楼",
+      "en": "RESIDENCES 02"
+    },
+    "Service": {
+      "zh": "包裹代收",
+      "en": "PARCELS"
+    }
+  },
+  "H03": {
+    "Fascia": {
+      "zh": "03 号楼",
+      "en": "RESIDENCES 03"
+    },
+    "Service": {
+      "zh": "包裹代收",
+      "en": "PARCELS"
+    }
+  },
+  "H04": {
+    "Fascia": {
+      "zh": "04 号楼",
+      "en": "RESIDENCES 04"
+    },
+    "Service": {
+      "zh": "包裹代收",
+      "en": "PARCELS"
+    }
+  },
+  "H05": {
+    "Fascia": {
+      "zh": "05 号楼",
+      "en": "RESIDENCES 05"
+    },
+    "Service": {
+      "zh": "包裹代收",
+      "en": "PARCELS"
+    }
+  },
+  "H06": {
+    "Fascia": {
+      "zh": "06 号楼",
+      "en": "RESIDENCES 06"
+    },
+    "Service": {
+      "zh": "包裹代收",
+      "en": "PARCELS"
+    }
+  },
+  "H07": {
+    "Fascia": {
+      "zh": "07 号楼",
+      "en": "RESIDENCES 07"
+    },
+    "Service": {
+      "zh": "包裹代收",
+      "en": "PARCELS"
+    }
+  },
+  "H08": {
+    "Fascia": {
+      "zh": "08 号楼",
+      "en": "RESIDENCES 08"
+    },
+    "Service": {
+      "zh": "包裹代收",
+      "en": "PARCELS"
+    }
+  },
+  "W01": {
+    "Fascia": {
+      "zh": "01 办公楼",
+      "en": "OFFICES 01"
+    },
+    "Service": {
+      "zh": "接待处",
+      "en": "RECEPTION"
+    }
+  },
+  "W02": {
+    "Fascia": {
+      "zh": "02 办公楼",
+      "en": "OFFICES 02"
+    },
+    "Service": {
+      "zh": "接待处",
+      "en": "RECEPTION"
+    }
+  },
+  "W03": {
+    "Fascia": {
+      "zh": "03 办公楼",
+      "en": "OFFICES 03"
+    },
+    "Service": {
+      "zh": "接待处",
+      "en": "RECEPTION"
+    }
+  }
+}

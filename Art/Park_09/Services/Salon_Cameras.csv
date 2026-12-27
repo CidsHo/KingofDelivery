@@ -1,0 +1,4 @@
+Shot,X_cm,Y_cm,Z_cm,TargetX_cm,TargetY_cm,TargetZ_cm,Lens_mm,ShiftY
+Salon_Inside,398,72,153,409,558,141,16.2,0.0
+Salon_Front,400,-397,153,400,154,153,18.62,0.059
+Salon_Hand,388,434,153,419,554,119,23,0

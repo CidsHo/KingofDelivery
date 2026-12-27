@@ -1,0 +1,8 @@
+{
+  "Central": ["园区中路", "Park Road"],
+  "North": ["北园路", "North Park Road"],
+  "South": ["南园路", "South Park Road"],
+  "West": ["西环路", "West Ring Road"],
+  "East": ["东环路", "East Ring Road"],
+  "Garden": ["北园", "North Garden"]
+}

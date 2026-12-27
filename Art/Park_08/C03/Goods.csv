@@ -1,0 +1,99 @@
+model,mesh,x_m,y_m,z_m,min_z_m,support_below_center,gap_m
+C03 Spinner Pebble ABS travel,C03 Spinner Pebble ABS travel,1.105,1.027,0.7465,0.7465,C03 Window plinth 1,0.0
+C03 Spinner Burnished ABS,C03 Spinner Burnished ABS,1.854,0.9,0.5355,0.5355,C03 Window plinth 1,0.0
+C03 Weekender Canvas olive,C03 Weekender Canvas olive,1.405,0.394,0.322,0.322,C03 Window plinth 1,0.0
+C03 Tote Saddle calfskin,C03 Tote Saddle calfskin,2.164,1.393,0.322,0.322,C03 Window plinth 1,0.0
+C03 Spinner Tidal ABS travel,C03 Spinner Tidal ABS travel,6.895,1.027,0.7465,0.7465,C03 Window plinth 2,0.0
+C03 Spinner Pebble ABS,C03 Spinner Pebble ABS,6.146,0.9,0.5355,0.5355,C03 Window plinth 2,0.0
+C03 Weekender Canvas flax,C03 Weekender Canvas flax,6.635,0.394,0.322,0.322,C03 Window plinth 2,0.0
+C03 Tote Oxblood calfskin,C03 Tote Oxblood calfskin,5.836,1.393,0.322,0.322,C03 Window plinth 2,0.0
+C03 Spinner Pebble ABS shelf,C03 Spinner Pebble ABS shelf,0.348,2.536,0.354,0.354,C03 Spinners bay,0.0
+C03 Spinner Tidal ABS shelf,C03 Spinner Tidal ABS shelf,0.348,3.026,0.354,0.354,C03 Spinners bay,0.0
+C03 Spinner Olive ABS shelf,C03 Spinner Olive ABS shelf,0.348,3.516,0.354,0.354,C03 Spinners bay,0.0
+C03 Spinner Tidal ABS shelf.001,C03 Spinner Tidal ABS shelf,0.348,2.536,1.206,1.206,C03 Spinners bay,0.0
+C03 Spinner Olive ABS shelf.001,C03 Spinner Olive ABS shelf,0.348,3.026,1.206,1.206,C03 Spinners bay,0.0
+C03 Spinner Burnished ABS shelf,C03 Spinner Burnished ABS shelf,0.348,3.516,1.206,1.206,C03 Spinners bay,0.0
+C03 Spinner Olive ABS shelf.002,C03 Spinner Olive ABS shelf,0.348,2.536,2.064,2.064,C03 Spinners bay,0.0
+C03 Spinner Burnished ABS shelf.001,C03 Spinner Burnished ABS shelf,0.348,3.026,2.064,2.064,C03 Spinners bay,0.0
+C03 Spinner Pebble ABS shelf.001,C03 Spinner Pebble ABS shelf,0.348,3.516,2.064,2.064,C03 Spinners bay,0.0
+C03 Spinner Olive ABS shelf.003,C03 Spinner Olive ABS shelf,0.348,4.161,0.354,0.354,C03 Spinners bay.001,0.0
+C03 Spinner Burnished ABS shelf.002,C03 Spinner Burnished ABS shelf,0.348,4.651,0.354,0.354,C03 Spinners bay.001,0.0
+C03 Spinner Pebble ABS shelf.002,C03 Spinner Pebble ABS shelf,0.348,5.141,0.354,0.354,C03 Spinners bay.001,0.0
+C03 Spinner Burnished ABS shelf.003,C03 Spinner Burnished ABS shelf,0.348,4.161,1.206,1.206,C03 Spinners bay.001,0.0
+C03 Spinner Pebble ABS shelf.003,C03 Spinner Pebble ABS shelf,0.348,4.651,1.206,1.206,C03 Spinners bay.001,0.0
+C03 Spinner Tidal ABS shelf.002,C03 Spinner Tidal ABS shelf,0.348,5.141,1.206,1.206,C03 Spinners bay.001,0.0
+C03 Spinner Pebble ABS shelf.004,C03 Spinner Pebble ABS shelf,0.348,4.161,2.064,2.064,C03 Spinners bay.001,0.0
+C03 Spinner Tidal ABS shelf.003,C03 Spinner Tidal ABS shelf,0.348,4.651,2.064,2.064,C03 Spinners bay.001,0.0
+C03 Spinner Olive ABS shelf.004,C03 Spinner Olive ABS shelf,0.348,5.141,2.064,2.064,C03 Spinners bay.001,0.0
+C03 Spinner Pebble ABS shelf.005,C03 Spinner Pebble ABS shelf,0.348,5.786,0.354,0.354,C03 Spinners bay.002,0.0
+C03 Spinner Tidal ABS shelf.004,C03 Spinner Tidal ABS shelf,0.348,6.276,0.354,0.354,C03 Spinners bay.002,0.0
+C03 Spinner Olive ABS shelf.005,C03 Spinner Olive ABS shelf,0.348,6.766,0.354,0.354,C03 Spinners bay.002,0.0
+C03 Spinner Tidal ABS shelf.005,C03 Spinner Tidal ABS shelf,0.348,5.786,1.206,1.206,C03 Spinners bay.002,0.0
+C03 Spinner Olive ABS shelf.006,C03 Spinner Olive ABS shelf,0.348,6.276,1.206,1.206,C03 Spinners bay.002,0.0
+C03 Spinner Burnished ABS shelf.004,C03 Spinner Burnished ABS shelf,0.348,6.766,1.206,1.206,C03 Spinners bay.002,0.0
+C03 Spinner Olive ABS shelf.007,C03 Spinner Olive ABS shelf,0.348,5.786,2.064,2.064,C03 Spinners bay.002,0.0
+C03 Spinner Burnished ABS shelf.005,C03 Spinner Burnished ABS shelf,0.348,6.276,2.064,2.064,C03 Spinners bay.002,0.0
+C03 Spinner Pebble ABS shelf.006,C03 Spinner Pebble ABS shelf,0.348,6.766,2.064,2.064,C03 Spinners bay.002,0.0
+C03 Weekender Canvas olive.001,C03 Weekender Canvas olive,7.652,3.516,0.354,0.354,C03 Soft goods bay,0.0
+C03 Weekender Canvas indigo,C03 Weekender Canvas indigo,7.652,3.026,0.354,0.354,C03 Soft goods bay,0.0
+C03 Weekender Oxblood calfskin,C03 Weekender Oxblood calfskin,7.652,2.536,0.354,0.354,C03 Soft goods bay,0.0
+C03 Tote Oxblood calfskin.001,C03 Tote Oxblood calfskin,7.652,3.516,0.993,0.993,C03 Soft goods bay,0.0
+C03 Tote Black calfskin,C03 Tote Black calfskin,7.652,3.026,0.993,0.993,C03 Soft goods bay,0.0
+C03 Tote Canvas flax,C03 Tote Canvas flax,7.652,2.536,0.993,0.993,C03 Soft goods bay,0.0
+C03 Weekender Oxblood calfskin.001,C03 Weekender Oxblood calfskin,7.652,3.516,1.629,1.629,C03 Soft goods bay,0.0
+C03 Weekender Canvas flax.001,C03 Weekender Canvas flax,7.652,3.026,1.629,1.629,C03 Soft goods bay,0.0
+C03 Weekender Canvas olive.002,C03 Weekender Canvas olive,7.652,2.536,1.629,1.629,C03 Soft goods bay,0.0
+C03 Tote Canvas flax.001,C03 Tote Canvas flax,7.652,3.516,2.265,2.265,C03 Soft goods bay,0.0
+C03 Tote Saddle calfskin.001,C03 Tote Saddle calfskin,7.652,3.026,2.265,2.265,C03 Soft goods bay,0.0
+C03 Tote Oxblood calfskin.002,C03 Tote Oxblood calfskin,7.652,2.536,2.265,2.265,C03 Soft goods bay,0.0
+C03 Weekender Canvas indigo.001,C03 Weekender Canvas indigo,7.652,5.141,0.354,0.354,C03 Soft goods bay.001,0.0
+C03 Weekender Oxblood calfskin.002,C03 Weekender Oxblood calfskin,7.652,4.651,0.354,0.354,C03 Soft goods bay.001,0.0
+C03 Weekender Canvas flax.002,C03 Weekender Canvas flax,7.652,4.161,0.354,0.354,C03 Soft goods bay.001,0.0
+C03 Tote Black calfskin.001,C03 Tote Black calfskin,7.652,5.141,0.993,0.993,C03 Soft goods bay.001,0.0
+C03 Tote Canvas flax.002,C03 Tote Canvas flax,7.652,4.651,0.993,0.993,C03 Soft goods bay.001,0.0
+C03 Tote Saddle calfskin.002,C03 Tote Saddle calfskin,7.652,4.161,0.993,0.993,C03 Soft goods bay.001,0.0
+C03 Weekender Canvas flax.003,C03 Weekender Canvas flax,7.652,5.141,1.629,1.629,C03 Soft goods bay.001,0.0
+C03 Weekender Canvas olive.003,C03 Weekender Canvas olive,7.652,4.651,1.629,1.629,C03 Soft goods bay.001,0.0
+C03 Weekender Canvas indigo.002,C03 Weekender Canvas indigo,7.652,4.161,1.629,1.629,C03 Soft goods bay.001,0.0
+C03 Tote Saddle calfskin.003,C03 Tote Saddle calfskin,7.652,5.141,2.265,2.265,C03 Soft goods bay.001,0.0
+C03 Tote Oxblood calfskin.003,C03 Tote Oxblood calfskin,7.652,4.651,2.265,2.265,C03 Soft goods bay.001,0.0
+C03 Tote Black calfskin.002,C03 Tote Black calfskin,7.652,4.161,2.265,2.265,C03 Soft goods bay.001,0.0
+C03 Weekender Oxblood calfskin.003,C03 Weekender Oxblood calfskin,7.652,6.766,0.354,0.354,C03 Soft goods bay.002,0.0
+C03 Weekender Canvas flax.004,C03 Weekender Canvas flax,7.652,6.276,0.354,0.354,C03 Soft goods bay.002,0.0
+C03 Weekender Canvas olive.004,C03 Weekender Canvas olive,7.652,5.786,0.354,0.354,C03 Soft goods bay.002,0.0
+C03 Tote Canvas flax.003,C03 Tote Canvas flax,7.652,6.766,0.993,0.993,C03 Soft goods bay.002,0.0
+C03 Tote Saddle calfskin.004,C03 Tote Saddle calfskin,7.652,6.276,0.993,0.993,C03 Soft goods bay.002,0.0
+C03 Tote Oxblood calfskin.004,C03 Tote Oxblood calfskin,7.652,5.786,0.993,0.993,C03 Soft goods bay.002,0.0
+C03 Weekender Canvas olive.005,C03 Weekender Canvas olive,7.652,6.766,1.629,1.629,C03 Soft goods bay.002,0.0
+C03 Weekender Canvas indigo.003,C03 Weekender Canvas indigo,7.652,6.276,1.629,1.629,C03 Soft goods bay.002,0.0
+C03 Weekender Oxblood calfskin.004,C03 Weekender Oxblood calfskin,7.652,5.786,1.629,1.629,C03 Soft goods bay.002,0.0
+C03 Tote Oxblood calfskin.005,C03 Tote Oxblood calfskin,7.652,6.766,2.265,2.265,C03 Soft goods bay.002,0.0
+C03 Tote Black calfskin.003,C03 Tote Black calfskin,7.652,6.276,2.265,2.265,C03 Soft goods bay.002,0.0
+C03 Tote Canvas flax.004,C03 Tote Canvas flax,7.652,5.786,2.265,2.265,C03 Soft goods bay.002,0.0
+C03 Spinner Silver ABS travel,C03 Spinner Silver ABS travel,2.059,3.58,0.3875,0.3875,C03 Trip table,0.0
+C03 Spinner Tidal ABS travel.001,C03 Spinner Tidal ABS travel,2.365,4.282,0.3875,0.3875,C03 Trip table,0.0
+C03 Spinner Burnished ABS.001,C03 Spinner Burnished ABS,2.313,3.067,0.3875,0.3875,C03 Trip table,0.0
+C03 Weekender Canvas flax.005,C03 Weekender Canvas flax,5.788,2.968,0.7485,0.7485,C03 Leather table,0.0
+C03 Tote Saddle calfskin.005,C03 Tote Saddle calfskin,5.878,4.058,1.0045,1.0045,C03 Stepped tray,0.0
+C03 Tote Black calfskin.004,C03 Tote Black calfskin,5.896,4.397,1.0045,1.0045,C03 Stepped tray,0.0
+C03 Weekender Canvas indigo.004,C03 Weekender Canvas indigo,5.874,3.499,0.7485,0.7485,C03 Leather table,0.0
+C03 Tote Black calfskin.005,C03 Tote Black calfskin,0.921,7.231,1.3445,1.3445,C03 Rear shelving and strap motif,0.0
+C03 Tote Canvas flax.005,C03 Tote Canvas flax,1.455,7.231,1.3445,1.3445,C03 Rear shelving and strap motif,0.0
+C03 Tote Saddle calfskin.006,C03 Tote Saddle calfskin,1.989,7.231,1.3445,1.3445,C03 Rear shelving and strap motif,0.0
+C03 Tote Oxblood calfskin.006,C03 Tote Oxblood calfskin,2.523,7.231,1.3445,1.3445,C03 Rear shelving and strap motif,0.0
+C03 Spinner Olive ABS shelf.008,C03 Spinner Olive ABS shelf,0.921,7.238,2.2405,2.2405,C03 Rear shelving and strap motif,0.0
+C03 Spinner Burnished ABS shelf.006,C03 Spinner Burnished ABS shelf,1.455,7.238,2.2405,2.2405,C03 Rear shelving and strap motif,0.0
+C03 Spinner Pebble ABS shelf.007,C03 Spinner Pebble ABS shelf,1.989,7.238,2.2405,2.2405,C03 Rear shelving and strap motif,0.0
+C03 Spinner Tidal ABS shelf.006,C03 Spinner Tidal ABS shelf,2.523,7.238,2.2405,2.2405,C03 Rear shelving and strap motif,0.0
+C03 Spinner Pebble ABS shelf.008,C03 Spinner Pebble ABS shelf,5.487,7.238,0.4515,0.4515,C03 Rear shelving and strap motif,0.0
+C03 Spinner Tidal ABS shelf.007,C03 Spinner Tidal ABS shelf,6.021,7.238,0.4515,0.4515,C03 Rear shelving and strap motif,0.0
+C03 Spinner Olive ABS shelf.009,C03 Spinner Olive ABS shelf,6.555,7.238,0.4515,0.4515,C03 Rear shelving and strap motif,0.0
+C03 Spinner Burnished ABS shelf.007,C03 Spinner Burnished ABS shelf,7.089,7.238,0.4515,0.4515,C03 Rear shelving and strap motif,0.0
+C03 Tote Canvas flax.006,C03 Tote Canvas flax,5.487,7.231,1.3445,1.3445,C03 Rear shelving and strap motif,0.0
+C03 Tote Saddle calfskin.007,C03 Tote Saddle calfskin,6.021,7.231,1.3445,1.3445,C03 Rear shelving and strap motif,0.0
+C03 Tote Oxblood calfskin.007,C03 Tote Oxblood calfskin,6.555,7.231,1.3445,1.3445,C03 Rear shelving and strap motif,0.0
+C03 Tote Black calfskin.006,C03 Tote Black calfskin,7.089,7.231,1.3445,1.3445,C03 Rear shelving and strap motif,0.0
+C03 Spinner Olive ABS shelf.010,C03 Spinner Olive ABS shelf,5.487,7.238,2.2405,2.2405,C03 Rear shelving and strap motif,0.0
+C03 Spinner Burnished ABS shelf.008,C03 Spinner Burnished ABS shelf,6.021,7.238,2.2405,2.2405,C03 Rear shelving and strap motif,0.0
+C03 Spinner Pebble ABS shelf.009,C03 Spinner Pebble ABS shelf,6.555,7.238,2.2405,2.2405,C03 Rear shelving and strap motif,0.0
+C03 Spinner Tidal ABS shelf.008,C03 Spinner Tidal ABS shelf,7.089,7.238,2.2405,2.2405,C03 Rear shelving and strap motif,0.0

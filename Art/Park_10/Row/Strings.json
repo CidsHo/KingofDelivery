@@ -1,0 +1,92 @@
+{
+  "R01": {
+    "Fascia": {
+      "zh": "鲜食超市",
+      "en": "FRESH MARKET"
+    }
+  },
+  "R02": {
+    "Fascia": {
+      "zh": "烘焙工坊",
+      "en": "BAKERY"
+    }
+  },
+  "R03": {
+    "Fascia": {
+      "zh": "自行车行",
+      "en": "CYCLES"
+    }
+  },
+  "R04": {
+    "Fascia": {
+      "zh": "书店",
+      "en": "BOOKS"
+    }
+  },
+  "R05": {
+    "Fascia": {
+      "zh": "咖啡茶饮",
+      "en": "COFFEE"
+    }
+  },
+  "R06": {
+    "Fascia": {
+      "zh": "花店",
+      "en": "FLOWERS"
+    }
+  },
+  "R07": {
+    "Fascia": {
+      "zh": "蔬果店",
+      "en": "PRODUCE"
+    }
+  },
+  "R08": {
+    "Fascia": {
+      "zh": "面包房",
+      "en": "BREAD"
+    }
+  },
+  "R09": {
+    "Fascia": {
+      "zh": "居家器物",
+      "en": "HOMEWARE"
+    }
+  },
+  "R10": {
+    "Fascia": {
+      "zh": "文具纸品",
+      "en": "STATIONERY"
+    }
+  },
+  "R11": {
+    "Fascia": {
+      "zh": "咖啡馆",
+      "en": "CAFE"
+    }
+  },
+  "R12": {
+    "Fascia": {
+      "zh": "骑行装备",
+      "en": "BIKE SHOP"
+    }
+  },
+  "R13": {
+    "Fascia": {
+      "zh": "生活百货",
+      "en": "HOUSEWARE"
+    }
+  },
+  "R14": {
+    "Fascia": {
+      "zh": "园艺花房",
+      "en": "PLANTS"
+    }
+  },
+  "R15": {
+    "Fascia": {
+      "zh": "西点店",
+      "en": "PASTRY"
+    }
+  }
+}

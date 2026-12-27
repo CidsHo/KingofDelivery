@@ -1,0 +1,9 @@
+Court,Day,58,4
+Arcade,Day,60,5
+West,Day,57,4
+Take,Day,54,4
+Gates,Day,58,4
+North,Day,54,4
+Sort,Day,51,4
+Arrive,Night,58,4
+Arcade,Night,56,4

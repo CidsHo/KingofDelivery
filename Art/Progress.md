@@ -4,7 +4,22 @@
 
 [生产规范](ProductionStandards.md) · [分工总览](AI_Tasks/README.md) · [房型与套件规划](ArtPlan.md) · [B01 玩家视角样片](Bilingual/README.md)
 
-**当前里程碑　[P06 · A 座 12 层两条支路](Park_06/README.md)**　沿用 B 方案与东窗 1206。东廊三种门面可独立替换，南廊接入 1207 和共享茶水间。11 个玩家机位、13 张实景渲染。UE 角色与持物转身尚未验证。
+**当前交付　[首期商业区](District/README.md)**　对照 34 个地块推进制作，保留分区源件及实测表。[内部接单与续作](District/Work.md)和外部 A–D 任务的回执分别记录。
+
+|分区|本轮可检查内容|证据|
+|---|---|---|
+|P07|A 座 12 层整层、两处楼梯和公共设施、两单交付。18 条走带 84 段，新增三户可进门，修正茶水间 12.5 毫米缝隙|[俯视](Park_07/Floor.png) · [清单](Park_07/README.md) · [静态测量](Park_07/Checks/Routes.csv)|
+|P08|S03、前厅、内街四铺、A 座大堂、商用电梯和档口，13 条走带 38 段|[首层](Park_08/README.md) · [到达复核](Park_08/Checks/Routes.csv)|
+|P09|四个上层、六种完整原型、24 个安装位。展陈、手作、家居、餐区各占一层，开卷帘后复查 104 段|[商场](Park_09/README.md) · [位置表](Park_09/Inventory.json)|
+|P10|在 S03 两侧增加四间旧店，街坊 15 栋可进店，独立交付和营业状态|[两套街区](Park_10/README.md) · [沿街铺位](Park_10/Row/Stores.csv)|
+|P11|B 座 22 层、C 座 15 层，分别设首层大堂与可换层双租户，核对 35 个楼面|[两份场景和地址表](Park_11/README.md)|
+|P12|八栋住宅和三栋外围办公的首层、34 处过街、行道树、车辆和收件点|[公共设施](Park_12/README.md) · [道路与过街](Park_12/Ground/Walkable.csv)|
+
+## 里程碑归档
+
+以下保留先前验收当时的状态。历史表中的“待处理”按上方新记录更新。
+
+**前期样段　[P06 · A 座 12 层两条支路](Park_06/README.md)**　沿用 B 方案与东窗 1206。东廊三种门面可独立替换，南廊接入 1207 和共享茶水间。11 个玩家机位、13 张实景渲染。UE 角色与持物转身尚未验证。
 
 [出梯](Park_06/Views/Turn_Day.jpg) · [东廊](Park_06/Views/East_Day.jpg) · [会议室](Park_06/Views/Meeting_Day.jpg) · [茶水间](Park_06/Views/Pantry_Day.jpg) · [分组回执与续作](Park_06/Next.md)
 
@@ -16,7 +31,7 @@
 
 [南门街景](Park_04/Site/Street.jpg) · [已确认的 A 座外观基准](Park_04/Site/Close.jpg) · [立面对照](Park_04/Site/Elevation.png) · [分租平面](Park_04/Floor/FloorB.png) · [门位表](Park_04/Floor/Tenants.json) · [上版对照](Park_03/README.md) · [首层送餐路线](Park_02/README.md#玩家路线)
 
-|本轮整合|交付与实测|待处理|
+|P02–06 原始记录|交付与实测|待处理|
 |---|---|---|
 |P04 外形|[34 处轮廓](Park_04/Site/Lots.csv)沿用 P03，A 座撤去两道退台。五层商业矩形外包合计 7,584 m²，减少 2,944 m²|校准首层出挑、结构与后勤。商业 2–5F 仅有外壳|
 |首层街段|沿用 P02 的 S03 至南门 49 米、[内街与大堂](Park_02/README.md)。4 铺 3 开 1 闭。闸机最窄 143.6 厘米|P02 合模存档保留旧楼层，尚未将新东廊合回整条路线|

@@ -1,0 +1,18 @@
+{
+  "B": {
+    "Building": ["B 座", "Tower B"],
+    "Lobby": ["访客登记", "Visitor desk"],
+    "Bank": ["客梯", "Lifts"],
+    "West": ["数据咨询", "Data consulting"],
+    "East": ["建筑设计", "Architecture"],
+    "North": ["项目办公室", "Project office"]
+  },
+  "C": {
+    "Building": ["C 座", "Tower C"],
+    "Lobby": ["前台接待", "Reception"],
+    "Bank": ["客梯", "Lifts"],
+    "West": ["人才服务", "Recruitment"],
+    "East": ["美术编辑", "Art editorial"],
+    "North": ["工作室", "Studio"]
+  }
+}

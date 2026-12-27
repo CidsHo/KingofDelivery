@@ -1,0 +1,30 @@
+{
+  "bounds": [
+    -225,
+    -175,
+    225,
+    175
+  ],
+  "objects": 721,
+  "triangles": 488784,
+  "unique_triangles": 96292,
+  "fixtures": {
+    "Signal": 56,
+    "RoadSign": 12,
+    "Lamp": 83,
+    "Tree": 101,
+    "Power": 28,
+    "Hydrant": 22,
+    "Grove": 89,
+    "Garden": 4
+  },
+  "crossings": 33,
+  "entries": 37,
+  "routes": 112,
+  "tests": 276,
+  "collisions": [],
+  "surface_area": 136921.5,
+  "hold_area": 4256,
+  "building_area_excluding_hold": 16322.5,
+  "total_area": 157500.0
+}

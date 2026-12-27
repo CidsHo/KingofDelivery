@@ -1,0 +1,9 @@
+Key,zh-CN,en,Context,Status
+S01.Front,便利店,Convenience,旧街西头招牌,draft
+S01.Collect,取货,Pickup,柜台,draft
+S02.Front,单车维修,Bicycle repair,维修铺门头,draft
+S02.Collect,交接,Service,服务台,draft
+S04.Front,新鲜果蔬,Fruit and vegetables,生鲜门头,draft
+S04.Collect,取货,Pickup,秤台,draft
+S05.Front,小食堂,Kitchen,小馆门头,draft
+S05.Collect,取餐,Pickup,取餐窗,draft

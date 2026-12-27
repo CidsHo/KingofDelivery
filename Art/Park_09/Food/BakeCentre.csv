@@ -1,0 +1,91 @@
+Y0_mm,Y1_mm,CenteredWidth_mm,Limiter
+0,50,2640.0,Bake Window and track
+50,100,2640.0,Bake Window and track
+100,150,2600.0,Bake Window and track
+150,200,2600.0,Bake Window and track
+200,250,2600.0,Bake Window and track
+250,300,2600.0,Bake Window and track
+300,350,2640.0,Bake Window and track
+350,400,2640.0,Bake Window and track
+400,450,2640.0,Bake Window and track
+450,500,3238.0,Bake Baguettes
+500,550,3238.0,Bake Baguettes
+550,600,3238.0,Bake Baguettes
+600,650,3238.0,Bake Baguettes
+650,700,3238.0,Bake Baguettes
+700,750,3238.0,Bake Baguettes
+750,800,3238.0,Bake Baguettes
+800,850,3238.0,Bake Baguettes
+850,900,6373.0,Bake Self-service racks
+900,950,6373.0,Bake Self-service racks
+950,1000,6373.0,Bake Self-service racks
+1000,1050,6373.0,Bake Self-service racks
+1050,1100,6373.0,Bake Self-service racks
+1100,1150,6224.0,Bake Window bench and chairs
+1150,1200,6224.0,Bake Window bench and chairs
+1200,1250,6224.0,Bake Window bench and chairs
+1250,1300,6224.0,Bake Window bench and chairs
+1300,1350,6224.0,Bake Window bench and chairs
+1350,1400,6224.0,Bake Window bench and chairs
+1400,1450,6224.0,Bake Window bench and chairs
+1450,1500,2584.333,Bake Crumbed sampling island
+1500,1550,2290.0,Bake Crumbed sampling island
+1550,1600,2290.0,Bake Crumbed sampling island
+1600,1650,2290.0,Bake Crumbed sampling island
+1650,1700,2290.0,Bake Crumbed sampling island
+1700,1750,2290.0,Bake Crumbed sampling island
+1750,1800,2290.0,Bake Crumbed sampling island
+1800,1850,2290.0,Bake Crumbed sampling island
+1850,1900,2290.0,Bake Crumbed sampling island
+1900,1950,2290.0,Bake Crumbed sampling island
+1950,2000,2290.0,Bake Crumbed sampling island
+2000,2050,2290.0,Bake Crumbed sampling island
+2050,2100,2290.0,Bake Crumbed sampling island
+2100,2150,2290.0,Bake Crumbed sampling island
+2150,2200,2290.0,Bake Crumbed sampling island
+2200,2250,2290.0,Bake Crumbed sampling island
+2250,2300,2290.0,Bake Crumbed sampling island
+2300,2350,2290.0,Bake Crumbed sampling island
+2350,2400,2290.0,Bake Crumbed sampling island
+2400,2450,2290.0,Bake Crumbed sampling island
+2450,2500,2290.0,Bake Crumbed sampling island
+2500,2550,2290.0,Bake Crumbed sampling island
+2550,2600,2290.0,Bake Crumbed sampling island
+2600,2650,2290.0,Bake Crumbed sampling island
+2650,2700,2290.0,Bake Crumbed sampling island
+2700,2750,2290.0,Bake Crumbed sampling island
+2750,2800,2290.0,Bake Crumbed sampling island
+2800,2850,2290.0,Bake Crumbed sampling island
+2850,2900,2290.0,Bake Crumbed sampling island
+2900,2950,2290.0,Bake Crumbed sampling island
+2950,3000,2290.0,Bake Crumbed sampling island
+3000,3050,2290.0,Bake Crumbed sampling island
+3050,3100,2290.0,Bake Crumbed sampling island
+3100,3150,2290.0,Bake Crumbed sampling island
+3150,3200,2290.0,Bake Crumbed sampling island
+3200,3250,2290.0,Bake Crumbed sampling island
+3250,3300,2290.0,Bake Crumbed sampling island
+3300,3350,2290.0,Bake Crumbed sampling island
+3350,3400,2290.0,Bake Crumbed sampling island
+3400,3450,2290.0,Bake Crumbed sampling island
+3450,3500,2290.0,Bake Crumbed sampling island
+3500,3550,2290.0,Bake Crumbed sampling island
+3550,3600,2290.0,Bake Crumbed sampling island
+3600,3650,2290.0,Bake Crumbed sampling island
+3650,3700,2290.0,Bake Crumbed sampling island
+3700,3750,2290.0,Bake Crumbed sampling island
+3750,3800,2290.0,Bake Crumbed sampling island
+3800,3850,2290.0,Bake Crumbed sampling island
+3850,3900,2290.0,Bake Crumbed sampling island
+3900,3950,2290.0,Bake Crumbed sampling island
+3950,4000,2290.0,Bake Crumbed sampling island
+4000,4050,3507.0,Bake Window bench and chairs
+4050,4100,4491.0,Bake Window bench and chairs
+4100,4150,4491.0,Bake Window bench and chairs
+4150,4200,4491.0,Bake Window bench and chairs
+4200,4250,4491.0,Bake Window bench and chairs
+4250,4300,6224.0,Bake Window bench and chairs
+4300,4350,6254.0,Bake Window bench and chairs
+4350,4400,6373.0,Bake Self-service racks
+4400,4450,6373.0,Bake Self-service racks
+4450,4500,6373.0,Bake Self-service racks

@@ -1,0 +1,5 @@
+mode,handle,handle_interval_start,handle_clear_lower_m,handle_clear_upper_m,table,edge_clear_lower_m,top_z_m,contact_vertices,table_clear_to_p073_lower_m,obstacle_clear_lower_m,nearest_box,obstacle_interval_start,entry_sign_vertical_gap_ratio
+36,steel.014,0.345,0.089116,0.134607,Credenza top,0.052406,47.670998,152,0.139599,0.008398,Leaf.051,0.71,0.303384
+37,Lever.005,0.305,0.366471,0.367906,Boardroom table,0.094871,47.549999,152,0.169982,0.036979,Undercut,0.795,0.299667
+136,steel.014,0.34,0.128882,0.181133,Credenza top,0.067999,47.670998,167,0.178982,0.029527,Leaf.051,0.715,0.422146
+137,Lever.005,0.31,0.382755,0.391036,Boardroom table,0.115999,47.549999,167,0.199982,0.036979,Undercut,0.795,0.421757

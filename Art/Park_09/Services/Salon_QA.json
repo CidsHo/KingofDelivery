@@ -1,0 +1,62 @@
+{
+  "asset": "Salon",
+  "root": "CTRL Salon",
+  "local_mesh_bounds_cm": [
+    [
+      0.0,
+      0.0,
+      -10.5
+    ],
+    [
+      800.0,
+      780.0,
+      402.0
+    ]
+  ],
+  "nominal_cm": [
+    800,
+    780,
+    402
+  ],
+  "route_local_cm": [
+    [
+      400,
+      0,
+      0
+    ],
+    [
+      400,
+      450,
+      0
+    ],
+    [
+      400,
+      482,
+      0
+    ]
+  ],
+  "bottom_clear_cm": 296.0,
+  "entry_cm": 258.7,
+  "min_walk_cm": 258.7,
+  "stance_overlaps": [],
+  "drop_size_cm": [
+    34,
+    22,
+    45
+  ],
+  "drop_local_cm": [
+    395,
+    530,
+    98
+  ],
+  "drop_support": [
+    "Salon Top"
+  ],
+  "drop_overlaps": [],
+  "text_objects": 4,
+  "lights": 8,
+  "objects": 820,
+  "triangles": 101524,
+  "materials": 40,
+  "status": "P09 local, static samples"
+}
