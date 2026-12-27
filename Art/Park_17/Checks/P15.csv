@@ -1,0 +1,11 @@
+zone,axis,from_m,to_m,centre_m,edge_L,edge_R,clear_m,centred_m,target_m,left_limit,right_limit
+East,X,-10.91,5.36,-29,-29.876,-28.2195,1.6565,1.561,2.2,rust.006,E1208 | Rack index
+Branch,Y,-35.64,-27.67,-12,-12.9075,-11.0695,1.838,1.815,2.2,Shared kitchen marker,Inlaid edge
+Lift_to_turn,Y,-27.95,-21.04,-12,-12.9875,-11.0125,1.975,1.975,2.2,Opening jamb,Opening jamb.001
+West_lift,Y,-21.54,-18.68,-13.46,-14.141,-12.779,1.362,1.362,0.95,Car Stile,Car Stile.001
+Junction,X,-12.91,-11.11,-29.34,-32.3576,-20.1425,12.2151,6.0353,1.8,Shared kitchen marker,Car Stile lip.001
+Office_entry,Y,-28.29,-26.66,5.06,4.696,5.512,0.816,0.728,0.95,steel.014,Jamb
+Handoff,X,3.12,5.06,-26.74,-27.07,-26.3256,0.7444,0.66,0.95,walnut.012,Backrest.002
+Review_entry,X,-11.38,-9.73,-32.6,-33.0495,-32.1746,0.8749,0.8509,0.95,Frame.010,Door leaf
+Review_front,Y,-34.74,-32.72,-9.972,-10.4185,-9.264,1.1545,0.893,0.95,Slim pull.001,Boardroom table
+Pantry_entry,X,-13.75,-12.53,-33.6,-34.0335,-33.1665,0.867,0.867,0.95,P07 Tea Stop stile,P07 Tea Stop stile.001

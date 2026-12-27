@@ -1,0 +1,11 @@
+zone,axis,from_m,to_m,centre_m,edge_L,edge_R,clear_m,centred_m,target_m,left_limit,right_limit
+East,X,-10.91,5.36,-29.34,-30.6092,-28.2195,2.3897,2.241,2.2,A12_Relief_2_001,E1208 | Rack index
+Branch,Y,-35.64,-27.67,-12.26,-13.4675,-11.0695,2.398,2.381,2.2,Shared kitchen marker,Inlaid edge
+Lift_to_turn,Y,-27.95,-21.04,-12.26,-13.5475,-11.0125,2.535,2.495,2.2,Opening jamb,Opening jamb.001
+West_lift,Y,-21.54,-18.68,-13.46,-14.141,-12.779,1.362,1.362,0.95,Car Stile,Car Stile.001
+Junction,X,-13.16,-11.36,-29.34,-36.0395,-20.1815,15.858,13.399,1.8,P07 Skirting.010,Hall • toe guard.001
+Office_entry,Y,-28.29,-26.66,4.92,4.352,5.4321,1.0801,1.0242,0.95,1206 • Stop,A12_Door_Studio_001
+Handoff,X,3.12,5.06,-26.74,-27.4775,-25.8156,1.6619,1.475,0.95,Pull,Backrest.002
+Review_entry,X,-11.38,-9.73,-32.787,-33.338,-32.2719,1.0661,1.0302,0.95,1207 • Stop.001,A12_Door_Review_001
+Review_front,Y,-34.74,-32.72,-9.897,-10.4185,-9.264,1.1545,1.043,0.95,Slim pull.001,Boardroom table
+Pantry_entry,X,-14.31,-12.53,-33.7,-34.2335,-33.1665,1.067,1.067,0.95,P07 Tea Stop stile,P07 Tea Stop stile.001

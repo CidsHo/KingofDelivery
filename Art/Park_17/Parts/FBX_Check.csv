@@ -1,0 +1,14 @@
+id,file,dim_delta_mm,triangles,materials,uv_sets,color_sets,status
+Door_Studio,Door_Studio_v01.fbx,0.00238,12636,7,1,0,pass
+Door_Review,Door_Review_v01.fbx,0.00238,20720,7,1,0,pass
+Visitor_Call,Visitor_Call_v01.fbx,1e-05,6228,7,1,0,pass
+Dispatch_Pad,Dispatch_Pad_v01.fbx,2e-05,3384,5,1,0,pass
+Screen_120,Screen_120_v01.fbx,7e-05,5076,5,1,0,pass
+Baffle_150,Baffle_150_v01.fbx,1e-05,2068,3,1,0,pass
+Relief_0,Relief_0_v01.fbx,1e-05,8290,11,1,0,pass
+Relief_1,Relief_1_v01.fbx,1e-05,8290,11,1,0,pass
+Relief_2,Relief_2_v01.fbx,1e-05,8290,11,1,0,pass
+Bench_160,Bench_160_v01.fbx,1e-05,4140,5,1,0,pass
+Colour_Notebook,Colour_Notebook_v01.fbx,1e-05,22436,23,1,0,pass
+Fan_Deck,Fan_Deck_v01.fbx,0.00439,728,12,1,0,pass
+Scroll_Rack,Scroll_Rack_v01.fbx,0.00296,4716,6,1,0,pass

@@ -1,0 +1,27 @@
+test,result,evidence
+A12 East,pass,Park_17/Checks/A12.csv
+A12 Branch,pass,Park_17/Checks/A12.csv
+A12 Lift_to_turn,pass,Park_17/Checks/A12.csv
+A12 West_lift,pass,Park_17/Checks/A12.csv
+A12 Office_entry,pass,Park_17/Checks/A12.csv
+A12 Handoff,pass,Park_17/Checks/A12.csv
+A12 Review_entry,pass,Park_17/Checks/A12.csv
+A12 Review_front,pass,Park_17/Checks/A12.csv
+A12 Pantry_entry,pass,Park_17/Checks/A12.csv
+Lobby Centre,pass,Park_17/Checks/Lobby.csv
+Lobby West,pass,Park_17/Checks/Lobby.csv
+Lobby East,pass,Park_17/Checks/Lobby.csv
+Lobby West_lift,pass,Park_17/Checks/Lobby.csv
+Lobby Centre_exit,pass,Park_17/Checks/Lobby.csv
+A static path 1207,pass,Park_17/Checks/Path_A.csv
+A static path Metro,pass,Park_17/Checks/Path_A.csv
+A static path Pantry,pass,Park_17/Checks/Path_A.csv
+G static path Gates,pass,Park_17/Checks/Path_G.csv
+1206 and 1207 swept samples,pass,Park_17/Checks/Swing.csv
+17 cameras,pass,Park_17/Checks/Tracks.csv
+4 inspection cameras,pass,Park_17/Checks/Inspect_tracks.csv
+13 FBX round trips,pass,Park_17/Parts/FBX_Check.csv
+kit placement,pass,Park_17/Checks/Usage.csv
+UE movement and collisions,pending,Park_17/RETURN.md
+UE budget and look,pending,Park_17/RETURN.md
+interactive delivery and live elevator,pending,Park_17/RETURN.md

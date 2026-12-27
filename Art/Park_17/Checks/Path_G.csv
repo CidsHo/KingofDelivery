@@ -1,0 +1,4 @@
+route,segment,x1,y1,x2,y2,clear_diameter,limiting_object,points,floor_min,floor_max,headroom,no_ceiling_hit
+Gates,0,-12,-34,-12.0,-21.17,1.436,Swing pivot.003,390,-0.003,0.002,3.598,390
+Gates,1,-12.0,-21.17,-13.46,-21.17,2.1776,SM_KOD_A12_LiftFrame_v01,48,-0.003,0.0,3.6,48
+Gates,2,-13.46,-21.17,-13.46,-18.62,1.377,Bronze return.001,81,0.0,0.004,2.21,33

@@ -1,0 +1,7 @@
+key,zh-CN,en,field,reference
+Room.DisplayId,,,1206,05 | 1206 entry / Data | 1206
+Room.DisplayId,,,1207,DSG v02 / 05 DisplayId
+Room.Meeting,会议室,Meeting Room,,DSG v02 / 06 zh-CN + 07 en
+Meeting.Free,空闲,Available,,DSG v02 / 09 Free / Busy=0
+Meeting.Busy,使用中,In use,,DSG v02 / 09 Busy / Busy=1
+orderId,,,036,CDL v03 / ticket / source Layers + Bindings.json

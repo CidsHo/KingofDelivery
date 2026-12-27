@@ -1,5 +1,9 @@
 # KingofDelivery 并行美术任务
 
+**[P17 · A 座首层与十二层](../Park_17/README.md)**　四组有新续作，均待接手。[A 门套与按钮](A_OF012/TASK.md) · [B 货架试装](B_SH003/TASK.md) · [C 提袋与双杯](C_Delivery/TASK.md) · [D 分体牌](D_Signs/TASK.md)。先克隆最新工作树，在 [Inspect 场景](../Park_17/Scenes/Inspect.blend) 和 [对照页](../Park_17/Review.html) 查看上下文。独立的 SH_B105 仍由发包人指派。
+
+<!-- END P17 -->
+
 **[P16 · 拾叶花房和纸间书屋](../Park_16/README.md)**　新场景可领取 [SH_B105 通勤咖啡店](SH_B105/TASK.md)，目前由发包人决定分配。先读[实物与角色标准](../ProductionStandards.md)及[公共库](../Components/README.md)。A 至 D 的回传和下一项检查见[整合表](../District/Work.md)。技能在项目根目录的 `.agents/skills/kod-scene-production/`。
 
 <!-- END P16 -->

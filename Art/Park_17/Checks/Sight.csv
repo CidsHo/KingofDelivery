@@ -1,0 +1,86 @@
+camera,index,error_mm,roll_rad,aim_dot
+P15 Walk Metro,0,0.0,0.0,
+P15 Walk EastPlatform,0,0.0,0.0,
+P15 Walk Retail,0,0.0,0.0,
+P15 Walk ConcourseStair,0,0.0,0.0,
+P15 Walk Coffee,0,0.0,0.0,
+P15 Walk South,0,0.0,0.0,
+P15 Walk North,0,0.0,0.0,
+P15 Walk East,0,0.0,0.0,
+P15 Walk West,0,0.0,0.0,
+P15 Walk Blue,0,0.001,0.0,
+P15 Walk Ochre,0,0.0,0.0,
+P15 Walk Fire,0,0.0,0.0,
+Route S03-036,0,0.0,0.0,
+Route S03-037,0,0.0,0.0,
+P17 Metro 1207,0,0.0,0.0,
+Route S03-Tea,0,0.0,0.0,
+P17 Metro Pantry,0,0.0,0.0,
+P15 Walk Metro,-10,0.0,0.0,
+P15 Walk EastPlatform,-10,0.0,0.0,
+P15 Walk Retail,-10,0.0,0.0,
+P15 Walk ConcourseStair,-10,0.0,0.0,
+P15 Walk Coffee,-10,0.0,0.0,
+P15 Walk South,-10,0.0,0.0,
+P15 Walk North,-10,0.0,0.0,
+P15 Walk East,-10,0.0,0.0,
+P15 Walk West,-10,0.0,0.0,
+P15 Walk Blue,-10,0.001,0.0,
+P15 Walk Ochre,-10,0.0,0.0,
+P15 Walk Fire,-10,0.0,0.0,
+Route S03-036,-10,0.0,0.0,
+Route S03-037,-10,0.0,0.0,
+P17 Metro 1207,-10,0.0,0.0,
+Route S03-Tea,-10,0.0,0.0,
+P17 Metro Pantry,-10,0.0,0.0,
+P15 Walk Metro,-7,0.0038,0.0,
+P15 Walk EastPlatform,-7,0.0038,0.0,
+P15 Walk Retail,-7,0.0038,0.0,
+P15 Walk ConcourseStair,-7,0.0038,0.0,
+P15 Walk Coffee,-7,0.0038,0.0,
+P15 Walk South,-7,0.0038,0.0,
+P15 Walk North,-7,0.0038,0.0,
+P15 Walk East,-7,0.0038,0.0,
+P15 Walk West,-7,0.0038,0.0,
+P15 Walk Blue,-7,0.0038,0.0,
+P15 Walk Ochre,-7,0.0038,0.0,
+P15 Walk Fire,-7,0.0038,0.0,
+Route S03-036,-7,0.0038,0.0,
+Route S03-037,-7,0.0038,0.0,
+P17 Metro 1207,-7,0.0038,0.0,
+Route S03-Tea,-7,0.0038,0.0,
+P17 Metro Pantry,-7,0.0038,0.0,
+P15 Walk Metro,-3,0.0038,0.0,
+P15 Walk EastPlatform,-3,0.0038,0.0,
+P15 Walk Retail,-3,0.0038,0.0,
+P15 Walk ConcourseStair,-3,0.0038,0.0,
+P15 Walk Coffee,-3,0.0038,0.0,
+P15 Walk South,-3,0.0038,0.0,
+P15 Walk North,-3,0.0038,0.0,
+P15 Walk East,-3,0.0038,0.0,
+P15 Walk West,-3,0.0038,0.0,
+P15 Walk Blue,-3,0.0038,0.0,
+P15 Walk Ochre,-3,0.0038,0.0,
+P15 Walk Fire,-3,0.0038,0.0,
+Route S03-036,-3,0.0038,0.0,
+Route S03-037,-3,0.0038,0.0,
+P17 Metro 1207,-3,0.0038,0.0,
+Route S03-Tea,-3,0.0038,0.0,
+P17 Metro Pantry,-3,0.0038,0.0,
+P15 Walk Metro,-1,0.0038,0.0,1.0
+P15 Walk EastPlatform,-1,0.0038,0.0,1.0
+P15 Walk Retail,-1,0.0038,0.0,1.0
+P15 Walk ConcourseStair,-1,0.0038,0.0,1.0
+P15 Walk Coffee,-1,0.0038,0.0,1.0
+P15 Walk South,-1,0.0038,0.0,1.0
+P15 Walk North,-1,0.0038,0.0,1.0
+P15 Walk East,-1,0.0038,0.0,1.0
+P15 Walk West,-1,0.0038,0.0,1.0
+P15 Walk Blue,-1,0.0038,0.0,1.0
+P15 Walk Ochre,-1,0.0038,0.0,1.0
+P15 Walk Fire,-1,0.0038,0.0,1.0
+Route S03-036,-1,0.0038,0.0,1.0
+Route S03-037,-1,0.0038,0.0,0.9999999403953552
+P17 Metro 1207,-1,0.0038,0.0,0.9999999403953552
+Route S03-Tea,-1,0.0038,0.0,1.0
+P17 Metro Pantry,-1,0.0038,0.0,1.0

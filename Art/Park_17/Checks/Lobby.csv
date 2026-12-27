@@ -1,0 +1,6 @@
+zone,axis,from_m,to_m,centre_m,edge_L,edge_R,clear_m,centred_m,target_m,left_limit,right_limit
+Centre,Y,-31.3,-26.8,-12,-12.718,-11.282,1.436,1.436,0.95,Swing pivot.003,Swing pivot.004
+West,Y,-31.3,-26.8,-13.588,-14.159,-12.992,1.167,1.142,0.9,Welcome countertop,Swing pivot.002
+East,Y,-31.3,-26.8,-10.413,-11.008,-9.817,1.191,1.19,0.9,Swing pivot.005,Swing pivot.006
+West_lift,Y,-21.54,-18.68,-13.46,-14.1485,-12.7715,1.377,1.377,0.95,Bronze return,Bronze return.001
+Centre_exit,Y,-26.8,-21.54,-12,-14.7693,-9.4626,5.3067,5.0749,2.2,Garden rosette 4,Garden rosette 5

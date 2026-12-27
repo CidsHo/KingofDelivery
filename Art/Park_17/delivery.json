@@ -1,0 +1,42 @@
+{
+  "task": "P17_A12",
+  "scene": "Park_17/Scenes/Inspect.blend",
+  "registries": [
+    "Components/Registry.csv",
+    "Park_17/Parts/Registry.csv"
+  ],
+  "instances": "Park_17/Data/Instances.csv",
+  "measurements": "Park_17/Checks/Measurements.csv",
+  "views": [
+    "Park_17/Views/Bank_Night.png",
+    "Park_17/Views/Before_Gallery_Day.png",
+    "Park_17/Views/Before_Lift_Day.png",
+    "Park_17/Views/Before_Meeting_Day.png",
+    "Park_17/Views/Before_Work_Day.png",
+    "Park_17/Views/Bench_Day.png",
+    "Park_17/Views/BranchFit_Day.png",
+    "Park_17/Views/Branch_Day.png",
+    "Park_17/Views/Detail_Day.png",
+    "Park_17/Views/Entry_Day.png",
+    "Park_17/Views/GalleryFit_Day.png",
+    "Park_17/Views/Gallery_Day.png",
+    "Park_17/Views/Gallery_Night.png",
+    "Park_17/Views/GateReader_Day.png",
+    "Park_17/Views/GatesClosed_Day.png",
+    "Park_17/Views/GatesFit_Day.png",
+    "Park_17/Views/Gates_Day.png",
+    "Park_17/Views/LiftFit_Day.png",
+    "Park_17/Views/Lift_Day.png",
+    "Park_17/Views/Meeting_Day.png",
+    "Park_17/Views/Parcel_Day.png",
+    "Park_17/Views/PlaqueBlank_Day.png",
+    "Park_17/Views/PlaqueBusy_Day.png",
+    "Park_17/Views/Plaque_Day.png",
+    "Park_17/Views/Reception_Day.png",
+    "Park_17/Views/StudioClosed_Day.png",
+    "Park_17/Views/Studio_Day.png",
+    "Park_17/Views/TeaInside_Day.png",
+    "Park_17/Views/Tea_Day.png",
+    "Park_17/Views/Work_Day.png"
+  ]
+}
