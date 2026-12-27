@@ -18,7 +18,7 @@ def accept(tri,ids0,points,up,down):
   with np.errstate(invalid='ignore',divide='ignore'):
    j=(px*v[:,1]-py*v[:,0])/det;i=(py*u[:,0]-px*u[:,1])/det
    height=a[:,2]+j*u[:,2]+i*v[:,2]
-  ok=(abs(det)>.0000001)&(i>=-1e-5)&(j>=-1e-5)&(i+j<1.00001)&(height>=z-down)&(height<=z+up)
+   ok=(abs(det)>.0000001)&(i>=-1e-5)&(j>=-1e-5)&(i+j<1.00001)&(height>=z-down)&(height<=z+up)
   if ok.any():found[k]=names[ids0[np.flatnonzero(ok)[0]]]
  return found
 low=src.min(1);high=src.max(1)

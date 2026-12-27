@@ -2,9 +2,8 @@
 import bpy as b, numpy as np, math, json,os,sys
 from pathlib import Path
 from mathutils import Vector as V
-from mathutils.bvhtree import BVHTree
 R=Path(__file__).resolve().parents[1]
-D=Path(os.environ.get('KOD_CACHE','/workspace/scratch/p20'));D.mkdir(exist_ok=True,parents=True)
+D=Path(os.environ.get('KOD_CACHE',R/'Cache/check'));D.mkdir(exist_ok=True,parents=True)
 s=b.context.scene
 s.frame_set(615)
 L=[]
@@ -35,7 +34,7 @@ def collect(c):
  valid.update(c.objects)
  for q in c.children:collect(q)
 collect(s.collection)
-mats={};names=[];arrays=[];objids=[];rg=[];triangles=0
+names=[];arrays=[];objids=[]
 regions=[(-43,1,-13.7,5,14,-6.41),(-42,-4,-6.6,0,15,-.32),(-29,-38,-6.55,-1,-2,-.44),(-37,-56,-.35,8,-8,10.88),( -25,-80,-.35,2,-55,2.1),(-20,-42.2,46.3,6.2,-9,51)]
 instances=[]
 for it in b.context.evaluated_depsgraph_get().object_instances:
@@ -64,7 +63,6 @@ for o,a in [(o,np.asarray(o.matrix_world,dtype='f')) for o in sorted(valid,key=l
 tri=np.concatenate(arrays)
 del arrays
 tri.tofile(D/'tri.f32')
-(D/'mats.json').write_text(json.dumps(list(mats.values())))
 np.save(D/'index',np.array(objids,dtype='i'))
 (D/'names.json').write_text(json.dumps(names))
 print('surfaces',len(tri),len(names),flush=True)

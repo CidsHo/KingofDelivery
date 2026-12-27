@@ -1,0 +1,27 @@
+{
+ "P15 Walk South": {
+  "samples": 734,
+  "missing": 0,
+  "examples": []
+ },
+ "P15 Walk Metro": {
+  "samples": 659,
+  "missing": 0,
+  "examples": []
+ },
+ "P15 Walk North": {
+  "samples": 896,
+  "missing": 0,
+  "examples": []
+ },
+ "P17 Metro 1207": {
+  "samples": 777,
+  "missing": 0,
+  "examples": []
+ },
+ "Void": {
+  "samples": 2073,
+  "hits": 0,
+  "examples": []
+ }
+}

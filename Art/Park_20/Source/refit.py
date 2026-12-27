@@ -64,6 +64,21 @@ for o in list(s.objects):
   cut(-16.011,-36.12,5.35,-5.045,-21.77,10.53)
  elif key=='A':
   if 'Curtain wall' in o.name:cut(5.81,-39.45,46.795,6.32,-12.95,50.499)
+# The former SW descending flight below 3F no longer leads anywhere.
+# The 3F to 4F flight keeps its own steps and handrail on top of this finished landing.
+if key=='Mall':
+ for o in list(s.objects):
+  if o.name in ('P09 Flight rail','P09 Stair','P09 Nose'):
+   chop(o,(-28.44,-37.29,10.50,-25.14,-31.382,11.91))
+ for o in list(s.objects):
+  if o.name=='P09 Screed':
+   finish=o.data.materials[0];col=o.users_collection[0];break
+ def fill(name,x,X,y,Y,z,Z):
+  m=b.data.meshes.new(name)
+  m.from_pydata([(i,j,k) for k in (z,Z) for i,j in [(x,y),(X,y),(X,Y),(x,Y)]],[],[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)])
+  m.materials.append(finish);col.objects.link(b.data.objects.new(name,m))
+ fill('P20 3F SW landing',-28.396,-25.213,-37.281,-31.359,10.548,10.8)
+
 n=len(gone)
 b.data.batch_remove(ids=list(gone))
 b.data.orphans_purge(do_recursive=True)

@@ -1,4 +1,4 @@
-"""Batch lighting proof. Restrict invisible adjacent blocks in memory, using P19 linked assets."""
+"""Cycles lighting proofs from P20 linked geometry, grouped by the visible sectors."""
 import sys,os,json,shutil,tempfile,subprocess as sub,numpy as np,bpy as b
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]/'Views'

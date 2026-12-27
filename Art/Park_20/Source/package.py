@@ -11,6 +11,9 @@ for _,link,status in Q['libraries']:
  f=(R/link).resolve()
  assert status and f.is_file(),f
  files.add(f)
+# Standalone reconstruction uses the original upstream P19 blocks and tables.
+for filename in ['Scenes/Street.blend','Scenes/Mall.blend','Scenes/A.blend','Scenes/Details.blend','Scenes/Park.blend','Data/Type.json','Data/Walks.json']:
+ files.add(R.parent/'Park_19'/filename)
 for doc in ('Progress.md','ProductionStandards.md','District/Work.md'):
  files.add(R.parent/doc)
 assert all((R/n).exists() for n in ['Review.html','Plan.svg','README.md','Build.md'])

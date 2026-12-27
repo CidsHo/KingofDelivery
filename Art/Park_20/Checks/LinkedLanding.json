@@ -1,0 +1,33 @@
+{
+ "scene": "P20 Park",
+ "landingSamples": 288,
+ "base": 10.548,
+ "top": 10.800000190734863,
+ "sheetMissing": 0,
+ "objects": 18704,
+ "missing": [],
+ "roots": [
+  "P05 | 00 Clock and switches",
+  "Level Street",
+  "Level Mall",
+  "Level A",
+  "Level B",
+  "Level C",
+  "Level Old",
+  "Level Row",
+  "Level Edge",
+  "Level Ground",
+  "Level Props",
+  "Review",
+  "Routes from S03",
+  "Level Rail",
+  "Level Gardens",
+  "P14 Visit",
+  "Level Market",
+  "Level Motor",
+  "Level Sky",
+  "P15 Inspection",
+  "P15 Joint beds",
+  "P20 additions"
+ ]
+}
