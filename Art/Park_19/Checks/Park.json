@@ -1,0 +1,152 @@
+{
+ "scene": "P19 Park",
+ "objects": 19292,
+ "libraries": [
+  [
+   "A.blend",
+   "Scenes/A.blend",
+   true
+  ],
+  [
+   "B.blend",
+   "../Park_15/Blocks/B.blend",
+   true
+  ],
+  [
+   "C.blend",
+   "../Park_15/Blocks/C.blend",
+   true
+  ],
+  [
+   "Details.blend",
+   "Scenes/Details.blend",
+   true
+  ],
+  [
+   "Edge.blend",
+   "../Park_15/Blocks/Edge.blend",
+   true
+  ],
+  [
+   "Gardens.blend",
+   "../Park_15/Blocks/Gardens.blend",
+   true
+  ],
+  [
+   "Ground.blend",
+   "../Park_15/Blocks/Ground.blend",
+   true
+  ],
+  [
+   "Mall.blend",
+   "Scenes/Mall.blend",
+   true
+  ],
+  [
+   "Market.blend",
+   "Scenes/B1.blend",
+   true
+  ],
+  [
+   "Motor.blend",
+   "../Park_15/Blocks/Motor.blend",
+   true
+  ],
+  [
+   "Old.blend",
+   "../Park_15/Blocks/Old.blend",
+   true
+  ],
+  [
+   "Props.blend",
+   "../Park_15/Blocks/Props.blend",
+   true
+  ],
+  [
+   "Rail.blend",
+   "Scenes/Rail.blend",
+   true
+  ],
+  [
+   "Row.blend",
+   "../Park_15/Blocks/Row.blend",
+   true
+  ],
+  [
+   "ShopKit.blend",
+   "../Components/ShopKit.blend",
+   true
+  ],
+  [
+   "Sky.blend",
+   "../Park_15/Blocks/Sky.blend",
+   true
+  ],
+  [
+   "Street.blend",
+   "Scenes/Street.blend",
+   true
+  ]
+ ],
+ "missing": [],
+ "cameraError": 0.0,
+ "samples": {
+  "P15 Walk Metro": {
+   "samples": 828,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "P17 Metro 1207": {
+   "samples": 983,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "P17 Metro Pantry": {
+   "samples": 880,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "P15 Walk EastPlatform": {
+   "samples": 1011,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "P15 Walk Coffee": {
+   "samples": 977,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "Entrance": {
+   "samples": 189,
+   "limitedSide": 0.7105,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "Void": {
+   "obstructed": []
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "P19 Inspect",
+ "objects": 9850,
+ "libraries": [
+  [
+   "A.blend",
+   "Scenes/A.blend",
+   true
+  ],
+  [
+   "B1.blend",
+   "Scenes/B1.blend",
+   true
+  ],
+  [
+   "Details.blend",
+   "Scenes/Details.blend",
+   true
+  ],
+  [
+   "Mall.blend",
+   "Scenes/Mall.blend",
+   true
+  ],
+  [
+   "Rail.blend",
+   "Scenes/Rail.blend",
+   true
+  ],
+  [
+   "ShopKit.blend",
+   "../Components/ShopKit.blend",
+   true
+  ],
+  [
+   "Street.blend",
+   "Scenes/Street.blend",
+   true
+  ]
+ ],
+ "missing": [],
+ "cameraError": 0.0,
+ "samples": {
+  "P15 Walk Metro": {
+   "samples": 828,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "P17 Metro 1207": {
+   "samples": 983,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "P17 Metro Pantry": {
+   "samples": 880,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "P15 Walk EastPlatform": {
+   "samples": 1011,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "P15 Walk Coffee": {
+   "samples": 977,
+   "limitedSide": 0.5182,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "Entrance": {
+   "samples": 189,
+   "limitedSide": 0.7105,
+   "noFloorCount": 0,
+   "noFloor": [],
+   "nHits": 0,
+   "hits": [],
+   "obstacles": []
+  },
+  "Void": {
+   "obstructed": []
+  }
+ }
+}
