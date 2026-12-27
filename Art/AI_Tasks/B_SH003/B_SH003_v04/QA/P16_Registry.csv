@@ -1,0 +1,5 @@
+id,version,library,mesh,source,width_m,depth_m,height_m,triangles,slots
+SM_KOD_B03_C01_AmberPair_v03,v03,Components/ShopKit.blend,SM_KOD_B03_C01_AmberPair_v03,AI_Tasks/B_SH003/B_SH003_v03/FBX/SM_KOD_B03_C01_AmberPair_v03.fbx,0.23059,0.11059,0.11400,1776,2
+SM_KOD_B03_C01_SeaBowl_v03,v03,Components/ShopKit.blend,SM_KOD_B03_C01_SeaBowl_v03,AI_Tasks/B_SH003/B_SH003_v03/FBX/SM_KOD_B03_C01_SeaBowl_v03.fbx,0.27282,0.27282,0.09000,1052,1
+SM_KOD_B03_C01_RibbedCarafe_v03,v03,Components/ShopKit.blend,SM_KOD_B03_C01_RibbedCarafe_v03,AI_Tasks/B_SH003/B_SH003_v03/FBX/SM_KOD_B03_C01_RibbedCarafe_v03.fbx,0.17647,0.17647,0.30500,2096,4
+Bay120,v01,Components/ShopKit.blend,Bay120,KOD,1.20000,0.38100,2.13800,5864,5

@@ -47,3 +47,11 @@ blender -b B_SH003_v04_C01.blend --disable-autoexec --python-exit-code 1 -P Sour
 预览使用低采样与离线降噪。玻璃边缘、细字和木纹在降噪后有轻微软化，检查刻度与近距离材质可提高采样数重渲。
 
 全部预览和对比图放齐后，可运行 `python Source/Standalone.py`，在上级目录生成 B_SH003_v04_Review.html。单文件版嵌入 15 张渲染、3 张对照与可下载的清单和回执。仓库中直接使用 Review.html 及旁边的图片目录即可。
+
+## P16 接口复查
+
+在完整仓库内运行以下命令。输入采用 abdeeb8 版本 Art/Components/FBX/Bay120_v01.fbx、B v02 旧架 FBX、v03 源场景与库存以及本目录 v04。QA 下的 P16_Registry、P16_Usage、P16_Existing 分别摘录 Art/Components/Registry.csv、Art/Park_16/Checks/Usage.csv、Art/Components/Existing.csv 涉及本次接口的原行。脚本只在 QA 写出 P16_Bays、P16_Fit、P16_Inventory 三张表，不保存加载过的场景。
+
+~~~bash
+blender -b --factory-startup --python-exit-code 1 -P Source/P16Fit.py -- ../../../Components/FBX/Bay120_v01.fbx
+~~~
