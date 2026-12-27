@@ -1,0 +1,35 @@
+﻿Surface,Variant,Layer,Key,Language,Value,X,Y,Width,Height,Font_px
+Bag,Bag,Text,Store.DisplayName,zh-CN,半日茶间,100,866,676,135,92
+Bag,Bag,Text,Store.DisplayName,en,BANRI TEA,100,1001,676,75,44
+Tea,Tea,Text,Store.DisplayName,zh-CN,半日茶间,678,556,692,114,76
+Tea,Tea,Text,Store.DisplayName,en,BANRI TEA,678,670,692,65,37
+Film,Film,Text,Store.DisplayName,zh-CN,半日茶间,262,586,500,97,66
+Film,Film,Text,Store.DisplayName,en,BANRI TEA,262,683,500,54,34
+Ticket,Ticket_Shop,Text,Store.DisplayName,zh-CN,半日茶间,188,34,217,108,42
+Ticket,Ticket_Shop,Text,Store.DisplayName,en,BANRI TEA,405,34,225,108,30
+Ticket,Ticket_Shop,Text,Order.Number,zh-CN,订单,44,215,161,82,45
+Ticket,Ticket_Shop,Text,Order.Number,en,Order,44,297,161,52,29
+Ticket,Ticket_Shop,Data,Order.DisplayId,id,036,218,188,433,181,202
+Ticket,Ticket_Shop,Text,Order.Destination,zh-CN,送至,248,441,142,68,35
+Ticket,Ticket_Shop,Text,Order.Destination,en,Deliver to,248,509,142,42,22
+Ticket,Ticket_Shop,Data,Order.DestinationRoomId,id,1206,398,411,244,158,98
+Ticket,Ticket_Shop,Text,Item.Oolong,zh-CN,桂花乌龙鲜奶茶,116,618,507,43,32
+Ticket,Ticket_Shop,Text,Item.Oolong,en,Osmanthus oolong milk tea,116,661,507,36,23
+Ticket,Ticket_Shop,Text,Item.BrownSugar,zh-CN,黑糖珍珠鲜奶,116,709,507,43,32
+Ticket,Ticket_Shop,Text,Item.BrownSugar,en,Brown sugar boba milk,116,752,507,36,23
+Ticket,Ticket_Shop,Text,Order.Options,zh-CN,少冰 · 三分糖,116,800,507,43,32
+Ticket,Ticket_Shop,Text,Order.Options,en,Less ice · 30% sugar,116,843,507,36,23
+Ticket,Ticket_Alternate,Text,Store.DisplayName,zh-CN,半日茶间,188,34,217,108,42
+Ticket,Ticket_Alternate,Text,Store.DisplayName,en,BANRI TEA,405,34,225,108,30
+Ticket,Ticket_Alternate,Text,Order.Number,zh-CN,订单,44,215,161,82,45
+Ticket,Ticket_Alternate,Text,Order.Number,en,Order,44,297,161,52,29
+Ticket,Ticket_Alternate,Data,Order.DisplayId,id,037,218,188,433,181,202
+Ticket,Ticket_Alternate,Text,Order.Destination,zh-CN,送至,248,441,142,68,35
+Ticket,Ticket_Alternate,Text,Order.Destination,en,Deliver to,248,509,142,42,22
+Ticket,Ticket_Alternate,Data,Order.DestinationRoomId,id,1207,398,411,244,158,98
+Ticket,Ticket_Alternate,Text,Item.Oolong,zh-CN,桂花乌龙鲜奶茶,116,618,507,43,32
+Ticket,Ticket_Alternate,Text,Item.Oolong,en,Osmanthus oolong milk tea,116,661,507,36,23
+Ticket,Ticket_Alternate,Text,Item.BrownSugar,zh-CN,黑糖珍珠鲜奶,116,709,507,43,32
+Ticket,Ticket_Alternate,Text,Item.BrownSugar,en,Brown sugar boba milk,116,752,507,36,23
+Ticket,Ticket_Alternate,Text,Order.Options,zh-CN,少冰 · 三分糖,116,800,507,43,32
+Ticket,Ticket_Alternate,Text,Order.Options,en,Less ice · 30% sugar,116,843,507,36,23

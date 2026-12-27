@@ -4,12 +4,12 @@
 
 |项|当前记录|
 |---|---|
-|状态|[第二轮 v02 进行中](TASK.md) · 已有无字底板保留|
+|状态|第二轮 v02 已交付，待验收。保留 v01 与 N01。|
 |执行方代号|CDL-Codex|
 |已读任务版本或提交|B01、P04、P05、P06、P07、P13 @ 44c83cf|
-|最近进展|整合组已更新 [P04 接口](TASK.md)，036 东窗房门内交接占位，已接收。|
-|依赖或待协调事项|可先用空白区域和图形占位。首层沿用 P02，12F 以 P04 门位为准，游戏数据由整合侧接入。|
-|成果路径或合并请求|v01 [场景](C_Delivery_v01/C_Delivery_v01.blend) · [完整包](C_Delivery_v01.zip) · [回执](C_Delivery_v01/RETURN.md)|
+|最近进展|两档八件回导、四套票面、S03 双单及 B v03 副本复测通过，附 P07 替代台面试放。|
+|依赖或待协调事项|整合组接入订单与路线，验证完整场景持物、UE 动态抓握和 LOD。|
+|成果路径或合并请求|v02 [母版](C_Delivery_v02/CDL_Assets_v02.blend) · [校样](C_Delivery_v02/Preview/CDL_v02_Proof.png) · [回执](C_Delivery_v02/RETURN.md) · v01 [场景](C_Delivery_v01/C_Delivery_v01.blend) · [完整包](C_Delivery_v01.zip) · [回执](C_Delivery_v01/RETURN.md)|
 
 ## 交接记录
 
@@ -29,3 +29,5 @@
 2026-12-27　整合组更新 [P02](../../Park_02/README.md) 试排，接续 036 门内交接占位和 1、3、6 米轻量版对照，交可替换台面需求及面数变化。与 B 核对柜台净空，与 A 核对开门扇区。旧 M1-07 点取消，勿制作额外商铺。 以上为续派内容，组内已读与成果以新回执为准。
 
 2026-12-28　CDL-Codex 接收 B01 与 P04，按 P13 两单和 P07 落点复核 v02，保留 v01。
+
+2026-12-28　CDL-Codex 提交 [C_Delivery_v02](C_Delivery_v02/) 与 [RETURN](C_Delivery_v02/RETURN.md)。036 随袋、037 留票，含 0906 / 0907 数据层及 B v03 双档复测，待整合验收。

@@ -1,0 +1,13 @@
+﻿FBX,Width_cm,Depth_cm,Height_cm,Origin_cm,Triangles,Saved_pct,UV,Slots,Materials,BottomVertices
+C_Delivery_v01/FBX/SM_KOD_CDL_Bag_v01.fbx,27.1187,16.1973,38.9702,0.0 0.0 0.0,17310,0.0,UV0,4,Bag Kraft Cord Hole,152
+C_Delivery_v01/FBX/SM_KOD_CDL_Cup_v01.fbx,9.5,9.5,15.995,0.0 0.0 0.0,9700,0.0,UV0,4,Tea Edge Film Dew,96
+C_Delivery_v01/FBX/SM_KOD_CDL_Ticket_v01.fbx,7.0002,0.9758,11.0009,0.0 0.0 0.0,812,0.0,UV0,1,Ticket,34
+C_Delivery_v01/FBX/SM_KOD_CDL_Tray_v01.fbx,24.0,12.0,6.0,0.0 0.0 0.0,5080,0.0,UV0,1,Pulp,167
+C_Delivery_v02/FBX/SM_KOD_CDL_Bag_Lite_v02.fbx,27.1187,16.1973,38.9702,0.0 0.0 0.0,4158,75.98,UV0,4,Bag Kraft Cord Hole,88
+C_Delivery_v02/FBX/SM_KOD_CDL_Bag_Near_v02.fbx,27.1187,16.1973,38.9702,0.0 0.0 0.0,17310,0.0,UV0,4,Bag Kraft Cord Hole,152
+C_Delivery_v02/FBX/SM_KOD_CDL_Cup_Lite_v02.fbx,9.5,9.5,15.9809,0.0 0.0 0.0,1788,81.57,UV0,4,Tea Edge Film Dew,32
+C_Delivery_v02/FBX/SM_KOD_CDL_Cup_Near_v02.fbx,9.5,9.5,15.995,0.0 0.0 0.0,9700,0.0,UV0,4,Tea Edge Film Dew,96
+C_Delivery_v02/FBX/SM_KOD_CDL_Ticket_Lite_v02.fbx,7.0002,0.9758,11.0007,0.0 0.0 0.0,136,83.25,UV0,1,Ticket,10
+C_Delivery_v02/FBX/SM_KOD_CDL_Ticket_Near_v02.fbx,7.0002,0.9758,11.0009,0.0 0.0 0.0,812,0.0,UV0,1,Ticket,34
+C_Delivery_v02/FBX/SM_KOD_CDL_Tray_Lite_v02.fbx,24.0,12.0,6.0,0.0 0.0 0.0,1496,70.55,UV0,1,Pulp,55
+C_Delivery_v02/FBX/SM_KOD_CDL_Tray_Near_v02.fbx,24.0,12.0,6.0,0.0 0.0 0.0,5080,0.0,UV0,1,Pulp,167
