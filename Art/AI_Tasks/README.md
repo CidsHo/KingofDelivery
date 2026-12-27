@@ -1,12 +1,12 @@
 # KingofDelivery 并行美术任务
 
-[P02 街区与 036 路线](../Park_02/README.md) · [生产规范](../ProductionStandards.md) · [生产进度与验收记录](../Progress.md)
+[P04 A 座与多租户标准层](../Park_04/README.md) · [P02 首层 036 路线](../Park_02/README.md) · [生产规范](../ProductionStandards.md) · [生产进度与验收记录](../Progress.md)
 
 **当前标准 [B01 · 双语物料与独立文字层](../Bilingual/README.md)**　默认交付中英双语样张，保留 N01 无字底板。各组共用 [文案表](../Bilingual/Strings.csv) 与 [测试数据](../Bilingual/Data.json)。请先看各组任务卡首段。
 
 [分层套件](../Bilingual/KOD_B01_kit.zip) · [双语实景与校对流程](../Bilingual/README.md) · [逐项排版记录](../Bilingual/Proof.csv)
 
-**2026-12-27 续派**　接手前以任务卡首段为准。旧共用裙房、长内街及 M1-07 已退回历史方案。A 查两层门扇与闸机，B 查开门并接 C01 单铺，C 做 036 门内交接占位，D 补南门左转与出梯分叉。详见[总图](../Park_02/Site/Plan.png)与[路线检查](../Park_02/Route/Check.csv)。
+**2026-12-27 更新**　先看各组任务卡首段。A 按新门心检查 1206 和东廊，B 继续 S03 和 C01，C 调整 036 门内交接，D 增补东廊尽头转向。依据 [12F 平面](../Park_04/Floor/FloorB.png)、[门位](../Park_04/Floor/Tenants.json) 和 [首层试走](../Park_02/Route/Check.csv)。旧版 12F 仅留档，1208–1210 为试拼编号。
 
 **目标**　先用一条短路线检验街铺取件、写字楼找路和到门交付这三种场景能否连起来。OF_002_v02 是视觉参考。它的样板单位为米，所有交接表统一写厘米。任务中的编号、店铺名及路线仅用于本次验证。
 

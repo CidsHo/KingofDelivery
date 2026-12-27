@@ -1,0 +1,20 @@
+{
+ "version":"P04.B1",
+ "units":"cm",
+ "tower":"A",
+ "level":12,
+ "floorZ":4680,
+ "envelope":[-3000,-4200,600,-600],
+ "hall":[-1500,-2800,-900,-2000],
+ "lifts":[[-1346,-2000],[-1054,-2000]],
+ "fixedRooms":{"05":[-1500,-2700],"06":[506,-2800],"07":[-1100,-3260]},
+ "studio":{"origin":[600,-2200],"yawZ":180,"window":"E","size":[400,600]},
+ "route036":[[-1200,-2100],[-1200,-2900],[506,-2900],[506,-2800]],
+ "permissions":{"active":[12],"entryFor036":"06"},
+ "bayEdges":[-890,-530,-170,200],
+ "bayY":[-2800,-2200],
+ "ids":["08","09","10"],
+ "fitouts":{"work":"小型办公","meet":"会客洽谈","display":"材料展示"},
+ "layouts":{"default":["work","meet","display"],"swap":["display","work","meet"]},
+ "activeLayout":"default"
+}
