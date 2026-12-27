@@ -1,0 +1,81 @@
+{
+  "unit": "cm",
+  "worldXY": "east,north",
+  "level": "12F",
+  "finishedZ": 4680,
+  "reference": "P02 hall arrival to hall-side Studio door. Design centreline only. Neither scheme changes the current route file.",
+  "options": [
+    {
+      "id": "A",
+      "door": [
+        -900,
+        -2700
+      ],
+      "path": [
+        [
+          -1200,
+          -2100
+        ],
+        [
+          -1200,
+          -2700
+        ],
+        [
+          -900,
+          -2700
+        ]
+      ],
+      "length": 900,
+      "rect": [
+        -890,
+        -2794,
+        -290,
+        -2394
+      ],
+      "origin": [
+        -290,
+        -2794
+      ],
+      "rotationZ": 90,
+      "window": "interior-south"
+    },
+    {
+      "id": "B",
+      "door": [
+        506,
+        -2800
+      ],
+      "path": [
+        [
+          -1200,
+          -2100
+        ],
+        [
+          -1200,
+          -2900
+        ],
+        [
+          506,
+          -2900
+        ],
+        [
+          506,
+          -2800
+        ]
+      ],
+      "length": 2606,
+      "rect": [
+        200,
+        -2800,
+        600,
+        -2200
+      ],
+      "origin": [
+        600,
+        -2200
+      ],
+      "rotationZ": 180,
+      "window": "facade-east"
+    }
+  ]
+}

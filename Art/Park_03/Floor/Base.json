@@ -1,0 +1,23 @@
+{
+  "version": "P02.study",
+  "building": "A",
+  "units": "cm",
+  "levels": {"first": 6, "last": 18, "base": 2520, "height": 360},
+  "envelope": [-3000, -4200, 600, -600],
+  "fixed": {
+    "hallOrigin": [-1500, -2800],
+    "hallSize": [600, 800],
+    "liftDoors": [[-1346, -2000], [-1054, -2000]],
+    "arrival": [-1200, -2100],
+    "passageOrigin": [-1300, -3610],
+    "passageSize": [200, 800],
+    "doors": {"Office": [-1500, -2700], "Studio": [-900, -2700], "Meeting": [-1100, -3260]},
+    "slot": {"Office": "05", "Studio": "06", "Meeting": "07"}
+  },
+  "rule": "Only the active destination is unlocked above the street. Reuse the same fit-out for a given tenant and floor across visits. Other floors have no loaded interior.",
+  "examples": [
+    {"level":8,"state":"proposal","fitOut":"行政办公室","finishes":"浅橡木、灰蓝织物","contents":"档案柜、成排工位、文件推车","openSlots":["Office","Studio"],"target":"Office"},
+    {"level":12,"state":"test","fitOut":"设计工作室","finishes":"白墙、浅木桌、绿色门牌","contents":"材料样板、晒图、外卖与个人物品","openSlots":["Studio"],"target":"Studio","order":"036"},
+    {"level":15,"state":"proposal","fitOut":"培训与会议","finishes":"深木饰面、暖灰吸音板","contents":"折叠桌、移动白板、叠椅","openSlots":["Meeting"],"target":"Meeting"}
+  ]
+}

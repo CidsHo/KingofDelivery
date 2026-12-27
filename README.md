@@ -6,7 +6,7 @@ KingofDelivery 使用 Unreal Engine 5.9（UE 5.9）开发。此仓库用于项�
 
 ## 美术生产
 
-**[第一阶段 · 产业园区与周边设施](Art/Park_02/README.md)**　查看 P02 紧凑商业、周围街区、标准层与 036 配送路线。[P01 试排存档](Art/Park_01/README.md)。
+**[第一阶段 · P03 街区与 A 座平面](Art/Park_03/README.md)**　查看更新后的住宅、商业街、外围写字楼和标准层两案。[P02 配送路线](Art/Park_02/README.md)。[P01 试排存档](Art/Park_01/README.md)。
 
 **[生产进度](Art/Progress.md)**　查看分包回报、样板、待验收项和下一步。
 
