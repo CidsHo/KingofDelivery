@@ -1,0 +1,8 @@
+OK zh-CN 29 strings 34 layers 59 slots
+OK en 29 strings 34 layers 59 slots
+OK dual 29 strings 34 layers 104 slots
+OK dual 29 strings 34 layers 104 slots
+OK dual 29 strings 34 layers 104 slots
+Shop 036 1206
+Alternate 037 1207
+DisplayName propagated to all five placements

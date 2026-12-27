@@ -1,0 +1,434 @@
+{
+ "Header_Text": {
+  "width": 2160,
+  "height": 504,
+  "base": "Header",
+  "variant": "Header",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    840,
+    49,
+    992,
+    273,
+    194,
+    194,
+    "#FFF3D9",
+    26
+   ],
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    840,
+    322,
+    992,
+    126,
+    80,
+    80,
+    "#A5CFC3",
+    0
+   ]
+  ]
+ },
+ "Pickup_Text": {
+  "width": 1200,
+  "height": 480,
+  "base": "Pickup",
+  "variant": "Pickup",
+  "layer": "Text",
+  "rows": [
+   [
+    "Action.Pickup",
+    "zh-CN",
+    "取餐",
+    541,
+    52,
+    580,
+    233,
+    171,
+    171,
+    "#FFF3D9",
+    18
+   ],
+   [
+    "Action.Pickup",
+    "en",
+    "Order Pickup",
+    541,
+    285,
+    580,
+    126,
+    64,
+    64,
+    "#A5CFC3",
+    0
+   ]
+  ]
+ },
+ "Bag_Text": {
+  "width": 1620,
+  "height": 1680,
+  "base": "Bag",
+  "variant": "Bag",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    100,
+    866,
+    676,
+    135,
+    92,
+    92,
+    "#174A3C",
+    14
+   ],
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    100,
+    1001,
+    676,
+    75,
+    44,
+    44,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Tea_Text": {
+  "width": 2048,
+  "height": 1024,
+  "base": "Tea",
+  "variant": "Tea",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    678,
+    556,
+    692,
+    114,
+    76,
+    76,
+    "#174A3C",
+    12
+   ],
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    678,
+    670,
+    692,
+    65,
+    37,
+    37,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Film_Text": {
+  "width": 1024,
+  "height": 1024,
+  "base": "Film",
+  "variant": "Film",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    262,
+    586,
+    500,
+    97,
+    66,
+    66,
+    "#174A3C",
+    7
+   ],
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    262,
+    683,
+    500,
+    54,
+    34,
+    34,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Orders_Text": {
+  "width": 960,
+  "height": 480,
+  "base": "Orders",
+  "variant": "Orders",
+  "layer": "Text",
+  "rows": [
+   [
+    "Order.Ready",
+    "zh-CN",
+    "待取餐",
+    396,
+    61,
+    520,
+    74,
+    56,
+    56,
+    "#FFF3D9",
+    0
+   ],
+   [
+    "Order.Ready",
+    "en",
+    "Ready for pickup",
+    396,
+    135,
+    520,
+    47,
+    32,
+    32,
+    "#A5CFC3",
+    0
+   ]
+  ]
+ },
+ "Orders_Data": {
+  "width": 960,
+  "height": 480,
+  "base": "Orders",
+  "variant": "Orders",
+  "layer": "Data",
+  "rows": [
+   [
+    "Order.DisplayId",
+    "id",
+    "036",
+    386,
+    192,
+    508,
+    147,
+    157,
+    157,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Ticket_Shop_Text": {
+  "width": 700,
+  "height": 1100,
+  "base": "Ticket",
+  "variant": "Ticket_Shop",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    188,
+    34,
+    217,
+    108,
+    42,
+    42,
+    "#174A3C",
+    0
+   ],
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    405,
+    34,
+    225,
+    108,
+    30,
+    30,
+    "#174A3C",
+    0
+   ],
+   [
+    "Order.Number",
+    "zh-CN",
+    "订单",
+    44,
+    215,
+    161,
+    82,
+    45,
+    45,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.Number",
+    "en",
+    "Order",
+    44,
+    297,
+    161,
+    52,
+    29,
+    29,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.Destination",
+    "zh-CN",
+    "送至",
+    248,
+    441,
+    142,
+    68,
+    35,
+    35,
+    "#FFF3D9",
+    0
+   ],
+   [
+    "Order.Destination",
+    "en",
+    "Deliver to",
+    248,
+    509,
+    142,
+    42,
+    22,
+    22,
+    "#A5CFC3",
+    0
+   ],
+   [
+    "Item.Oolong",
+    "zh-CN",
+    "桂花乌龙鲜奶茶",
+    116,
+    618,
+    507,
+    43,
+    32,
+    32,
+    "#192E30",
+    0
+   ],
+   [
+    "Item.Oolong",
+    "en",
+    "Osmanthus oolong milk tea",
+    116,
+    661,
+    507,
+    36,
+    23,
+    23,
+    "#174A3C",
+    0
+   ],
+   [
+    "Item.BrownSugar",
+    "zh-CN",
+    "黑糖珍珠鲜奶",
+    116,
+    709,
+    507,
+    43,
+    32,
+    32,
+    "#192E30",
+    0
+   ],
+   [
+    "Item.BrownSugar",
+    "en",
+    "Brown sugar boba milk",
+    116,
+    752,
+    507,
+    36,
+    23,
+    23,
+    "#174A3C",
+    0
+   ],
+   [
+    "Order.Options",
+    "zh-CN",
+    "少冰 · 三分糖",
+    116,
+    800,
+    507,
+    43,
+    32,
+    32,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.Options",
+    "en",
+    "Less ice · 30% sugar",
+    116,
+    843,
+    507,
+    36,
+    23,
+    23,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Ticket_Shop_Data": {
+  "width": 700,
+  "height": 1100,
+  "base": "Ticket",
+  "variant": "Ticket_Shop",
+  "layer": "Data",
+  "rows": [
+   [
+    "Order.DisplayId",
+    "id",
+    "036",
+    218,
+    188,
+    433,
+    181,
+    202,
+    202,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.DestinationRoomId",
+    "id",
+    "1206",
+    398,
+    411,
+    244,
+    158,
+    98,
+    98,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ }
+}

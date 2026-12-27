@@ -1,0 +1,278 @@
+{
+ "Header_Text": {
+  "width": 2160,
+  "height": 504,
+  "base": "Header",
+  "variant": "Header",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    840,
+    49,
+    992,
+    399,
+    80,
+    80,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Pickup_Text": {
+  "width": 1200,
+  "height": 480,
+  "base": "Pickup",
+  "variant": "Pickup",
+  "layer": "Text",
+  "rows": [
+   [
+    "Action.Pickup",
+    "en",
+    "Order Pickup",
+    541,
+    52,
+    580,
+    359,
+    64,
+    64,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Bag_Text": {
+  "width": 1620,
+  "height": 1680,
+  "base": "Bag",
+  "variant": "Bag",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    100,
+    866,
+    676,
+    210,
+    44,
+    44,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Tea_Text": {
+  "width": 2048,
+  "height": 1024,
+  "base": "Tea",
+  "variant": "Tea",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    678,
+    556,
+    692,
+    179,
+    37,
+    37,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Film_Text": {
+  "width": 1024,
+  "height": 1024,
+  "base": "Film",
+  "variant": "Film",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    262,
+    586,
+    500,
+    151,
+    34,
+    34,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Orders_Text": {
+  "width": 960,
+  "height": 480,
+  "base": "Orders",
+  "variant": "Orders",
+  "layer": "Text",
+  "rows": [
+   [
+    "Order.Ready",
+    "en",
+    "Ready for pickup",
+    396,
+    61,
+    520,
+    121,
+    32,
+    32,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Orders_Data": {
+  "width": 960,
+  "height": 480,
+  "base": "Orders",
+  "variant": "Orders",
+  "layer": "Data",
+  "rows": [
+   [
+    "Order.DisplayId",
+    "id",
+    "036",
+    386,
+    192,
+    508,
+    147,
+    157,
+    157,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Ticket_Shop_Text": {
+  "width": 700,
+  "height": 1100,
+  "base": "Ticket",
+  "variant": "Ticket_Shop",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "en",
+    "BANRI TEA",
+    188,
+    34,
+    442,
+    108,
+    30,
+    30,
+    "#174A3C",
+    0
+   ],
+   [
+    "Order.Number",
+    "en",
+    "Order",
+    44,
+    215,
+    161,
+    134,
+    29,
+    29,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.Destination",
+    "en",
+    "Deliver to",
+    248,
+    441,
+    142,
+    110,
+    22,
+    22,
+    "#FFF3D9",
+    0
+   ],
+   [
+    "Item.Oolong",
+    "en",
+    "Osmanthus oolong milk tea",
+    116,
+    618,
+    507,
+    79,
+    23,
+    23,
+    "#192E30",
+    0
+   ],
+   [
+    "Item.BrownSugar",
+    "en",
+    "Brown sugar boba milk",
+    116,
+    709,
+    507,
+    79,
+    23,
+    23,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.Options",
+    "en",
+    "Less ice · 30% sugar",
+    116,
+    800,
+    507,
+    79,
+    23,
+    23,
+    "#192E30",
+    0
+   ]
+  ]
+ },
+ "Ticket_Shop_Data": {
+  "width": 700,
+  "height": 1100,
+  "base": "Ticket",
+  "variant": "Ticket_Shop",
+  "layer": "Data",
+  "rows": [
+   [
+    "Order.DisplayId",
+    "id",
+    "036",
+    218,
+    188,
+    433,
+    181,
+    202,
+    202,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.DestinationRoomId",
+    "id",
+    "1206",
+    398,
+    411,
+    244,
+    158,
+    98,
+    98,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ }
+}

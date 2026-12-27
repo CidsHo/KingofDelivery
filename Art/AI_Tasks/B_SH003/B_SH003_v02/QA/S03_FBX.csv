@@ -1,0 +1,3 @@
+mesh,max_error_cm,origin_error_cm,UV,triangles,normal_min_length,result
+SM_KOD_B03_EntryLeaf,6e-06,0.0,1,8052,1.0,PASS
+SM_KOD_B03_EntryLeafR,6e-06,0.0,1,8052,1.0,PASS

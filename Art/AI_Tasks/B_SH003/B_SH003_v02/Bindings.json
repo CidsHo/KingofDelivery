@@ -1,0 +1,120 @@
+[
+  {
+    "object": "SM_KOD_B03_HeaderTemp",
+    "material": "M_B03_Header",
+    "surface": "Header",
+    "icon": "",
+    "layers": [
+      "Header_Text"
+    ],
+    "keys": [
+      "Store.DisplayName"
+    ]
+  },
+  {
+    "object": "SM_KOD_B03_PickupTemp",
+    "material": "M_B03_Pickup",
+    "surface": "Pickup",
+    "icon": "",
+    "layers": [
+      "Pickup_Text"
+    ],
+    "keys": [
+      "Action.Pickup"
+    ]
+  },
+  {
+    "object": "SM_KOD_B03_Register",
+    "material": "M_B03_Orders",
+    "surface": "Orders",
+    "icon": "",
+    "layers": [
+      "Orders_Text",
+      "Orders_Data"
+    ],
+    "keys": [
+      "Order.DisplayId",
+      "Order.Ready"
+    ]
+  },
+  {
+    "object": "SM_KOD_CDL_Bag_v01",
+    "material": "M_CDL_Bag_v01",
+    "surface": "Bag",
+    "icon": "",
+    "layers": [
+      "Bag_Text"
+    ],
+    "keys": [
+      "Store.DisplayName"
+    ]
+  },
+  {
+    "object": "SM_KOD_CDL_Ticket_v01",
+    "material": "M_CDL_Ticket_v01",
+    "surface": "Ticket",
+    "icon": "Ticket_Studio",
+    "layers": [
+      "Ticket_Shop_Text",
+      "Ticket_Shop_Data"
+    ],
+    "keys": [
+      "Item.BrownSugar",
+      "Item.Oolong",
+      "Order.Destination",
+      "Order.DestinationRoomId",
+      "Order.DisplayId",
+      "Order.Number",
+      "Order.Options",
+      "Store.DisplayName"
+    ]
+  },
+  {
+    "object": "SM_KOD_CDL_Cup_v01",
+    "material": "M_CDL_Tea_v01",
+    "surface": "Tea",
+    "icon": "",
+    "layers": [
+      "Tea_Text"
+    ],
+    "keys": [
+      "Store.DisplayName"
+    ]
+  },
+  {
+    "object": "SM_KOD_CDL_Cup_v01",
+    "material": "M_CDL_Film_v01",
+    "surface": "Film",
+    "icon": "",
+    "layers": [
+      "Film_Text"
+    ],
+    "keys": [
+      "Store.DisplayName"
+    ]
+  },
+  {
+    "object": "SM_KOD_CDL_Cup_v01.001",
+    "material": "M_CDL_Tea_v01",
+    "surface": "Tea",
+    "icon": "",
+    "layers": [
+      "Tea_Text"
+    ],
+    "keys": [
+      "Store.DisplayName"
+    ]
+  },
+  {
+    "object": "SM_KOD_CDL_Cup_v01.001",
+    "material": "M_CDL_Film_v01",
+    "surface": "Film",
+    "icon": "",
+    "layers": [
+      "Film_Text"
+    ],
+    "keys": [
+      "Store.DisplayName"
+    ]
+  }
+]

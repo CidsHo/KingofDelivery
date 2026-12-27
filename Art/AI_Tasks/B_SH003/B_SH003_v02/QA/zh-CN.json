@@ -1,0 +1,278 @@
+{
+ "Header_Text": {
+  "width": 2160,
+  "height": 504,
+  "base": "Header",
+  "variant": "Header",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    840,
+    49,
+    992,
+    399,
+    194,
+    194,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Pickup_Text": {
+  "width": 1200,
+  "height": 480,
+  "base": "Pickup",
+  "variant": "Pickup",
+  "layer": "Text",
+  "rows": [
+   [
+    "Action.Pickup",
+    "zh-CN",
+    "取餐",
+    541,
+    52,
+    580,
+    359,
+    171,
+    171,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Bag_Text": {
+  "width": 1620,
+  "height": 1680,
+  "base": "Bag",
+  "variant": "Bag",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    100,
+    866,
+    676,
+    210,
+    92,
+    92,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Tea_Text": {
+  "width": 2048,
+  "height": 1024,
+  "base": "Tea",
+  "variant": "Tea",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    678,
+    556,
+    692,
+    179,
+    76,
+    76,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Film_Text": {
+  "width": 1024,
+  "height": 1024,
+  "base": "Film",
+  "variant": "Film",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    262,
+    586,
+    500,
+    151,
+    66,
+    66,
+    "#174A3C",
+    0
+   ]
+  ]
+ },
+ "Orders_Text": {
+  "width": 960,
+  "height": 480,
+  "base": "Orders",
+  "variant": "Orders",
+  "layer": "Text",
+  "rows": [
+   [
+    "Order.Ready",
+    "zh-CN",
+    "待取餐",
+    396,
+    61,
+    520,
+    121,
+    56,
+    56,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Orders_Data": {
+  "width": 960,
+  "height": 480,
+  "base": "Orders",
+  "variant": "Orders",
+  "layer": "Data",
+  "rows": [
+   [
+    "Order.DisplayId",
+    "id",
+    "036",
+    386,
+    192,
+    508,
+    147,
+    157,
+    157,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ },
+ "Ticket_Shop_Text": {
+  "width": 700,
+  "height": 1100,
+  "base": "Ticket",
+  "variant": "Ticket_Shop",
+  "layer": "Text",
+  "rows": [
+   [
+    "Store.DisplayName",
+    "zh-CN",
+    "半日茶间",
+    188,
+    34,
+    442,
+    108,
+    42,
+    42,
+    "#174A3C",
+    0
+   ],
+   [
+    "Order.Number",
+    "zh-CN",
+    "订单",
+    44,
+    215,
+    161,
+    134,
+    45,
+    45,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.Destination",
+    "zh-CN",
+    "送至",
+    248,
+    441,
+    142,
+    110,
+    35,
+    35,
+    "#FFF3D9",
+    0
+   ],
+   [
+    "Item.Oolong",
+    "zh-CN",
+    "桂花乌龙鲜奶茶",
+    116,
+    618,
+    507,
+    79,
+    32,
+    32,
+    "#192E30",
+    0
+   ],
+   [
+    "Item.BrownSugar",
+    "zh-CN",
+    "黑糖珍珠鲜奶",
+    116,
+    709,
+    507,
+    79,
+    32,
+    32,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.Options",
+    "zh-CN",
+    "少冰 · 三分糖",
+    116,
+    800,
+    507,
+    79,
+    32,
+    32,
+    "#192E30",
+    0
+   ]
+  ]
+ },
+ "Ticket_Shop_Data": {
+  "width": 700,
+  "height": 1100,
+  "base": "Ticket",
+  "variant": "Ticket_Shop",
+  "layer": "Data",
+  "rows": [
+   [
+    "Order.DisplayId",
+    "id",
+    "036",
+    218,
+    188,
+    433,
+    181,
+    202,
+    202,
+    "#192E30",
+    0
+   ],
+   [
+    "Order.DestinationRoomId",
+    "id",
+    "1206",
+    398,
+    411,
+    244,
+    158,
+    98,
+    98,
+    "#FFF3D9",
+    0
+   ]
+  ]
+ }
+}
