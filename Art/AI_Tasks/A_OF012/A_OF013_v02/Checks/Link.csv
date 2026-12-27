@@ -1,0 +1,148 @@
+﻿X_cm,Y_cm,AxisRadius_cm,Nearest,D60
+700,1500,90.8,Landing_Level_Data,True
+699,1500,90.8,Landing_Level_Data,True
+698,1500,90.8,Landing_Level_Data,True
+697,1500,90.8022,Landing_Level_Data,True
+696,1500,90.8147,Landing_Level_Data,True
+695,1500,90.8383,Landing_Level_Data,True
+694,1500,90.8728,Landing_Level_Data,True
+693,1500,90.9183,Landing_Level_Data,True
+692,1500,90.9747,Landing_Level_Data,True
+691,1500,91.0422,Landing_Level_Data,True
+690,1500,91.1205,Landing_Level_Data,True
+689,1500,91.2098,Landing_Level_Data,True
+688,1500,91.3099,Landing_Level_Data,True
+687,1500,91.4208,Landing_Level_Data,True
+686,1500,91.5425,Landing_Level_Data,True
+685,1500,91.675,Landing_Level_Data,True
+684,1500,91.8182,Landing_Level_Data,True
+683,1500,91.972,Landing_Level_Data,True
+682,1500,92.1364,Landing_Level_Data,True
+681,1500,92.3114,Landing_Level_Data,True
+680,1500,92.4969,Landing_Level_Data,True
+679,1500,92.6927,Landing_Level_Data,True
+678,1500,92.8989,Landing_Level_Data,True
+677,1500,93.1154,Landing_Level_Data,True
+676,1500,93.3,Ground floor plate,True
+675,1500,93.3053,Ground floor plate,True
+674,1500,93.3214,Ground floor plate,True
+673,1500,93.3482,Ground floor plate,True
+672,1500,93.3857,Ground floor plate,True
+671,1500,93.4338,Ground floor plate,True
+670,1500,93.4927,Ground floor plate,True
+669,1500,93.5622,Ground floor plate,True
+668,1500,93.6423,Ground floor plate,True
+667,1500,93.733,Ground floor plate,True
+666,1500,93.8343,Ground floor plate,True
+665,1500,93.9462,Ground floor plate,True
+664,1500,94.0685,Ground floor plate,True
+663,1500,93.9415,Jamb 24,True
+662,1500,93.7444,Jamb 24,True
+661,1500,93.5575,Jamb 24,True
+660,1500,93.381,Jamb 24,True
+659,1500,93.2148,Jamb 24,True
+658,1500,93.0591,Jamb 24,True
+657,1500,92.914,Jamb 24,True
+656,1500,92.7793,Jamb 24,True
+655,1500,92.6553,Jamb 24,True
+654,1500,92.5419,Jamb 24,True
+653,1500,92.4392,Jamb 24,True
+652,1500,92.3472,Jamb 24,True
+651,1500,92.2659,Jamb 24,True
+650,1500,92.1955,Jamb 24,True
+649,1500,92.1358,Jamb 24,True
+648,1500,92.0869,Jamb 24,True
+647,1500,92.0489,Jamb 24,True
+646,1500,92.0217,Jamb 24,True
+645,1500,92.0054,Jamb 24,True
+644,1500,92.0,Jamb 24,True
+643,1500,92.0,Jamb 24,True
+642,1500,92.0,Jamb 24,True
+641,1500,92.0,Jamb 24,True
+640,1500,92.0,Jamb 24,True
+639,1500,92.0,Jamb 24,True
+638,1500,92.0,Jamb 24,True
+637,1500,92.0,Jamb 24,True
+636,1500,92.0,Jamb 24,True
+635,1500,91.9586,Jamb 32,True
+634,1500,91.9227,Jamb 32,True
+633,1500,91.8977,Jamb 32,True
+632,1500,91.8835,Jamb 32,True
+631,1500,91.88,Jamb 32,True
+630,1500,91.8801,Jamb 32,True
+629,1500,91.8866,Jamb 32,True
+628,1500,91.904,Jamb 32,True
+627,1500,91.9323,Jamb 32,True
+626,1500,91.9715,Jamb 32,True
+625,1500,92.0215,Jamb 32,True
+624,1500,92.0823,Jamb 32,True
+623,1500,92.154,Jamb 32,True
+622,1500,92.2364,Jamb 32,True
+621,1500,92.3296,Jamb 32,True
+620,1500,92.4335,Jamb 32,True
+619,1500,92.5481,Jamb 32,True
+618,1500,92.6734,Jamb 32,True
+617,1500,92.8092,Jamb 32,True
+616,1500,92.9556,Jamb 32,True
+615,1500,93.1126,Jamb 32,True
+614,1500,93.28,Jamb 32,True
+613,1500,93.4577,Jamb 32,True
+612,1500,93.6459,Jamb 32,True
+611,1500,93.8443,Jamb 32,True
+610,1500,94.0529,Jamb 32,True
+609,1500,94.2717,Jamb 32,True
+608,1500,94.5005,Jamb 32,True
+607,1500,94.7394,Jamb 32,True
+606,1500,94.9882,Jamb 32,True
+605,1500,95.1886,Bronze return.001,True
+604,1500,95.3811,Bronze return.001,True
+603,1500,95.5838,Bronze return.001,True
+602,1500,95.7965,Bronze return.001,True
+601,1500,96.0191,Bronze return.001,True
+600,1500,96.2516,Bronze return.001,True
+599,1500,96.4938,Bronze return.001,True
+598,1500,96.7459,Bronze return.001,True
+597,1500,97.0075,Bronze return.001,True
+596,1500,97.2788,Bronze return.001,True
+595,1500,97.5595,Bronze return.001,True
+594,1500,97.8497,Bronze return.001,True
+593,1500,98.1492,Bronze return.001,True
+592,1500,98.4579,Bronze return.001,True
+591,1500,98.7758,Bronze return.001,True
+590,1500,99.1028,Bronze return.001,True
+589,1500,99.4387,Bronze return.001,True
+588,1500,99.7836,Bronze return.001,True
+587,1500,100.1372,Bronze return.001,True
+586,1500,100.4996,Bronze return.001,True
+585,1500,100.8705,Bronze return.001,True
+584,1500,101.25,Bronze return.001,True
+583,1500,101.6379,Bronze return.001,True
+582,1500,102.0341,Bronze return.001,True
+581,1500,102.4386,Bronze return.001,True
+580,1500,102.8512,Bronze return.001,True
+579,1500,103.2718,Bronze return.001,True
+578,1500,103.7003,Bronze return.001,True
+577,1500,104.1367,Bronze return.001,True
+576,1500,104.5809,Bronze return.001,True
+575,1500,105.0327,Bronze return.001,True
+574,1500,105.492,Bronze return.001,True
+573,1500,105.9588,Bronze return.001,True
+572,1500,106.4329,Bronze return.001,True
+571,1500,106.9143,Bronze return.001,True
+570,1500,107.4028,Bronze return.001,True
+569,1500,107.8984,Bronze return.001,True
+568,1500,108.4009,Bronze return.001,True
+567,1500,108.9103,Bronze return.001,True
+566,1500,109.4265,Bronze return.001,True
+565,1500,109.9494,Bronze return.001,True
+564,1500,110.4788,Bronze return.001,True
+563,1500,111.0147,Bronze return.001,True
+562,1500,111.557,Bronze return.001,True
+561,1500,112.1056,Bronze return.001,True
+560,1500,112.6604,Bronze return.001,True
+559,1500,113.2213,Bronze return.001,True
+558,1500,113.7882,Bronze return.001,True
+557,1500,114.3611,Bronze return.001,True
+556,1500,114.9398,Bronze return.001,True
+555,1500,115.5243,Bronze return.001,True
+554,1500,116.1144,Bronze return.001,True

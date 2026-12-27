@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OF 013　·　A 座首层近景对照</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f1e9;color:#1d3935;font:15px/1.62 system-ui,sans-serif;margin:0 auto;max-width:1260px;padding:26px 4% 60px}header,nav,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-top:3px solid;padding-top:16px}small{letter-spacing:.17em;font:600 11px/1.4 system-ui;color:#895734;letter-spacing:.16em}h1{font-size:clamp(23px,3.2vw,41px);letter-spacing:-.02em;margin:3px 0;font-weight:600}h2{font-size:18px;margin:6px 0}nav{justify-content:start;gap:7px;margin:15px 0}button{border:1px solid #b8b6a9;font:inherit;border-radius:6px;color:inherit;background:none;cursor:pointer;padding:5px 13px}button[aria-pressed=true],button:hover{color:white;background:#19443e;border-color:#19443e}a{color:inherit;text-underline-offset:4px}figure{position:relative;aspect-ratio:5/3;margin:0;overflow:hidden;background:#25443f;border-radius:7px;--v:33%}img{position:absolute;display:block;inset:0;width:100%;height:100%}#old{clip-path:inset(0 calc(100% - var(--v)) 0 0)}span{z-index:1;position:absolute;left:var(--v);top:0;height:100%;width:2px;background:white;box-shadow:0 0 7px #3226;pointer-events:none}span:after{content:'◂  ▸';position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);color:#16362f;background:white;border-radius:50%;width:40px;text-align:center;line-height:40px;box-shadow:0px 2px 12px #2224}
+input{position:absolute;inset:0;z-index:4;opacity:0;width:100%;height:100%;cursor:ew-resize;margin:0}figure:focus-within{outline:3px solid #d09a61}em{position:absolute;top:14px;left:14px;background:#132822d9;color:white;font:500 13px/2 system-ui;border-radius:5px;padding:1px 10px}em+em{right:14px;left:auto}
+.line{margin:12px 0}#info{background:#e9e5d9;border-left:4px solid #9a704a;padding:13px 19px;margin:15px 0 25px}footer{border-top:1px solid #a1a896;padding-top:17px}footer a{margin-right:13px}.tip{color:#586964;font-size:13px}@media(max-width:620px){body{padding:16px 12px}nav{gap:5px}button{font-size:13px;padding:4px 8px}em{font-size:11px;top:6px;left:6px}em+em{right:6px;left:auto}header a{font-size:12px}}
+</style></head><body>
+<header><div><small>KING OF DELIVERY　 /　 OF 013　 ·　 02</small><h1>A 座首层 · 近景对照</h1></div><div class="tip">同机位　 /　 视高 153 cm　 /　 Cycles</div></header>
+<nav id="shots" aria-label="选择机位"></nav>
+<figure><img id="now" alt="本版"><img id="old" alt="原版"><span></span><em id="v1">V01　原版</em><em id="v2">V02　细化版</em><input type="range" id="slide" aria-label="原版可见比例" min="0" max="100" value="33"></figure>
+<div class="line"><div><button id="prev">原版</button> <button id="split">对半</button> <button id="next">细化版</button></div><div class="tip">拖动分界线比较　 ·　 <a id="large" target="_blank">查看新版原图 ↗</a></div></div>
+<div id="info" aria-live="polite"></div>
+<footer><div><a href="Source/A_OF013_v02.blend">大堂源件</a><a href="Source/A_OF013_v02_Kit.blend">22 件资产库</a><a href="Checks/Catalog.csv">资源清单</a><a href="RETURN.md">生产回执</a></div><div class="tip">中央闸机 143.60 cm　 /　 西梯 137.70 cm</div></footer>
+<script>
+const items=[
+['Scan_Day','读卡器','识别窗与镜组','分层镜筒、红外窗、曲面立柱和带编号的识别界面。读卡器 02 从通用版的 1,696 个三角面增加到 10,272 个，遮檐净距保留 155.8 cm。'],
+['Seat_Day','候梯长椅','软包与木作','三段独立软包采用弧形滚边与纵向压槽。靠枕和两本杂志可拆。长椅本体从 1,128 个三角面增加到 42,884 个。'],
+['Entry_Day','入口','入口望向西梯','前台增加釉面花器、枝条和访客托盘。叶片的卷曲、朝向和长度各异，木格栅深浅错落。'],
+['Gates_Closed','闭闸','成对玻璃摆臂','夹具加装内六角端盖，玻璃上印有连续的起伏细线与点列。闭合时中央缝宽 2 cm。'],
+['Gates_Day','开闸','机身转角与侧盖','机身分为圆角金属外壳、侧盖、底座、状态灯和刷卡面板。三道全开净宽依次为 119.1、143.6、119.1 cm。'],
+['Lift_Day','候梯区','西梯门套与轿厢','圆管扶手环绕三面，镜面与木饰壁板分层收口。双层门的轴线、按钮与原层显保持原位。'],
+['Exit_Day','反向出闸','朝向内街','从西梯出来后向东对齐中央通道。落地游戏时另行接入双向授权与触发。'],
+['Entry_Night','入口夜景','独立公共照明','关闭日照后，公共照明保持原有功率。'],
+['Gates_Night','闸机夜景','导向灯与信号','状态灯随通道开度变化，设备上缘增加细灯带。'],
+['Lift_Night','候梯夜景','轿厢与大堂','保留电梯内的灯槽、镜边照明和公共灯组。']
+];
+const $=i=>document.getElementById(i);
+function update(p){$('slide').value=p;document.querySelector('figure').style.setProperty('--v',p+'%');$('v1').hidden=p<20;$('v2').hidden=p>80;document.querySelector('span').hidden=p==0||p==100}
+function show(i){const [file,label,title,detail]=items[i];$('old').src='Before/'+file+'.jpg';$('now').src=$('large').href='Previews/A_OF013_v02_'+file+'.jpg';$('old').alt=label+' 原版';$('now').alt=label+' 细化版';$('info').innerHTML='<h2>'+title+'</h2>'+detail;Array.from($('shots').children).forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
+items.forEach((it,i)=>{const el=document.createElement('button');el.textContent=it[1];el.onclick=()=>show(i);$('shots').append(el)});
+$('slide').oninput=e=>update(+e.target.value);
+$('prev').onclick=()=>update(100);$('split').onclick=()=>update(50);$('next').onclick=()=>update(0);update(33);show(0)
+</script></body></html>

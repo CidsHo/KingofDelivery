@@ -1,0 +1,23 @@
+﻿Asset,X_cm,Y_cm,Z_cm,Tris,Slots,Materials,Sources,Error_cm,Pass
+SM_KOD_A13_Pedestal_v02,27.4,127.87,97.55,12716,8,Soft rubber | A13.2 Pearl titanium | A13.2 Honey PVD | A13.2 Spruce enamel | A13.2 Ceramic black | A13 | State 0 | Sleep display | Satin alloy,22,3.5e-05,True
+SM_KOD_A13_Reader_v02,15.2,12.55,53.0288,10224,9,A13.2 Spruce enamel | A13.2 Ceramic black | A13.2 Pearl titanium | A13.2 Honey PVD | Soft rubber | A13.2 Sapphire glass | A13.2 Cold glint | A13 | State 0 | A13.2 Silk print,6,4.3e-05,True
+SM_KOD_A13_NFCPad_v02,13.4,23.5,1.765,3040,6,A13.2 Ceramic black | A13.2 Honey PVD | A13.2 Spruce enamel | A13 | State 0 | A13.2 Silk print | A13.2 Pearl titanium,2,1.8e-05,True
+SM_KOD_A13_Reader02_v02,15.2,12.55,53.0288,10272,9,A13.2 Spruce enamel | A13.2 Ceramic black | A13.2 Pearl titanium | A13.2 Honey PVD | Soft rubber | A13.2 Sapphire glass | A13.2 Cold glint | A13 | State 1 | A13.2 Silk print,6,4.3e-05,True
+SM_KOD_A13_Reader03_v02,15.2,12.55,53.0288,10272,9,A13.2 Spruce enamel | A13.2 Ceramic black | A13.2 Pearl titanium | A13.2 Honey PVD | Soft rubber | A13.2 Sapphire glass | A13.2 Cold glint | A13 | State 2 | A13.2 Silk print,6,4.3e-05,True
+SM_KOD_A13_Reader04_v02,15.2,12.55,53.0288,10256,9,A13.2 Spruce enamel | A13.2 Ceramic black | A13.2 Pearl titanium | A13.2 Honey PVD | Soft rubber | A13.2 Sapphire glass | A13.2 Cold glint | A13 | State 3 | A13.2 Silk print,6,4.3e-05,True
+SM_KOD_A13_StandardPaddle_L_v02,60.35,1.395,71.3,4020,7,A13.2 Pearl titanium | A13.2 Honey PVD | A13.2 Ceramic black | A13.2 Spruce enamel | Shop glazing | Brushed champagne bronze | Satin alloy,5,3.7e-05,True
+SM_KOD_A13_StandardPaddle_R_v02,60.35,1.395,71.3,4020,7,A13.2 Pearl titanium | A13.2 Honey PVD | A13.2 Ceramic black | A13.2 Spruce enamel | Shop glazing | Brushed champagne bronze | Satin alloy,5,3.7e-05,True
+SM_KOD_A13_WidePaddle_L_v02,72.6,1.395,71.3,4020,7,A13.2 Pearl titanium | A13.2 Honey PVD | A13.2 Ceramic black | A13.2 Spruce enamel | Shop glazing | Brushed champagne bronze | Satin alloy,5,3.5e-05,True
+SM_KOD_A13_WidePaddle_R_v02,72.6,1.395,71.3,4020,7,A13.2 Pearl titanium | A13.2 Honey PVD | A13.2 Ceramic black | A13.2 Spruce enamel | Shop glazing | Brushed champagne bronze | Satin alloy,5,3.5e-05,True
+SM_KOD_A13_LiftLeaf_v02,69.0,3.7998,221.8,588,1,M_A12_Brush,1,4.2e-05,True
+SM_KOD_A13_Return_v02,7.15,20.0001,223.4,588,1,Brushed champagne bronze,1,2.4e-05,True
+SM_KOD_A13_Cab_v02,226.0,226.0002,246.6,21496,14,A13 | Cab deck | A13 | Cab side | Graphite | A13.2 Oiled elm | A13.2 Honey PVD | A13 | Cab opal | A13.2 Pearl titanium | M_A12_Chrome | A13.2 Spruce enamel | Soft rubber | Satin alloy | A13.2 Ceramic black | A13.2 Cold glint | A13.2 Silk print,77,2.5e-05,True
+SM_KOD_A13_Bridge_v02,143.0,27.0,5.05,564,2,Satin alloy | Graphite,3,4.6e-05,True
+SM_KOD_A13_Bench_v02,162.92,87.34,89.0328,29388,5,Soft rubber | A13.2 Oiled elm | A13.2 Pearl titanium | A13.2 Honey PVD | A13.2 Natural flax,12,4.1e-05,True
+SM_KOD_A13_BenchLong_v02,200.72,86.54,89.0392,42884,7,Soft rubber | A13.2 Oiled elm | A13.2 Pearl titanium | A13.2 Honey PVD | A13.2 Saddle hide | A13.2 Russet welt | A13.2 Silk print,16,3.6e-05,True
+SM_KOD_A13_Throw1_v02,49.9145,31.1181,45.0721,3836,2,A13.2 Juniper basketweave | A13.2 Natural flax,2,4.5e-05,True
+SM_KOD_A13_Throw2_v02,49.9144,30.7666,44.9191,3836,2,A13.2 Burnt saffron | A13.2 Natural flax,2,1.8e-05,True
+SM_KOD_A13_Throw3_v02,49.7437,30.8936,44.5453,3836,2,A13.2 Juniper basketweave | A13.2 Natural flax,2,4.8e-05,True
+SM_KOD_A13_Throw4_v02,40.7078,24.0523,26.4417,3836,1,A13.2 Natural flax,2,3.4e-05,True
+SM_KOD_A13_Print1_v02,31.1604,34.585,2.6772,2416,4,Paper | A13.2 Spruce enamel | A13.2 Natural flax | A13.2 Silk print,1,4.5e-05,True
+SM_KOD_A13_Print2_v02,27.3842,31.6586,2.6772,2416,4,Paper | A13.2 Burnt saffron | A13.2 Natural flax | A13.2 Silk print,1,4.6e-05,True
