@@ -1,0 +1,38 @@
+﻿Panel,Layer,String,Language,Size,Anchor,Left,Top,Right,Bottom,Bounds
+Office,Data,1205,data,306,mm,166,50,888,285,OK
+Office,Text,办公室,zh-CN,78,lm,66,347,300,424,OK
+Office,Text,Office,en,59,rm,823,362,982,411,OK
+Studio,Data,1206,data,306,mm,166,50,888,285,OK
+Studio,Text,设计工作室,zh-CN,78,lm,66,347,456,424,OK
+Studio,Text,Design Studio,en,59,rm,602,362,982,425,OK
+Meeting,Data,1207,data,306,mm,166,50,888,285,OK
+Meeting,Text,会议室,zh-CN,78,lm,66,347,300,425,OK
+Meeting,Text,Meeting Room,en,59,rm,585,364,982,425,OK
+Fork,Data,1206,data,219,mm,304,77,821,245,OK
+Fork,Text,设计工作室,zh-CN,95,lm,940,69,1415,161,OK
+Fork,Text,Design Studio,en,60,lm,940,182,1326,246,OK
+Fork,Data,1207,data,219,mm,304,397,821,565,OK
+Fork,Text,会议室,zh-CN,95,lm,940,389,1225,482,OK
+Fork,Text,Meeting Room,en,60,lm,940,504,1343,566,OK
+Turn,Data,1206,data,173,mm,205,111,613,243,OK
+Turn,Text,设计工作室,zh-CN,62,lm,647,92,957,153,OK
+Turn,Text,Design Studio,en,39,lm,647,168,898,208,OK
+Level,Data,12F,data,146,mm,111,29,369,137,OK
+Directory,Data,12F,data,180,mm,55,76,373,209,OK
+Directory,Text,楼层导览,zh-CN,79,lm,500,56,816,133,OK
+Directory,Text,Floor directory,en,50,lm,500,151,845,203,OK
+Directory,Data,1205,data,57,mm,130.0,617.0,265.0,661.0,OK
+Directory,Data,1205,data,82,lm,70,1154,264,1217,OK
+Directory,Text,办公室,zh-CN,53,lm,70,1276,229,1329,OK
+Directory,Text,Office,en,33,lm,70,1341,159,1368,OK
+Directory,Data,1206,data,57,mm,917.94,666.0,1052.94,710.0,OK
+Directory,Data,1206,data,82,lm,450,1154,644,1217,OK
+Directory,Text,设计工作室,zh-CN,53,lm,450,1276,715,1328,OK
+Directory,Text,Design Studio,en,33,lm,450,1342,662,1376,OK
+Directory,Data,1207,data,57,mm,308.0,891.4,443.0,935.4,OK
+Directory,Data,1207,data,82,lm,830,1154,1024,1217,OK
+Directory,Text,会议室,zh-CN,53,lm,830,1276,989,1329,OK
+Directory,Text,Meeting Room,en,33,lm,830,1342,1052,1376,OK
+Bay08,Data,1208,data,296,mm,125,113,824,340,OK
+Bay09,Data,1209,data,296,mm,125,113,824,340,OK
+Bay10,Data,1210,data,296,mm,125,113,824,340,OK

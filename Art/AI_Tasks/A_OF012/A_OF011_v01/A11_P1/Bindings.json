@@ -1,0 +1,159 @@
+{
+  "Office": {
+    "keys": [
+      "rooms.Office.id",
+      "Room.Office"
+    ],
+    "size": [
+      1056,
+      480
+    ],
+    "layers": [
+      "T_A11_Office_N01_v01.png",
+      "T_A11_Office_Text_v01.png",
+      "T_A11_Office_Data_v01.png"
+    ]
+  },
+  "Studio": {
+    "keys": [
+      "rooms.Studio.id",
+      "Room.Studio"
+    ],
+    "size": [
+      1056,
+      480
+    ],
+    "layers": [
+      "T_A11_Studio_N01_v01.png",
+      "T_A11_Studio_Text_v01.png",
+      "T_A11_Studio_Data_v01.png"
+    ]
+  },
+  "Meeting": {
+    "keys": [
+      "rooms.Meeting.id",
+      "Room.Meeting"
+    ],
+    "size": [
+      1056,
+      480
+    ],
+    "layers": [
+      "T_A11_Meeting_N01_v01.png",
+      "T_A11_Meeting_Text_v01.png",
+      "T_A11_Meeting_Data_v01.png"
+    ]
+  },
+  "Fork": {
+    "keys": [
+      "rooms.Studio.id",
+      "Room.Studio",
+      "rooms.Meeting.id",
+      "Room.Meeting",
+      "P04 left / straight"
+    ],
+    "size": [
+      1600,
+      640
+    ],
+    "layers": [
+      "T_A11_Fork_N01_v01.png",
+      "T_A11_Fork_Text_v01.png",
+      "T_A11_Fork_Data_v01.png",
+      "T_A11_Fork_Arrow_v01.png"
+    ]
+  },
+  "Turn": {
+    "keys": [
+      "rooms.Studio.id",
+      "Room.Studio"
+    ],
+    "size": [
+      1000,
+      340
+    ],
+    "layers": [
+      "T_A11_Turn_N01_v01.png",
+      "T_A11_Turn_Text_v01.png",
+      "T_A11_Turn_Data_v01.png",
+      "T_A11_Turn_Arrow_v01.png"
+    ]
+  },
+  "Level": {
+    "keys": [
+      "floor"
+    ],
+    "size": [
+      480,
+      160
+    ],
+    "layers": [
+      "T_A11_Level_N01_v01.png",
+      "T_A11_Level_Data_v01.png"
+    ]
+  },
+  "Directory": {
+    "keys": [
+      "floor",
+      "Floor.Directory",
+      "rooms.Office.id",
+      "rooms.Studio.id",
+      "rooms.Meeting.id",
+      "Room.Office",
+      "Room.Studio",
+      "Room.Meeting",
+      "Tenants.route036"
+    ],
+    "size": [
+      1200,
+      1450
+    ],
+    "layers": [
+      "T_A11_Directory_N01_v01.png",
+      "T_A11_Directory_Text_v01.png",
+      "T_A11_Directory_Data_v01.png"
+    ]
+  },
+  "Bay08": {
+    "keys": [
+      "Tenants.level",
+      "Tenants.ids.08"
+    ],
+    "size": [
+      948,
+      464
+    ],
+    "layers": [
+      "T_A11_Bay08_N01_v01.png",
+      "T_A11_Bay08_Data_v01.png"
+    ]
+  },
+  "Bay09": {
+    "keys": [
+      "Tenants.level",
+      "Tenants.ids.09"
+    ],
+    "size": [
+      948,
+      464
+    ],
+    "layers": [
+      "T_A11_Bay09_N01_v01.png",
+      "T_A11_Bay09_Data_v01.png"
+    ]
+  },
+  "Bay10": {
+    "keys": [
+      "Tenants.level",
+      "Tenants.ids.10"
+    ],
+    "size": [
+      948,
+      464
+    ],
+    "layers": [
+      "T_A11_Bay10_N01_v01.png",
+      "T_A11_Bay10_Data_v01.png"
+    ]
+  }
+}
