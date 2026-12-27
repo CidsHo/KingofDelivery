@@ -20,3 +20,23 @@ P14 的 420 条位置取本版 Copy。P15 的 705 条位置按对象名分流，
 - 云庭园站、6 号线、A/B/C 口、往南湾与往水岸沿用试拍值。A、B、C 与数字使用单个字形，禁止重复叠加。站台两向分别取 south、north。
 
 在 v02 下运行 `python audit.py` 可从仓库原表重建 CSV，脚本不会写回项目主表。
+
+## P14 同机位复拍
+
+[四机位对照](Rail.jpg) 每行从左至右为原字号、试调和关字。按行依次为 A 口夜景、闸外、闸内、站台。原始摄影机位、镜头、词条和时刻见 RailCameras.csv，单张 PNG 按机位名和 Before、After、Off 后缀区分。
+
+|位置|观察与试调|关字检查|
+|---|---|---|
+|A 口，21:30|站名英文偏小，夜间黑底外框融入天空。full 两行放大 32%，站口与线路符号放大 16%。在 (−13.6,4.15,4.88) m 试加 165 W 的窄面光|保留蓝绿、黄铜分区及下缘线。外照仅为试验，需进完整街景复查反光|
+|闸外 via，闸内 exit|在同一吊牌正反两侧分别观察。中文放大 15%，英文放大 33%，文字仍在板内|色带与宽通道仍可见，关字后两面缺少独立方向提示，不能仅依赖色带分辨进出|
+|站台 south|往南湾的英文在倾斜视角下较小。试调同闸机。对向 north 同步缩放，未独立复拍|底边线保留，完全关闭文字后无法判断两端终点|
+
+以上只在内存中读取 P14 Blocks/Rail.blend 调整，未保存到原场景。使用 Blender 4.3.2 Cycles，夜间 12 采样，日间 5 采样。单独加载地铁分件，用背景强度 0.008 模拟夜间，未包含街区环境。对照用于比例、层级和遮挡校对，低采样降噪可能软化远处小字。试调须由整合组核准后再写入场景。
+
+在 v02 目录运行以下命令。降噪使用 Intel Open Image Denoise 2.3.3 和 ImageMagick，需将 oidnDenoise 加入 PATH 或指定 OIDN_BIN。只对新渲染运行一次。
+
+```bash
+blender -b -t 4 --python-exit-code 1 -P rail.py
+bash clean.sh Review/*.png
+montage Review/{A,In,Out,Platform}_{Before,After,Off}.png -geometry 370x210+2+2 -tile 3x4 Review/Rail.jpg
+```
