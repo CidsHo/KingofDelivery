@@ -1,0 +1,79 @@
+﻿Instance,Source,Collection,Local_X_cm,Local_Y_cm,Local_Z_cm,Yaw_deg,Hall_X_cm,Hall_Y_cm
+SM_KOD_A11_Sill180_v01,SM_KOD_A11_Sill180_v01,01 | Corridor modular shell,10,800,0,0,210,-10
+SM_KOD_A11_Wall150_v01,SM_KOD_A11_Wall150_v01,01 | Corridor modular shell,0,0,0,90,200,-810
+SM_KOD_A12_Portal100_v01.004,SM_KOD_A12_Portal100_v01,01 | Corridor modular shell,0,150,0,90,200,-660
+SM_KOD_A12_Wall_v01.009,SM_KOD_A12_Wall_v01,01 | Corridor modular shell,0,350,0,90,200,-460
+SM_KOD_A12_Wall_v01.010,SM_KOD_A12_Wall_v01,01 | Corridor modular shell,0,550,0,90,200,-260
+SM_KOD_A11_Wall50_v01,SM_KOD_A11_Wall50_v01,01 | Corridor modular shell,0,750,0,90,200,-60
+SM_KOD_A11_Wall50_v01.001,SM_KOD_A11_Wall50_v01,01 | Corridor modular shell,210,0,0,90,410,-810
+SM_KOD_A12_Wall_v01.011,SM_KOD_A12_Wall_v01,01 | Corridor modular shell,210,50,0,90,410,-760
+SM_KOD_A12_Portal100_v01.005,SM_KOD_A12_Portal100_v01,01 | Corridor modular shell,210,250,0,90,410,-560
+SM_KOD_A12_Wall_v01.012,SM_KOD_A12_Wall_v01,01 | Corridor modular shell,210,450,0,90,410,-360
+SM_KOD_A11_Wall150_v01.001,SM_KOD_A11_Wall150_v01,01 | Corridor modular shell,210,650,0,90,410,-160
+SM_KOD_A12_DoorFrame_v01.004,SM_KOD_A12_DoorFrame_v01,04 | OF_009 west • reserved,0,200,0,90,200,-610
+SM_KOD_A12_DoorLeaf_v01.004,SM_KOD_A12_DoorLeaf_v01,04 | OF_009 west • reserved,-3,205,1,90,197,-605
+SM_KOD_A12_Lever_v01.004,SM_KOD_A12_Lever_v01,04 | OF_009 west • reserved,-3,286,98,90,197,-524
+SM_KOD_A12_Skirt100_v01.012,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,2,0,0,90,202,-810
+SM_KOD_A11_Skirt98_v01,SM_KOD_A11_Skirt98_v01,01 | Corridor modular shell,2,100,0,90,202,-710
+SM_KOD_A12_Skirt100_v01.013,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,2,302,0,90,202,-508
+SM_KOD_A12_Skirt100_v01.014,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,2,402,0,90,202,-408
+SM_KOD_A12_Skirt100_v01.015,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,2,502,0,90,202,-308
+SM_KOD_A12_Skirt100_v01.016,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,2,602,0,90,202,-208
+SM_KOD_A11_Skirt98_v01.001,SM_KOD_A11_Skirt98_v01,01 | Corridor modular shell,2,702,0,90,202,-108
+SM_KOD_A12_DoorFrame_v01.005,SM_KOD_A12_DoorFrame_v01,03 | Meeting Room east • B01,200,400,0,-90,400,-410
+SM_KOD_A12_DoorLeaf_v01.005,SM_KOD_A12_DoorLeaf_v01,03 | Meeting Room east • B01,203,395,1,-90,403,-415
+SM_KOD_A12_Lever_v01.005,SM_KOD_A12_Lever_v01,03 | Meeting Room east • B01,203,314,98,-90,403,-496
+SM_KOD_A12_Skirt100_v01.017,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,200,0,0,90,400,-810
+SM_KOD_A12_Skirt100_v01.018,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,200,100,0,90,400,-710
+SM_KOD_A11_Skirt98_v01.002,SM_KOD_A11_Skirt98_v01,01 | Corridor modular shell,200,200,0,90,400,-610
+SM_KOD_A12_Skirt100_v01.019,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,200,402,0,90,400,-408
+SM_KOD_A12_Skirt100_v01.020,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,200,502,0,90,400,-308
+SM_KOD_A12_Skirt100_v01.021,SM_KOD_A12_Skirt100_v01,01 | Corridor modular shell,200,602,0,90,400,-208
+SM_KOD_A11_Skirt98_v01.003,SM_KOD_A11_Skirt98_v01,01 | Corridor modular shell,200,702,0,90,400,-108
+SM_KOD_A11_DoorSign_Meeting_v01,SM_KOD_A12_Room1206_v01,03 | Meeting Room east • B01,200,435.5,150.5,-90,400,-374.5
+SM_KOD_A12_Slab_v01.024,SM_KOD_A12_Slab_v01,01 | Corridor modular shell,0,0,-10,0,200,-810
+SM_KOD_A12_Slab_v01.025,SM_KOD_A12_Slab_v01,01 | Corridor modular shell,0,0,300.9,0,200,-810
+SM_KOD_A12_Ceiling_v01.006,SM_KOD_A12_Ceiling_v01,01 | Corridor modular shell,0,0,300,0,200,-810
+SM_KOD_A12_Slab_v01.026,SM_KOD_A12_Slab_v01,01 | Corridor modular shell,0,200,-10,0,200,-610
+SM_KOD_A12_Slab_v01.027,SM_KOD_A12_Slab_v01,01 | Corridor modular shell,0,200,300.9,0,200,-610
+SM_KOD_A12_CeilingLightBay_v01.006,SM_KOD_A12_CeilingLightBay_v01,01 | Corridor modular shell,0,200,300,0,200,-610
+SM_KOD_A12_Luminaire_v01.006,SM_KOD_A12_Luminaire_v01,01 | Corridor modular shell,40,285,296,0,240,-525
+SM_KOD_A12_Slab_v01.028,SM_KOD_A12_Slab_v01,01 | Corridor modular shell,0,400,-10,0,200,-410
+SM_KOD_A12_Slab_v01.029,SM_KOD_A12_Slab_v01,01 | Corridor modular shell,0,400,300.9,0,200,-410
+SM_KOD_A12_CeilingLightBay_v01.007,SM_KOD_A12_CeilingLightBay_v01,01 | Corridor modular shell,0,400,300,0,200,-410
+SM_KOD_A12_Luminaire_v01.007,SM_KOD_A12_Luminaire_v01,01 | Corridor modular shell,40,485,296,0,240,-325
+SM_KOD_A12_Slab_v01.030,SM_KOD_A12_Slab_v01,01 | Corridor modular shell,0,600,-10,0,200,-210
+SM_KOD_A12_Slab_v01.031,SM_KOD_A12_Slab_v01,01 | Corridor modular shell,0,600,300.9,0,200,-210
+SM_KOD_A12_CeilingLightBay_v01.008,SM_KOD_A12_CeilingLightBay_v01,01 | Corridor modular shell,0,600,300,0,200,-210
+SM_KOD_A12_Luminaire_v01.008,SM_KOD_A12_Luminaire_v01,01 | Corridor modular shell,40,685,296,0,240,-125
+SM_KOD_A12_Tile_v01.043,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,0,0,0,0,200,-810
+SM_KOD_A12_Tile_v01.044,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,200,0,0,90,400,-810
+SM_KOD_A12_Tile_v01.045,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,0,200,0,270,200,-610
+SM_KOD_A12_Tile_v01.046,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,200,100,0,90,400,-710
+SM_KOD_A12_Traffic_v01.005,SM_KOD_A12_Traffic_v01,01 | Corridor modular shell,100,300,0,180,300,-510
+SM_KOD_A12_Tile_v01.047,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,200,200,0,90,400,-610
+SM_KOD_A12_Tile_v01.048,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,100,300,0,90,300,-510
+SM_KOD_A12_Traffic_v01.006,SM_KOD_A12_Traffic_v01,01 | Corridor modular shell,200,300,0,90,400,-510
+SM_KOD_A12_Tile_v01.049,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,0,400,0,0,200,-410
+SM_KOD_A12_Tile_v01.050,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,200,400,0,90,400,-410
+SM_KOD_A12_Tile_v01.051,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,0,600,0,270,200,-210
+SM_KOD_A12_Tile_v01.052,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,200,500,0,90,400,-310
+SM_KOD_A12_Traffic_v01.007,SM_KOD_A12_Traffic_v01,01 | Corridor modular shell,100,700,0,180,300,-110
+SM_KOD_A12_Tile_v01.053,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,200,600,0,90,400,-210
+SM_KOD_A12_Tile_v01.054,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,100,700,0,90,300,-110
+SM_KOD_A12_Tile_v01.055,SM_KOD_A12_Tile_v01,01 | Corridor modular shell,200,700,0,90,400,-110
+SM_KOD_A12_Vent_v01.003,SM_KOD_A12_Vent_v01,05 | Corridor fittings,72,111,299.5,0,272,-699
+SM_KOD_A11_CapWall_v01,SM_KOD_A11_CapWall_v01,02 | Removable southern daylight stop,0,-10,0,0,200,-820
+SM_KOD_A12_Skirt100_v01.022,SM_KOD_A12_Skirt100_v01,02 | Removable southern daylight stop,0,0,0,0,200,-810
+SM_KOD_A12_Skirt100_v01.023,SM_KOD_A12_Skirt100_v01,02 | Removable southern daylight stop,100,0,0,0,300,-810
+SM_KOD_A11_CapWindow_v01,SM_KOD_A11_CapWindow_v01,02 | Removable southern daylight stop,14,-9,80,0,214,-819
+SM_KOD_A11_SillWindow_v01,SM_KOD_A11_SillWindow_v01,02 | Removable southern daylight stop,10,-3,79.5,0,210,-813
+SM_KOD_A11_CapBlind_v01,SM_KOD_A11_CapBlind_v01,02 | Removable southern daylight stop,14,-3,84,0,214,-813
+SM_KOD_A11_Print_v01,SM_KOD_A11_Print_v01,05 | Corridor fittings,0,510,112,90,200,-300
+SM_KOD_A11_Reader_v01,SM_KOD_A11_Reader_v01,03 | Meeting Room east • B01,200,288,104,-90,400,-522
+SM_KOD_A11_Scuff_v01,SM_KOD_A11_Scuff_v01,05 | Corridor fittings,0,476,24,90,200,-334
+SM_KOD_A11_Scuff_v01.001,SM_KOD_A11_Scuff_v01,05 | Corridor fittings,200,532,29,-90,400,-278
+SM_KOD_A11_Scuff_v01.002,SM_KOD_A11_Scuff_v01,05 | Corridor fittings,200,212,62,-90,400,-598
+SM_KOD_A11_Scuff_v01.003,SM_KOD_A11_Scuff_v01,05 | Corridor fittings,0,362,14,90,200,-448
+SM_KOD_A11_Outlet_v01,SM_KOD_A11_Outlet_v01,05 | Corridor fittings,200,472,28,-90,400,-338
+SM_KOD_A11_Outlet_v01.001,SM_KOD_A11_Outlet_v01,05 | Corridor fittings,0,169,28,90,200,-641

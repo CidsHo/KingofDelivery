@@ -1,0 +1,7 @@
+﻿Asset,MaxError_cm,Slots,UVCount,Triangles,Result
+SM_KOD_ML01_ColumnCore,8e-06,3,1,4440,PASS
+SM_KOD_ML01_ColumnCrown,0.000353,2,1,2336,PASS
+SM_KOD_ML01_BenchPlinth,2.1e-05,4,1,540,PASS
+SM_KOD_ML01_BenchSeat,1.4e-05,2,1,1188,PASS
+SM_KOD_ML01_SlidingDoor,1.2e-05,4,1,266,PASS
+SM_KOD_ML01_Canopy,0.000262,4,1,3224,PASS

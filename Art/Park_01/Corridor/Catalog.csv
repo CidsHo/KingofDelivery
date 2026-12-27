@@ -1,0 +1,13 @@
+﻿Asset,X_cm,Y_cm,Z_cm,Triangles,Slots,Materials,Instances
+SM_KOD_A11_CapBlind_v01,172.0,3.3,159.0,3672,2,"M_A12_White,M_A12_Grey",1
+SM_KOD_A11_CapWall_v01,200.0,10.0,300.0,432,1,M_A12_Plaster,1
+SM_KOD_A11_CapWindow_v01,172.0,6.0,187.0,756,2,"M_A12_Light,M_A12_Trim",1
+SM_KOD_A11_Outlet_v01,8.6,0.94,8.6,648,2,"M_A12_White,M_A12_Grey",2
+SM_KOD_A11_Print_v01,73.0,3.0,93.0,648,3,"M_A12_White,M_A12_Trim,M_A11_Art",1
+SM_KOD_A11_Reader_v01,8.6,2.3,12.5,432,4,"M_A12_Brush,M_A12_Trim,M_A12_Glass,M_A12_Amber",1
+SM_KOD_A11_Scuff_v01,33.8997,0.025,1.3351,216,1,M_A12_Grey,4
+SM_KOD_A11_Sill180_v01,180.0,10.0,10.0,216,2,"M_A12_Joint,M_A12_Brush",1
+SM_KOD_A11_SillWindow_v01,180.0,13.0,2.5,108,1,M_A12_Grey,1
+SM_KOD_A11_Skirt98_v01,98.0,2.0,10.0,216,2,"M_A12_Cross,M_A12_Trim",4
+SM_KOD_A11_Wall150_v01,150.0,10.0,300.0,108,1,M_A12_Plaster,2
+SM_KOD_A11_Wall50_v01,50.0,10.0,300.0,108,1,M_A12_Plaster,2

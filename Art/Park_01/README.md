@@ -4,6 +4,23 @@
 
 **第一阶段目标**　在一块可以整体搬入城市大地图的地块内，同时验证配送路线、写实表现与运行成本。下方五层为同一座购物中心。塔楼数量、高度、用地、入口和测试订单为首轮试排，保留调整空间。
 
+[![产业园和配送路线](Campus/Plan.png)](Campus/Plan.png)
+
+[可编辑园区体量](Campus/P01_Campus.blend) · [总图矢量稿](Campus/Plan.svg) · [分件包](P01_Modules.zip) · [30 件清单与回导记录](../Progress.md)
+
+[![建筑与道路体量](Campus/Massing.jpg)](Campus/Massing.jpg)
+
+## 本批三处样板
+
+|商场前厅 · [净宽与复拍](MallEntry/README.md)|候梯厅南口 · [试拼回执](Corridor/RETURN.md)|茶水间 · [材质对照](Pantry/README.md)|
+|---|---|---|
+|[![从门厅进入](MallEntry/Hall.jpg)](MallEntry/Hall.jpg)|[![朝南](Corridor/South.jpg)](Corridor/South.jpg)|[![茶水间](Pantry/Pantry.jpg)](Pantry/Pantry.jpg)|
+|[自动门机位](MallEntry/Entry.jpg) · [平面](MallEntry/Plan.svg)|[回望](Corridor/North.jpg) · [门槛及门位](Corridor/Plan.jpg)|[操作台](Pantry/Worktop.jpg) · [单槽试验](Pantry/Palette/Compare.csv)|
+
+上图是可替换的园区体量模型。三个局部样板使用独立场景和 153 厘米玩家视高。玻璃、扶梯及远端布景只供视线检查。FBX 包含走廊、商场入口、茶水间新增的 30 个基础网格和 12 个单槽对照件，包含对应清单。完整写实场景保存在云端 `KingofDelivery/Park_01/`。
+
+打开 `P01_Campus.blend` 后使用相机视图检查体量。在大纲中按层隐藏商场或塔楼，打开 `Line 036`、`Line 037` 查看路径参考。每个房型原点有独立空物体。体量包含楼板、竖井、铺位和替换定位，室内没有全部精装。复制 [Campus](Campus/) 到新目录，运行 `blender -b -t 2 --python-exit-code 1 -P build.py` 重建模型及 CSV，运行 `python3 draw.py` 可重建 SVG。坐标计算见 [campus_data.py](Campus/campus_data.py)。
+
 ## 布局与复用边界
 
 |区域|试排尺寸与功能|本轮与扩展顺序|
@@ -30,7 +47,7 @@ Blender 以米建模，交接表用厘米。房间朝向和门心使用源模型
 
 |组别|本轮交接|后续工作|
 |---|---|---|
-|[A](../AI_Tasks/A_OF012/TASK.md)|主场景协作先做 OF_011 南口至 1207 试拼，并在西墙预留茶水间门。A 续做可复用标准段、通路和双语导视。|试拼复核后做 A 核首层 OF_013，核对上下层电梯轴。|
+|[A](../AI_Tasks/A_OF012/TASK.md)|OF_011 的 P0 试拼已交，西侧为茶水间。A 续做 P1 门扇检查与分叉导视，南向时左转去 1206、直行去 1207。|试拼复核后做 A 核首层 OF_013，核对上下层电梯轴。|
 |[B](../AI_Tasks/B_SH003/TASK.md)|SH_003 v02 按 S03 北向铺面复拍，保留 C 取餐点。|门店复核后排 SH_001 冷柜与 1 米货架试段。|
 |[C](../AI_Tasks/C_Delivery/TASK.md)|保留一张通用票底，两单绑定，按 1、3、6 米比较轻量件。|复核柜台和会议桌后对照 M1-07 取餐台，持握依赖角色接口。|
 |[D](../AI_Tasks/D_Signs/TASK.md)|先交 B01 通用门牌和店徽再做目录，按真实转弯方向试挂。|复用图标做南入口到 A 核的分岔导向，交无字和双语样张。|

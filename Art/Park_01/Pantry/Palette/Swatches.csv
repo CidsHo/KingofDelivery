@@ -1,0 +1,22 @@
+﻿Slot,Name,sRGB,Roughness,Metallic,Emission
+0,Anodized frame,41484b,0.3,0.69,0
+1,Blackened iron,272520,0.29,0.67,0
+2,Graphite,222528,0.47,0,0
+3,Hopper amber,3a2a23,0.37,0.19,0
+4,Patinated bronze,bf975d,0.32,0.79,0
+5,Polished steel,bfc4c4,0.17,0.97,0
+6,Quartz worktop,d8d6cf,0.25,0,0
+7,Satin alloy,9ea5a8,0.32,0.73,0
+8,Satin sand steel,b8b4a9,0.31,0.47,0
+9,Slate,596268,0.5,0,0
+10,Sleep display,101822,0.14,0.31,0
+11,Soft rubber,171a1c,0.72,0,0
+12,Stainless,a4aaa9,0.235,0.83,0
+13,Status,e0f8eb,0.23,0,2
+14,Task diffuser,ffda8e,0.42,0,8
+15,Terracotta,ae5f42,0.5,0,0
+16,Upholstery | clay,b95934,0.86,0,0
+17,Walnut stained veneer,785338,0.52,0,0
+18,Warm ceramic.003,f8f0d4,0.16,0,0
+19,White oak | use marks,b29474,0.38,0,0
+20,white_oak_veneer,c9ad89,0.48,0,0

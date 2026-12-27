@@ -1,0 +1,41 @@
+{
+  "room": "OF_009",
+  "units": "cm",
+  "Blender": "4.3.2",
+  "packed_image_count": 10,
+  "object_count": 1608,
+  "door_open_degrees": 164,
+  "door_frame_clear_width_cm": 89.9,
+  "door_frame_clear_height_cm": 215.8,
+  "tested_clear_boxes_cm": [
+    [
+      [
+        170.0,
+        -16.0,
+        0.05
+      ],
+      [
+        230.0,
+        216.0,
+        185.0
+      ]
+    ],
+    [
+      [
+        115.0,
+        154.0,
+        0.05
+      ],
+      [
+        280.0,
+        214.0,
+        185.0
+      ]
+    ]
+  ],
+  "method": "World-space AABB against two rectangular prisms, static open door, no capsule simulation.",
+  "camera_z_cm": [
+    153.0,
+    153.0
+  ]
+}

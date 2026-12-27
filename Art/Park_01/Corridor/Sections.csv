@@ -1,0 +1,4 @@
+﻿StartY_cm,EndY_cm,MinSampleWidth_cm,AtY_cm,AtZ_cm,ToWest_cm,WestHit,ToEast_cm,EastHit
+-610,-10,196.0,-407.5,3,98.0,SM_KOD_A12_Skirt100_v01.014,98.0,SM_KOD_A12_Skirt100_v01.019
+-10,0,180.0,-9.5,3,90.0,SM_KOD_A12_Portal180_v01,90.0,SM_KOD_A12_Portal180_v01
+0,300,180.0,0.5,3,90.0,SM_KOD_A12_Skirt10_v01,90.0,SM_KOD_A12_Skirt100_v01.010
