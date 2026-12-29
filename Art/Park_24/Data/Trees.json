@@ -1,0 +1,122 @@
+{
+ "SM_P24_Tree Vase 0": {
+  "profile": "Vase",
+  "top": 7.3728,
+  "triangles": 15412,
+  "limbs": 14
+ },
+ "SM_P24_Tree Vase 1": {
+  "profile": "Vase",
+  "top": 7.5896,
+  "triangles": 15418,
+  "limbs": 14
+ },
+ "SM_P24_Tree Vase 2": {
+  "profile": "Vase",
+  "top": 7.4101,
+  "triangles": 12232,
+  "limbs": 11
+ },
+ "SM_P24_Tree Vase 3": {
+  "profile": "Vase",
+  "top": 7.4557,
+  "triangles": 15312,
+  "limbs": 14
+ },
+ "SM_P24_Tree Pillar 0": {
+  "profile": "Pillar",
+  "top": 8.4652,
+  "triangles": 12186,
+  "limbs": 11
+ },
+ "SM_P24_Tree Pillar 1": {
+  "profile": "Pillar",
+  "top": 8.4836,
+  "triangles": 13198,
+  "limbs": 12
+ },
+ "SM_P24_Tree Pillar 2": {
+  "profile": "Pillar",
+  "top": 8.5619,
+  "triangles": 16510,
+  "limbs": 15
+ },
+ "SM_P24_Tree Pillar 3": {
+  "profile": "Pillar",
+  "top": 8.2848,
+  "triangles": 15452,
+  "limbs": 14
+ },
+ "SM_P24_Tree Broad 0": {
+  "profile": "Broad",
+  "top": 7.3375,
+  "triangles": 15290,
+  "limbs": 14
+ },
+ "SM_P24_Tree Broad 1": {
+  "profile": "Broad",
+  "top": 7.3637,
+  "triangles": 12148,
+  "limbs": 11
+ },
+ "SM_P24_Tree Broad 2": {
+  "profile": "Broad",
+  "top": 7.4119,
+  "triangles": 13064,
+  "limbs": 12
+ },
+ "SM_P24_Tree Broad 3": {
+  "profile": "Broad",
+  "top": 7.257,
+  "triangles": 11984,
+  "limbs": 11
+ },
+ "SM_P24_Tree Cascade 0": {
+  "profile": "Cascade",
+  "top": 7.4958,
+  "triangles": 16624,
+  "limbs": 15
+ },
+ "SM_P24_Tree Cascade 1": {
+  "profile": "Cascade",
+  "top": 7.8544,
+  "triangles": 16508,
+  "limbs": 15
+ },
+ "SM_P24_Tree Cascade 2": {
+  "profile": "Cascade",
+  "top": 7.4856,
+  "triangles": 16548,
+  "limbs": 15
+ },
+ "SM_P24_Tree Cascade 3": {
+  "profile": "Cascade",
+  "top": 7.581,
+  "triangles": 12044,
+  "limbs": 11
+ },
+ "SM_P24_Tree Wind 0": {
+  "profile": "Wind",
+  "top": 8.0984,
+  "triangles": 13302,
+  "limbs": 12
+ },
+ "SM_P24_Tree Wind 1": {
+  "profile": "Wind",
+  "top": 7.8847,
+  "triangles": 13092,
+  "limbs": 12
+ },
+ "SM_P24_Tree Wind 2": {
+  "profile": "Wind",
+  "top": 8.0651,
+  "triangles": 13394,
+  "limbs": 12
+ },
+ "SM_P24_Tree Wind 3": {
+  "profile": "Wind",
+  "top": 8.1001,
+  "triangles": 16562,
+  "limbs": 15
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "block": "Edge",
+ "windowMeshes": {
+  "Edge Balcony 3": [
+   2,
+   2
+  ],
+  "Edge Home 5": [
+   2,
+   2
+  ],
+  "Edge Balcony 5": [
+   2,
+   2
+  ],
+  "Edge Home 2": [
+   2,
+   2
+  ],
+  "Edge Home 1": [
+   2,
+   2
+  ],
+  "Edge Balcony 2": [
+   2,
+   2
+  ],
+  "Edge Home 4": [
+   2,
+   2
+  ],
+  "Edge Balcony 0": [
+   2,
+   2
+  ],
+  "Edge Balcony 4": [
+   2,
+   2
+  ],
+  "Edge Home 0": [
+   2,
+   2
+  ],
+  "Edge Balcony 1": [
+   2,
+   2
+  ],
+  "Edge Home 3": [
+   2,
+   2
+  ],
+  "Edge Service 1": [
+   2,
+   2
+  ],
+  "Edge Service 4": [
+   2,
+   2
+  ],
+  "Edge Service 2": [
+   2,
+   2
+  ],
+  "Edge Service 5": [
+   2,
+   2
+  ],
+  "Edge Service 0": [
+   2,
+   2
+  ],
+  "Edge Service 3": [
+   2,
+   2
+  ],
+  "Edge Office 3": [
+   2,
+   2
+  ],
+  "Edge Office 1": [
+   2,
+   2
+  ],
+  "Edge Office 5": [
+   2,
+   2
+  ],
+  "Edge Office 0": [
+   2,
+   2
+  ],
+  "Edge Office 2": [
+   2,
+   2
+  ],
+  "Edge Office 4": [
+   2,
+   2
+  ]
+ },
+ "windowFaces": 5204,
+ "windowObjects": {
+  "home": 1532,
+  "office": 1070
+ },
+ "edgeCircuits": {
+  "24 View Home 07": 242,
+  "24 View Home 06": 252,
+  "24 View Home 02": 237,
+  "24 View Home 03": 234,
+  "24 View Home 09": 250,
+  "24 View Home 04": 263,
+  "24 View Home 11": 281,
+  "24 View Home 01": 231,
+  "24 View Home 05": 254,
+  "24 View Home 08": 233,
+  "24 View Home 00": 248,
+  "24 View Home 10": 243,
+  "24 View Office 06": 239,
+  "24 View Office 07": 181,
+  "24 View Office 05": 145,
+  "24 View Office 02": 187,
+  "24 View Office 10": 210,
+  "24 View Office 03": 189,
+  "24 View Office 09": 193,
+  "24 View Office 00": 172,
+  "24 View Office 11": 182,
+  "24 View Office 04": 138,
+  "24 View Office 01": 140,
+  "24 View Office 08": 164
+ }
+}

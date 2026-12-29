@@ -1,0 +1,174 @@
+{
+ "models": 45,
+ "trees": 549,
+ "materials": 24,
+ "triangleSum": {
+  "base": 286280,
+  "mid": 80618
+ },
+ "treePairs": {
+  "SM_P24_Tree Wind 3": {
+   "base": 16562,
+   "mid": 4618,
+   "top_m": 8.1001,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.001024
+  },
+  "SM_P24_Tree Wind 2": {
+   "base": 13394,
+   "mid": 3768,
+   "top_m": 8.0651,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.00068
+  },
+  "SM_P24_Tree Wind 1": {
+   "base": 13092,
+   "mid": 3690,
+   "top_m": 7.8847,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.001091
+  },
+  "SM_P24_Tree Wind 0": {
+   "base": 13302,
+   "mid": 3732,
+   "top_m": 8.0984,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000413
+  },
+  "SM_P24_Tree Vase 3": {
+   "base": 15312,
+   "mid": 4320,
+   "top_m": 7.4557,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000352
+  },
+  "SM_P24_Tree Vase 2": {
+   "base": 12232,
+   "mid": 3468,
+   "top_m": 7.4101,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.00064
+  },
+  "SM_P24_Tree Vase 1": {
+   "base": 15418,
+   "mid": 4330,
+   "top_m": 7.5896,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000444
+  },
+  "SM_P24_Tree Vase 0": {
+   "base": 15412,
+   "mid": 4338,
+   "top_m": 7.3728,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000615
+  },
+  "SM_P24_Tree Pillar 3": {
+   "base": 15452,
+   "mid": 4342,
+   "top_m": 8.2848,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.00078
+  },
+  "SM_P24_Tree Pillar 2": {
+   "base": 16510,
+   "mid": 4632,
+   "top_m": 8.5619,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.00079
+  },
+  "SM_P24_Tree Pillar 1": {
+   "base": 13198,
+   "mid": 3738,
+   "top_m": 8.4836,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000441
+  },
+  "SM_P24_Tree Pillar 0": {
+   "base": 12186,
+   "mid": 3464,
+   "top_m": 8.4652,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000927
+  },
+  "SM_P24_Tree Cascade 3": {
+   "base": 12044,
+   "mid": 3426,
+   "top_m": 7.581,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000848
+  },
+  "SM_P24_Tree Cascade 2": {
+   "base": 16548,
+   "mid": 4624,
+   "top_m": 7.4856,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000419
+  },
+  "SM_P24_Tree Cascade 1": {
+   "base": 16508,
+   "mid": 4618,
+   "top_m": 7.8544,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000485
+  },
+  "SM_P24_Tree Cascade 0": {
+   "base": 16624,
+   "mid": 4662,
+   "top_m": 7.4958,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000473
+  },
+  "SM_P24_Tree Broad 3": {
+   "base": 11984,
+   "mid": 3430,
+   "top_m": 7.257,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.001198
+  },
+  "SM_P24_Tree Broad 2": {
+   "base": 13064,
+   "mid": 3706,
+   "top_m": 7.4119,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000157
+  },
+  "SM_P24_Tree Broad 1": {
+   "base": 12148,
+   "mid": 3412,
+   "top_m": 7.3637,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.000599
+  },
+  "SM_P24_Tree Broad 0": {
+   "base": 15290,
+   "mid": 4300,
+   "top_m": 7.3375,
+   "heightDelta_m": 0.0,
+   "baseRingOffset_m": 0.00038
+  }
+ },
+ "placements": {
+  "SM_P24_Tree Wind 3": 31,
+  "SM_P24_Tree Vase 0": 33,
+  "SM_P24_Tree Wind 2": 24,
+  "SM_P24_Tree Cascade 0": 12,
+  "SM_P24_Tree Broad 3": 30,
+  "SM_P24_Tree Cascade 2": 16,
+  "SM_P24_Tree Wind 0": 36,
+  "SM_P24_Tree Vase 2": 34,
+  "SM_P24_Tree Pillar 0": 30,
+  "SM_P24_Tree Vase 1": 36,
+  "SM_P24_Tree Broad 0": 36,
+  "SM_P24_Tree Pillar 1": 25,
+  "SM_P24_Tree Pillar 3": 27,
+  "SM_P24_Tree Vase 3": 38,
+  "SM_P24_Tree Cascade 1": 17,
+  "SM_P24_Tree Broad 1": 36,
+  "SM_P24_Tree Wind 1": 33,
+  "SM_P24_Tree Pillar 2": 18,
+  "SM_P24_Tree Cascade 3": 9,
+  "SM_P24_Tree Broad 2": 28
+ },
+ "reduction": 0.71839
+}

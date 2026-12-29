@@ -1,0 +1,17 @@
+{
+ "closed":["已打烊","CLOSED"],
+ "hours":["营业时间","OPENING HOURS"],
+ "last":["最后接单","LAST ORDERS"],
+ "return":["餐具回收","TRAY RETURN"],
+ "pickup":["取餐处","PICKUP"],
+ "bake":["今日烘焙","FROM THE OVEN"],
+ "cut":["鲜切花束","FRESH STEMS"],
+ "offer":["今日特选","DAILY SELECTION"],
+ "repair":["待维修","SERVICE QUEUE"],
+ "hold":["已预订","RESERVED"],
+ "packing":["待取件","READY"],
+ "labels":["待装订","BINDING"],
+ "pause":["整理中","CLEANING"],
+ "item":["取货联","COLLECTION"],
+ "local":["本地直送","FRESH FROM THE FARM"]
+}

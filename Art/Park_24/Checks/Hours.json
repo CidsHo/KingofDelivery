@@ -1,0 +1,3328 @@
+{
+ "storeCount": 27,
+ "lights": 159,
+ "shutters": 41,
+ "counts": {
+  "clock": 3780,
+  "visible": 7980,
+  "lamps": 3180,
+  "clearance": 574,
+  "loop": 27
+ },
+ "issues": [],
+ "frames": {
+  "0": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  },
+  "615": {
+   "Cafe": {
+    "admit": 1,
+    "watts": 273.16,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Garden": {
+    "admit": 1,
+    "watts": 273.16,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 273.16,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 273.16,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 273.16,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 1,
+    "watts": 273.16,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 273.16,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 622.76,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 1,
+    "watts": 653.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 622.76,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 622.76,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 215.34,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 5047.52,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 1,
+    "watts": 4271.36,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R03": {
+    "admit": 1,
+    "watts": 6653.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 3868.16,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 2443.52,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 1,
+    "watts": 2137.76,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 4076.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 3468.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2137.76,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 1,
+    "watts": 2221.76,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 2443.52,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 4577.12,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 5323.04,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 1,
+    "watts": 3606.08,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 3787.52,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1139": {
+   "Cafe": {
+    "admit": 1,
+    "watts": 643.37,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Garden": {
+    "admit": 1,
+    "watts": 643.37,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 643.37,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 643.37,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 643.37,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 1,
+    "watts": 643.37,
+    "foot": 2.517,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 643.37,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 806.71,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 1,
+    "watts": 845.88,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 806.71,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 806.71,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 281.07,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6538.43,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 1,
+    "watts": 5533.01,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R03": {
+    "admit": 1,
+    "watts": 8618.91,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5010.72,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3165.27,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 1,
+    "watts": 2769.2,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5280.57,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 4492.77,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2769.2,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 1,
+    "watts": 2878.01,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3165.27,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 5929.09,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 6895.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 1,
+    "watts": 4671.23,
+    "foot": 3.18,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 4906.26,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1174": {
+   "Cafe": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Garden": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 1,
+    "watts": 875.02,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 1,
+    "watts": 5723.62,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R03": {
+    "admit": 1,
+    "watts": 8915.82,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5183.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5462.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 4647.55,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 2967.08,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 6133.34,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 5075.28,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1201": {
+   "Cafe": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 576.42,
+    "foot": 1.2585,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 861.08,
+    "foot": 1.4,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 5713.55,
+    "foot": 1.62,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 1,
+    "watts": 8915.82,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5183.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 2854.52,
+    "foot": 1.62,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5462.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 4647.55,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 6133.34,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 5075.28,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1220": {
+   "Cafe": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 1,
+    "watts": 8915.82,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5183.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5462.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 4647.55,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 6133.34,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 5075.28,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1225": {
+   "Cafe": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 1,
+    "watts": 8915.82,
+    "foot": 3.18,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5183.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5462.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 4647.55,
+    "foot": 3.18,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 6133.34,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 5075.28,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1230": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 576.42,
+    "foot": 2.517,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 820.56,
+    "foot": 2.8,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 8905.75,
+    "foot": 3.18,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5183.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5462.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 4637.47,
+    "foot": 3.18,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 6133.34,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 5075.28,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1231": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 576.42,
+    "foot": 1.2585,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 820.56,
+    "foot": 1.4,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 8905.75,
+    "foot": 1.62,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5183.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5462.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 4637.47,
+    "foot": 1.62,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 6133.34,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 5075.28,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1232": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 576.42,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 820.56,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 8905.75,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5183.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5462.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 4637.47,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 6133.34,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 5075.28,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1235": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Read": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 1,
+    "watts": 5183.33,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 5462.48,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 1,
+    "watts": 2864.6,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 1,
+    "watts": 6133.34,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 1,
+    "watts": 5075.28,
+    "foot": 3.18,
+    "outside": 1
+   }
+  },
+  "1290": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 576.42,
+    "foot": 2.517,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 1,
+    "watts": 699.3,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S03": {
+    "admit": 1,
+    "watts": 291.0,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 6763.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 1,
+    "watts": 3274.32,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 2854.52,
+    "foot": 3.18,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 5065.2,
+    "foot": 3.18,
+    "outside": 0
+   }
+  },
+  "1326": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 834.5,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 1,
+    "watts": 7132.87,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  },
+  "1416": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  },
+  "1440": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R08": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  },
+  "446": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 261.59,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 0,
+    "watts": 261.59,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 644.72,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 644.72,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 644.72,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 5225.49,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 1,
+    "watts": 4421.96,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 4220.21,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 3590.61,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 0,
+    "watts": 2521.89,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  },
+  "447": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 258.99,
+    "foot": 1.2585,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 0,
+    "watts": 258.99,
+    "foot": 1.2585,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 643.15,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 643.15,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 643.15,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 5212.78,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 1,
+    "watts": 4411.21,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 4209.95,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 3581.88,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 0,
+    "watts": 2515.76,
+    "foot": 1.62,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  },
+  "448": {
+   "Cafe": {
+    "admit": 0,
+    "watts": 256.39,
+    "foot": 2.517,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 0,
+    "watts": 256.39,
+    "foot": 2.517,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 641.58,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 641.58,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 641.58,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 5200.07,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 1,
+    "watts": 4400.45,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 4199.68,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 3573.14,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 0,
+    "watts": 2509.62,
+    "foot": 3.18,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  },
+  "450": {
+   "Cafe": {
+    "admit": 1,
+    "watts": 304.73,
+    "foot": 2.517,
+    "outside": 0
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 304.73,
+    "foot": 2.517,
+    "outside": 0
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 638.44,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 638.44,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 638.44,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 5174.64,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 1,
+    "watts": 4378.93,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 4179.15,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 3555.67,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 2505.06,
+    "foot": 3.18,
+    "outside": 0
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  },
+  "452": {
+   "Cafe": {
+    "admit": 1,
+    "watts": 298.42,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Garden": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Fresh": {
+    "admit": 1,
+    "watts": 298.42,
+    "foot": 2.517,
+    "outside": 1
+   },
+   "Ride": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Read": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Desk": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "Parcel": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S01": {
+    "admit": 1,
+    "watts": 635.31,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S02": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "S04": {
+    "admit": 1,
+    "watts": 635.31,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S05": {
+    "admit": 1,
+    "watts": 635.31,
+    "foot": 2.8,
+    "outside": 1
+   },
+   "S03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.0,
+    "outside": 0
+   },
+   "R01": {
+    "admit": 1,
+    "watts": 5149.22,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R02": {
+    "admit": 1,
+    "watts": 4357.42,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R03": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R04": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R05": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R06": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R07": {
+    "admit": 1,
+    "watts": 4158.61,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R08": {
+    "admit": 1,
+    "watts": 3538.2,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R09": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R10": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R11": {
+    "admit": 1,
+    "watts": 2492.75,
+    "foot": 3.18,
+    "outside": 1
+   },
+   "R12": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R13": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R14": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   },
+   "R15": {
+    "admit": 0,
+    "watts": 0.0,
+    "foot": 0.06,
+    "outside": 0
+   }
+  }
+ },
+ "trees": 549,
+ "treeModels": {
+  "SM_P24_Tree Wind 3": 31,
+  "SM_P24_Tree Vase 0": 33,
+  "SM_P24_Tree Wind 2": 24,
+  "SM_P24_Tree Cascade 0": 12,
+  "SM_P24_Tree Broad 3": 30,
+  "SM_P24_Tree Cascade 2": 16,
+  "SM_P24_Tree Wind 0": 36,
+  "SM_P24_Tree Vase 2": 34,
+  "SM_P24_Tree Pillar 0": 30,
+  "SM_P24_Tree Vase 1": 36,
+  "SM_P24_Tree Broad 0": 36,
+  "SM_P24_Tree Pillar 1": 25,
+  "SM_P24_Tree Pillar 3": 27,
+  "SM_P24_Tree Vase 3": 38,
+  "SM_P24_Tree Cascade 1": 17,
+  "SM_P24_Tree Broad 1": 36,
+  "SM_P24_Tree Wind 1": 33,
+  "SM_P24_Tree Pillar 2": 18,
+  "SM_P24_Tree Cascade 3": 9,
+  "SM_P24_Tree Broad 2": 28
+ },
+ "windowFaces": {
+  "C": 498,
+  "Ground": 4832,
+  "Details": 97954,
+  "Belt": 35920,
+  "Old": 42,
+  "Edge": 5204,
+  "B": 807,
+  "Row": 1212
+ }
+}

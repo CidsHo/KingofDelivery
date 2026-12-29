@@ -1,0 +1,699 @@
+{
+ "radius": 0.35,
+ "low": 0.205,
+ "high": 1.85,
+ "uniqueSegments": 580,
+ "minimum": 0.08965,
+ "routes": {
+  "A_N": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 62.8043,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "A_E": {
+   "axis_m": 0.92114,
+   "margin_m": 0.57114,
+   "at_m": 0.0,
+   "xy": [
+    14.05,
+    -10.05
+   ],
+   "object": "Gardens/P14 Gardens Orchard walk"
+  },
+  "A_W": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 28.9874,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "A_S": {
+   "axis_m": 0.95623,
+   "margin_m": 0.60623,
+   "at_m": 30.6175,
+   "xy": [
+    -24.5319,
+    -42.0547
+   ],
+   "object": "Details/A • Floating black portal • open"
+  },
+  "B": {
+   "axis_m": 0.81165,
+   "margin_m": 0.46165,
+   "at_m": 4.3141,
+   "xy": [
+    28.0619,
+    8.7505
+   ],
+   "object": "Rail/P14 Rail Pavilion B"
+  },
+  "C": {
+   "axis_m": 0.595,
+   "margin_m": 0.245,
+   "at_m": 11.9178,
+   "xy": [
+    -57.55,
+    1.748
+   ],
+   "object": "Rail/P14 Rail Pavilion C"
+  },
+  "S03": {
+   "axis_m": 0.84494,
+   "margin_m": 0.49494,
+   "at_m": 21.706,
+   "xy": [
+    -0.5333,
+    -74.3914
+   ],
+   "object": "Street/03 · Signals, bollards, drains, lamps"
+  },
+  "S01": {
+   "axis_m": 0.89317,
+   "margin_m": 0.54317,
+   "at_m": 77.3007,
+   "xy": [
+    -15.7228,
+    -53.0368
+   ],
+   "object": "Street/P08 Sun fins"
+  },
+  "S02": {
+   "axis_m": 0.75446,
+   "margin_m": 0.40446,
+   "at_m": 68.2128,
+   "xy": [
+    -15.711,
+    -52.8978
+   ],
+   "object": "Street/P08 Sun fins"
+  },
+  "S04": {
+   "axis_m": 0.75446,
+   "margin_m": 0.40446,
+   "at_m": 59.0239,
+   "xy": [
+    -15.711,
+    -52.8978
+   ],
+   "object": "Street/P08 Sun fins"
+  },
+  "S05": {
+   "axis_m": 0.84494,
+   "margin_m": 0.49494,
+   "at_m": 13.7545,
+   "xy": [
+    -0.5333,
+    -74.3914
+   ],
+   "object": "Street/03 · Signals, bollards, drains, lamps"
+  },
+  "R01": {
+   "axis_m": 0.75446,
+   "margin_m": 0.40446,
+   "at_m": 100.0305,
+   "xy": [
+    -15.711,
+    -52.8978
+   ],
+   "object": "Street/P08 Sun fins"
+  },
+  "R02": {
+   "axis_m": 0.89317,
+   "margin_m": 0.54317,
+   "at_m": 48.289,
+   "xy": [
+    -15.7228,
+    -53.0368
+   ],
+   "object": "Street/P08 Sun fins"
+  },
+  "R03": {
+   "axis_m": 0.75446,
+   "margin_m": 0.40446,
+   "at_m": 79.4135,
+   "xy": [
+    -15.711,
+    -52.8978
+   ],
+   "object": "Street/P08 Sun fins"
+  },
+  "R04": {
+   "axis_m": 0.72602,
+   "margin_m": 0.37602,
+   "at_m": 55.5227,
+   "xy": [
+    -53.959,
+    -19.4837
+   ],
+   "object": "Belt/P23 R05 rear"
+  },
+  "R05": {
+   "axis_m": 0.71385,
+   "margin_m": 0.36385,
+   "at_m": 6.2129,
+   "xy": [
+    -36.7396,
+    -30.2274
+   ],
+   "object": "Motor/P15 Motor Street curb and height stop"
+  },
+  "R06": {
+   "axis_m": 0.595,
+   "margin_m": 0.245,
+   "at_m": 7.2994,
+   "xy": [
+    -57.55,
+    1.748
+   ],
+   "object": "Rail/P14 Rail Pavilion C"
+  },
+  "R07": {
+   "axis_m": 0.80733,
+   "margin_m": 0.45733,
+   "at_m": 48.8568,
+   "xy": [
+    22.3511,
+    -58.5844
+   ],
+   "object": "Street/Boundary planters"
+  },
+  "R08": {
+   "axis_m": 0.73956,
+   "margin_m": 0.38956,
+   "at_m": 3.9801,
+   "xy": [
+    32.0704,
+    -16.9825
+   ],
+   "object": "Gardens/P14 Gardens Orchard walk"
+  },
+  "R09": {
+   "axis_m": 0.43965,
+   "margin_m": 0.08965,
+   "at_m": 2.848,
+   "xy": [
+    54.2539,
+    -0.5912
+   ],
+   "object": "Row/Swing sign.004"
+  },
+  "R10": {
+   "axis_m": 0.76903,
+   "margin_m": 0.41903,
+   "at_m": 20.2383,
+   "xy": [
+    38.1636,
+    8.5583
+   ],
+   "object": "Belt/potted_plant_01.016"
+  },
+  "R11": {
+   "axis_m": 0.72934,
+   "margin_m": 0.37934,
+   "at_m": 27.7288,
+   "xy": [
+    -30.9371,
+    14.8903
+   ],
+   "object": "Gardens/P14 Gardens Curved planters and seating"
+  },
+  "R12": {
+   "axis_m": 0.75019,
+   "margin_m": 0.40019,
+   "at_m": 14.6719,
+   "xy": [
+    84.732,
+    -23.5377
+   ],
+   "object": "Ground/P12 Signal.047"
+  },
+  "R13": {
+   "axis_m": 0.775,
+   "margin_m": 0.425,
+   "at_m": 102.0667,
+   "xy": [
+    17.1685,
+    -27.85
+   ],
+   "object": "Gardens/P14 Gardens Orchard walk"
+  },
+  "R14": {
+   "axis_m": 0.71519,
+   "margin_m": 0.36519,
+   "at_m": 34.4486,
+   "xy": [
+    -80.0633,
+    -43.5538
+   ],
+   "object": "Belt/P23 R04 rear"
+  },
+  "R15": {
+   "axis_m": 0.75654,
+   "margin_m": 0.40654,
+   "at_m": 66.9103,
+   "xy": [
+    -74.6203,
+    -8.482
+   ],
+   "object": "Belt/P23 R06 rear"
+  },
+  "H01": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 137.3967,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "H02": {
+   "axis_m": 0.72934,
+   "margin_m": 0.37934,
+   "at_m": 107.4809,
+   "xy": [
+    -30.9371,
+    14.8903
+   ],
+   "object": "Gardens/P14 Gardens Curved planters and seating"
+  },
+  "H03": {
+   "axis_m": 0.59434,
+   "margin_m": 0.24434,
+   "at_m": 25.3829,
+   "xy": [
+    27.25,
+    69.95
+   ],
+   "object": "Belt/Low beacon.003"
+  },
+  "H04": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 153.7556,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "H05": {
+   "axis_m": 0.72629,
+   "margin_m": 0.37629,
+   "at_m": 76.34,
+   "xy": [
+    -74.5716,
+    -8.4567
+   ],
+   "object": "Belt/P23 R06 rear"
+  },
+  "H06": {
+   "axis_m": 0.6927,
+   "margin_m": 0.3427,
+   "at_m": 136.1182,
+   "xy": [
+    -74.5363,
+    -8.4252
+   ],
+   "object": "Belt/P23 R06 rear"
+  },
+  "H07": {
+   "axis_m": 0.7448,
+   "margin_m": 0.3948,
+   "at_m": 21.8388,
+   "xy": [
+    -135.3751,
+    -111.3818
+   ],
+   "object": "Belt/Delivery scooter 1.006"
+  },
+  "H08": {
+   "axis_m": 0.75876,
+   "margin_m": 0.40876,
+   "at_m": 126.5749,
+   "xy": [
+    6.6298,
+    -95.6327
+   ],
+   "object": "Belt/Sorting bins.002"
+  },
+  "W01": {
+   "axis_m": 0.79025,
+   "margin_m": 0.44025,
+   "at_m": 97.7112,
+   "xy": [
+    22.3525,
+    -58.5674
+   ],
+   "object": "Street/Boundary planters"
+  },
+  "W02": {
+   "axis_m": 0.70005,
+   "margin_m": 0.35005,
+   "at_m": 63.285,
+   "xy": [
+    88.3124,
+    -1.3683
+   ],
+   "object": "Row/Row R12 Threshold"
+  },
+  "W03": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 244.9162,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "North stop": {
+   "axis_m": 0.72934,
+   "margin_m": 0.37934,
+   "at_m": 84.8236,
+   "xy": [
+    -30.9371,
+    14.8903
+   ],
+   "object": "Gardens/P14 Gardens Curved planters and seating"
+  },
+  "H01 gate": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 133.3764,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "H02 gate": {
+   "axis_m": 0.72934,
+   "margin_m": 0.37934,
+   "at_m": 100.8107,
+   "xy": [
+    -30.9371,
+    14.8903
+   ],
+   "object": "Gardens/P14 Gardens Curved planters and seating"
+  },
+  "H03 gate": {
+   "axis_m": 0.59434,
+   "margin_m": 0.24434,
+   "at_m": 19.9427,
+   "xy": [
+    27.25,
+    69.95
+   ],
+   "object": "Belt/Low beacon.003"
+  },
+  "Parcel": {
+   "axis_m": 0.737,
+   "margin_m": 0.387,
+   "at_m": 0.0,
+   "xy": [
+    -32.55,
+    77.403
+   ],
+   "object": "Belt/P23 graphic Slip1"
+  },
+  "Play": {
+   "axis_m": 0.54843,
+   "margin_m": 0.19843,
+   "at_m": 0.0,
+   "xy": [
+    15.65,
+    119.35
+   ],
+   "object": "Belt/22 • P22 | North"
+  },
+  "Read": {
+   "axis_m": 0.72934,
+   "margin_m": 0.37934,
+   "at_m": 122.8268,
+   "xy": [
+    -30.9371,
+    14.8903
+   ],
+   "object": "Gardens/P14 Gardens Curved planters and seating"
+  },
+  "South stop": {
+   "axis_m": 0.69405,
+   "margin_m": 0.34405,
+   "at_m": 91.9571,
+   "xy": [
+    22.3492,
+    -58.4704
+   ],
+   "object": "Street/Boundary planters"
+  },
+  "Fresh": {
+   "axis_m": 0.72725,
+   "margin_m": 0.37725,
+   "at_m": 35.6116,
+   "xy": [
+    -7.2867,
+    -90.0803
+   ],
+   "object": "Old/S05 Side"
+  },
+  "Cafe": {
+   "axis_m": 0.73869,
+   "margin_m": 0.38869,
+   "at_m": 0.0,
+   "xy": [
+    -6.0,
+    -110.767
+   ],
+   "object": "Belt/P23 graphic Slip1.002"
+  },
+  "Ride": {
+   "axis_m": 0.7535,
+   "margin_m": 0.4035,
+   "at_m": 0.0,
+   "xy": [
+    23.335,
+    -110.767
+   ],
+   "object": "Belt/Pavilion Ride"
+  },
+  "West stop": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 96.1853,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "H04 gate": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 151.1941,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "H05 gate": {
+   "axis_m": 0.72629,
+   "margin_m": 0.37629,
+   "at_m": 73.2396,
+   "xy": [
+    -74.5716,
+    -8.4567
+   ],
+   "object": "Belt/P23 R06 rear"
+  },
+  "H06 gate": {
+   "axis_m": 0.6927,
+   "margin_m": 0.3427,
+   "at_m": 134.7853,
+   "xy": [
+    -74.5363,
+    -8.4252
+   ],
+   "object": "Belt/P23 R06 rear"
+  },
+  "H07 gate": {
+   "axis_m": 0.7448,
+   "margin_m": 0.3948,
+   "at_m": 18.8384,
+   "xy": [
+    -135.3751,
+    -111.3818
+   ],
+   "object": "Belt/Delivery scooter 1.006"
+  },
+  "Garden": {
+   "axis_m": 0.72629,
+   "margin_m": 0.37629,
+   "at_m": 48.0767,
+   "xy": [
+    -74.5716,
+    -8.4567
+   ],
+   "object": "Belt/P23 R06 rear"
+  },
+  "Sport": {
+   "axis_m": 0.7225,
+   "margin_m": 0.3725,
+   "at_m": 46.527,
+   "xy": [
+    -58.5045,
+    -100.25
+   ],
+   "object": "Belt/Lorry trim"
+  },
+  "East stop": {
+   "axis_m": 0.70302,
+   "margin_m": 0.35302,
+   "at_m": 83.5938,
+   "xy": [
+    22.331,
+    -58.4774
+   ],
+   "object": "Street/Boundary planters"
+  },
+  "W01 gate": {
+   "axis_m": 0.79025,
+   "margin_m": 0.44025,
+   "at_m": 97.1091,
+   "xy": [
+    22.3525,
+    -58.5674
+   ],
+   "object": "Street/Boundary planters"
+  },
+  "W02 gate": {
+   "axis_m": 0.70005,
+   "margin_m": 0.35005,
+   "at_m": 57.8968,
+   "xy": [
+    88.3124,
+    -1.3683
+   ],
+   "object": "Row/Row R12 Threshold"
+  },
+  "W03 gate": {
+   "axis_m": 0.76164,
+   "margin_m": 0.41164,
+   "at_m": 242.3007,
+   "xy": [
+    -30.55,
+    -36.45
+   ],
+   "object": "Details/Planter21"
+  },
+  "H08 gate": {
+   "axis_m": 0.75876,
+   "margin_m": 0.40876,
+   "at_m": 123.8774,
+   "xy": [
+    6.6298,
+    -95.6327
+   ],
+   "object": "Belt/Sorting bins.002"
+  },
+  "Desk": {
+   "axis_m": 0.72206,
+   "margin_m": 0.37206,
+   "at_m": 69.4689,
+   "xy": [
+    84.7092,
+    -23.4958
+   ],
+   "object": "Ground/P12 Signal.047"
+  },
+  "Pool": {
+   "axis_m": 0.55,
+   "margin_m": 0.2,
+   "at_m": 33.6546,
+   "xy": [
+    98.45,
+    -28.45
+   ],
+   "object": "Edge/Edge W01 Garden wings"
+  },
+  "Dock": {
+   "axis_m": 0.74893,
+   "margin_m": 0.39893,
+   "at_m": 62.141,
+   "xy": [
+    -15.6818,
+    -77.0891
+   ],
+   "object": "Street/E-bike cream"
+  },
+  "Terrace": {
+   "axis_m": 0.72725,
+   "margin_m": 0.37725,
+   "at_m": 20.8945,
+   "xy": [
+    -7.2867,
+    -90.0803
+   ],
+   "object": "Old/S05 Side"
+  },
+  "West bend": {
+   "axis_m": 0.72008,
+   "margin_m": 0.37008,
+   "at_m": 0.0,
+   "xy": [
+    -171.15,
+    51.75
+   ],
+   "object": "Ground/P12 Power.020"
+  },
+  "East bend": {
+   "axis_m": 0.673,
+   "margin_m": 0.323,
+   "at_m": 155.8301,
+   "xy": [
+    5.3854,
+    -76.4421
+   ],
+   "object": "Street/Boundary planters"
+  },
+  "South bend": {
+   "axis_m": 0.72725,
+   "margin_m": 0.37725,
+   "at_m": 84.891,
+   "xy": [
+    -7.2867,
+    -90.0803
+   ],
+   "object": "Old/S05 Side"
+  },
+  "North bend": {
+   "axis_m": 0.75421,
+   "margin_m": 0.40421,
+   "at_m": 84.5838,
+   "xy": [
+    57.2525,
+    80.9069
+   ],
+   "object": "Belt/Timber baffle.030"
+  },
+  "S03 counter": {
+   "axis_m": 0.603,
+   "margin_m": 0.253,
+   "at_m": 4.8946,
+   "xy": [
+    -20.049,
+    -79.15
+   ],
+   "object": "Street/24 S03 cassette"
+  }
+ }
+}

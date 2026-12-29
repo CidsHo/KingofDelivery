@@ -1,0 +1,103 @@
+{
+ "scene": "P24 Park",
+ "libraries": [
+  [
+   "../Park_20/Scenes/A.blend",
+   true
+  ],
+  [
+   "Scenes/B.blend",
+   true
+  ],
+  [
+   "Scenes/Belt.blend",
+   true
+  ],
+  [
+   "Scenes/C.blend",
+   true
+  ],
+  [
+   "Scenes/Details.blend",
+   true
+  ],
+  [
+   "Scenes/Edge.blend",
+   true
+  ],
+  [
+   "Scenes/Gardens.blend",
+   true
+  ],
+  [
+   "Parts/Glazing.blend",
+   true
+  ],
+  [
+   "Scenes/Ground.blend",
+   true
+  ],
+  [
+   "Parts/Grove.blend",
+   true
+  ],
+  [
+   "../Park_21/Scenes/Mall.blend",
+   true
+  ],
+  [
+   "../Park_19/Scenes/B1.blend",
+   true
+  ],
+  [
+   "../Park_15/Blocks/Motor.blend",
+   true
+  ],
+  [
+   "Scenes/Old.blend",
+   true
+  ],
+  [
+   "../Park_23/Parts/Planting.blend",
+   true
+  ],
+  [
+   "../Park_15/Blocks/Props.blend",
+   true
+  ],
+  [
+   "../Park_19/Scenes/Rail.blend",
+   true
+  ],
+  [
+   "../Park_21/Scenes/Retail.blend",
+   true
+  ],
+  [
+   "Scenes/Row.blend",
+   true
+  ],
+  [
+   "../Components/ShopKit.blend",
+   true
+  ],
+  [
+   "../Park_15/Blocks/Sky.blend",
+   true
+  ],
+  [
+   "../Park_23/Parts/Stock.blend",
+   true
+  ],
+  [
+   "Scenes/Street.blend",
+   true
+  ]
+ ],
+ "missing": [],
+ "images": [],
+ "visible": 26619,
+ "instances": 14831,
+ "extractedMeshes": 12513,
+ "triangles": 14666733
+}

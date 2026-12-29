@@ -1,0 +1,317 @@
+{
+ "block": "Old",
+ "windowMeshes": {
+  "S01 Upper bays and split units": [
+   12,
+   11
+  ],
+  "S02 Upper bays and split units": [
+   8,
+   7
+  ],
+  "S04 Upper bays and split units": [
+   6,
+   6
+  ],
+  "S05 Upper bays and split units": [
+   16,
+   13
+  ]
+ },
+ "windowFaces": 42,
+ "windowObjects": {
+  "home": 4
+ },
+ "edgeCircuits": {},
+ "shops": {
+  "S01": {
+   "clock": "P24 Clock S01",
+   "base": [
+    -44,
+    -80.0,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "S01 Room",
+     "Task"
+    ],
+    [
+     "S01 Room.001",
+     "Task"
+    ],
+    [
+     "S01 Room.002",
+     "Task"
+    ],
+    [
+     "S01 Room.003",
+     "Task"
+    ],
+    [
+     "S01 Soffit",
+     "Sign"
+    ],
+    [
+     "S01 Counter",
+     "Task"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign",
+     "Outside",
+     false
+    ],
+    [
+     "P24 S01 Label_offer",
+     "Outside",
+     false
+    ],
+    [
+     "P24 S01 S01_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 S01 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S01 S01_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S01 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 S01 Old Alabaster pendant",
+    "24 S01 Old Badge backlight",
+    "24 S01 Old Valance"
+   ],
+   "feet": [
+    "S01 Shutter foot"
+   ]
+  },
+  "S02": {
+   "clock": "P24 Clock S02",
+   "base": [
+    -35,
+    -80.0,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "S02 Room",
+     "Task"
+    ],
+    [
+     "S02 Room.001",
+     "Task"
+    ],
+    [
+     "S02 Room.002",
+     "Task"
+    ],
+    [
+     "S02 Room.003",
+     "Task"
+    ],
+    [
+     "S02 Soffit",
+     "Sign"
+    ],
+    [
+     "S02 Counter",
+     "Task"
+    ]
+   ],
+   "visible": [
+    [
+     "Repair tyres",
+     "Outside",
+     false
+    ],
+    [
+     "24 S02 repair tag",
+     "Outside",
+     false
+    ],
+    [
+     "P24 S02 Label_repair",
+     "Outside",
+     false
+    ],
+    [
+     "24 S02 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S02 S02_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S02 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 S02 Old Alabaster pendant",
+    "24 S02 Old Badge backlight"
+   ],
+   "feet": [
+    "S02 Shutter foot"
+   ]
+  },
+  "S04": {
+   "clock": "P24 Clock S04",
+   "base": [
+    -26,
+    -80.0,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "S04 Room",
+     "Task"
+    ],
+    [
+     "S04 Room.001",
+     "Task"
+    ],
+    [
+     "S04 Room.002",
+     "Task"
+    ],
+    [
+     "S04 Room.003",
+     "Task"
+    ],
+    [
+     "S04 Soffit",
+     "Sign"
+    ],
+    [
+     "S04 Counter",
+     "Task"
+    ]
+   ],
+   "visible": [
+    [
+     "Return bins",
+     "Outside",
+     false
+    ],
+    [
+     "P24 S04 Label_local",
+     "Outside",
+     false
+    ],
+    [
+     "24 S04 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S04 S04_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S04 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 S04 Old Alabaster pendant",
+    "24 S04 Old Badge backlight",
+    "24 S04 Old Valance"
+   ],
+   "feet": [
+    "S04 Shutter foot"
+   ]
+  },
+  "S05": {
+   "clock": "P24 Clock S05",
+   "base": [
+    -13,
+    -80.0,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "S05 Room",
+     "Task"
+    ],
+    [
+     "S05 Room.001",
+     "Task"
+    ],
+    [
+     "S05 Room.002",
+     "Task"
+    ],
+    [
+     "S05 Room.003",
+     "Task"
+    ],
+    [
+     "S05 Soffit",
+     "Sign"
+    ],
+    [
+     "S05 Counter",
+     "Task"
+    ]
+   ],
+   "visible": [
+    [
+     "24 S05 hanging board",
+     "Outside",
+     false
+    ],
+    [
+     "P24 S05 Label_pickup",
+     "Outside",
+     false
+    ],
+    [
+     "P24 S05 S05_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 S05 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S05 S05_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S05 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 S05 Old Alabaster pendant",
+    "24 S05 Old Badge backlight"
+   ],
+   "feet": [
+    "S05 Shutter foot"
+   ]
+  }
+ }
+}

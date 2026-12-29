@@ -1,0 +1,172 @@
+{
+ "block": "Street",
+ "trees": [
+  [
+   "Canopy · linked deciduous.001",
+   "SM_P24_Tree Wind 0",
+   -21.0,
+   -75.15,
+   7.499,
+   4.2573
+  ],
+  [
+   "Canopy · linked deciduous.003",
+   "SM_P24_Tree Pillar 0",
+   -14.0,
+   -75.15,
+   7.839,
+   4.1685
+  ],
+  [
+   "Canopy · linked deciduous.005",
+   "SM_P24_Tree Pillar 3",
+   -7.0,
+   -75.15,
+   7.672,
+   -0.5452
+  ],
+  [
+   "Canopy · linked deciduous.007",
+   "SM_P24_Tree Cascade 2",
+   7.0,
+   -75.15,
+   7.943,
+   4.376
+  ],
+  [
+   "Canopy · linked deciduous.009",
+   "SM_P24_Tree Wind 2",
+   24.0,
+   -75.15,
+   7.468,
+   5.6165
+  ],
+  [
+   "Canopy · linked deciduous.011",
+   "SM_P24_Tree Pillar 2",
+   36.0,
+   -75.15,
+   7.928,
+   0.6591
+  ],
+  [
+   "Canopy · linked deciduous.013",
+   "SM_P24_Tree Broad 1",
+   54.0,
+   -75.15,
+   7.308,
+   -0.3711
+  ],
+  [
+   "Canopy · linked deciduous",
+   "SM_P24_Tree Cascade 0",
+   -30.0,
+   -57.16,
+   7.338,
+   -0.5441
+  ],
+  [
+   "Canopy · linked deciduous.002",
+   "SM_P24_Tree Wind 1",
+   -21.0,
+   -57.16,
+   7.657,
+   3.0081
+  ],
+  [
+   "Canopy · linked deciduous.004",
+   "SM_P24_Tree Wind 0",
+   -14.0,
+   -57.16,
+   7.499,
+   0.8416
+  ],
+  [
+   "Canopy · linked deciduous.006",
+   "SM_P24_Tree Pillar 2",
+   -7.0,
+   -57.16,
+   7.928,
+   3.0902
+  ],
+  [
+   "Canopy · linked deciduous.008",
+   "SM_P24_Tree Cascade 0",
+   7.0,
+   -57.16,
+   7.497,
+   5.207
+  ],
+  [
+   "Canopy · linked deciduous.010",
+   "SM_P24_Tree Broad 1",
+   24.0,
+   -57.16,
+   6.819,
+   -0.6395
+  ],
+  [
+   "Canopy · linked deciduous.012",
+   "SM_P24_Tree Wind 3",
+   36.0,
+   -57.16,
+   7.501,
+   2.4021
+  ],
+  [
+   "Canopy · linked deciduous.014",
+   "SM_P24_Tree Broad 0",
+   54.0,
+   -57.16,
+   7.959,
+   4.3007
+  ]
+ ],
+ "shops": {
+  "S03": {
+   "clock": "P24 Clock S03",
+   "base": [
+    -21.0,
+    -79.93,
+    3.141592653589793
+   ],
+   "lights": [],
+   "visible": [
+    [
+     "Swing sign",
+     "Outside",
+     false
+    ],
+    [
+     "P24 S03 Label_pickup",
+     "Outside",
+     false
+    ],
+    [
+     "P24 S03 S03_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 S03 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S03 S03_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 S03 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [],
+   "feet": [
+    "24 S03 track 0 rib 00"
+   ]
+  }
+ }
+}

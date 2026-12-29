@@ -1,0 +1,50 @@
+{
+ "block": "Details",
+ "windowMeshes": {
+  "SM_KOD_A • Street curtain and vent ribbons": [
+   1454,
+   24
+  ],
+  "SM_KOD_A • Second floor side returns": [
+   22,
+   13
+  ],
+  "SM_KOD_Skyline2": [
+   960,
+   24
+  ],
+  "SM_KOD_Skyline1": [
+   1560,
+   24
+  ],
+  "SM_KOD_Skyline3": [
+   1156,
+   24
+  ],
+  "SM_KOD_Skyline0": [
+   1232,
+   24
+  ],
+  "SM_KOD_Skyline5": [
+   1176,
+   24
+  ],
+  "SM_KOD_Skyline4": [
+   2294,
+   24
+  ],
+  "SM_KOD_Skyline7": [
+   840,
+   24
+  ],
+  "SM_KOD_Skyline6": [
+   3120,
+   24
+  ]
+ },
+ "windowFaces": 97954,
+ "windowObjects": {
+  "office": 62
+ },
+ "edgeCircuits": {}
+}

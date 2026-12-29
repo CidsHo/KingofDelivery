@@ -1,0 +1,28 @@
+id,zh,en,open,close,source
+Cafe,松间咖啡,PINE COFFEE,07:30,20:30,P23
+Garden,花木集,FLOWER MARKET,09:00,20:00,P23
+Fresh,果蔬铺,GREENGROCER,07:30,21:00,P23
+Ride,单车服务,BIKE SERVICE,08:00,21:00,P23
+Read,街角书屋,READING ROOM,10:00,21:30,P23
+Desk,商务服务,BUSINESS SERVICES,08:30,19:00,P23
+Parcel,邻里驿站,PARCEL SERVICE,08:00,22:00,P23
+S01,便利店,Convenience store,06:00,23:30,provisional
+S02,单车维修,Cycle repair,08:00,20:00,provisional
+S04,新鲜果蔬,Produce,07:00,20:30,provisional
+S03,半日茶间,Half Day Tea,08:00,22:00,provisional
+S05,小食堂,Canteen,07:00,21:00,provisional
+R01,鲜食超市,Market,07:00,22:00,provisional
+R02,烘焙工坊,Bakery,06:30,20:00,provisional
+R03,自行车行,Cycle shop,09:30,20:30,provisional
+R04,书店,Books,10:00,21:00,provisional
+R05,咖啡茶饮,Coffee and tea,08:00,22:00,provisional
+R06,花店,Florist,09:00,20:00,provisional
+R07,蔬果店,Produce,07:00,21:00,provisional
+R08,面包房,Bread,07:00,20:30,provisional
+R09,居家器物,Homewares,10:00,21:30,provisional
+R10,文具纸品,Stationery,08:00,19:30,provisional
+R11,咖啡馆,Coffee,07:30,21:00,provisional
+R12,骑行装备,Cycle gear,09:30,21:00,provisional
+R13,生活百货,General store,08:00,22:30,provisional
+R14,园艺花房,Plant shop,08:30,19:00,provisional
+R15,西点店,Pastry,09:00,21:30,provisional

@@ -1,5 +1,14 @@
 # KingofDelivery 美术生产进度
 
+## P24 · 2026-12-29　云庭园分时营业与街景
+
+[接续入口](Park_24/README.md) · [同机位与营业时钟](Park_24/Review.html) · [打烊图](Park_24/Hours.jpg) · [高层和树冠](Park_24/District.jpg) · [总装](Park_24/Scenes/Park.blend) · [分工](District/Work.md)
+
+- 非进入高层换成 48 间小样渲染的远窗图集，办公和住宅各 12 条亮灯曲线。为 549 处树位建立 20 种母件和配对中距网格。中距三角面总数减少约 71.8%，详见 [组件回读](Park_24/Checks/Components.json)。
+- 7 个服务亭和 20 家街面店铺接入 [分店营业表](Park_24/Data/Trading.csv)。41 套卷帘、159 盏灯、回收车、周转筐、花架、遮阳伞、桌椅和独立中英文牌面随时间变化。20 家街铺班次暂定，商场内铺和地下商业尚未纳入。
+- 营业规则完成 38,880 次逐分钟检查。20 个时刻重开总装回读，详见 [营业验收](Park_24/Checks/Hours.json)。S05、R11 改用悬挂门牌，69 条原路线按 0.35 米半径复测，最小侧向余量 0.08965 米，位于 R09。[扫掠结果](Park_24/Checks/Sweep.json)
+- 本轮交付 Blender 源场景、可复用组件和离线图册。继续验证携包净空、闭店后公共路线和分步收摊。UE 5.9 运行时材质、营业准入及性能仍待实机确认。
+
 ## P23 · 2026-12-28　云庭园首层与步行近景细化
 
 [玩家视角前后对照](Park_23/Review.html) · [四区图](Park_23/Street.jpg) · [街景组件图录](Park_23/Shelf.html) · [总装](Park_23/Scenes/Park.blend) · [技术记录](Park_23/Build.md)

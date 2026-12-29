@@ -1,0 +1,1282 @@
+{
+ "block": "Row",
+ "windowMeshes": {
+  "Row R01 Upper 0": [
+   48,
+   23
+  ],
+  "Row R01 Upper 1": [
+   24,
+   15
+  ],
+  "Row R01 Upper 2": [
+   48,
+   21
+  ],
+  "Row R01 Upper 3": [
+   24,
+   14
+  ],
+  "Row R02 Upper 0": [
+   18,
+   11
+  ],
+  "Row R02 Upper 1": [
+   12,
+   10
+  ],
+  "Row R02 Upper 2": [
+   18,
+   11
+  ],
+  "Row R02 Upper 3": [
+   12,
+   10
+  ],
+  "Row R03 Upper 0": [
+   60,
+   24
+  ],
+  "Row R03 Upper 1": [
+   32,
+   17
+  ],
+  "Row R03 Upper 2": [
+   60,
+   24
+  ],
+  "Row R03 Upper 3": [
+   32,
+   18
+  ],
+  "Row R04 Upper 0": [
+   28,
+   14
+  ],
+  "Row R04 Upper 1": [
+   8,
+   7
+  ],
+  "Row R04 Upper 2": [
+   28,
+   16
+  ],
+  "Row R04 Upper 3": [
+   8,
+   8
+  ],
+  "Row R05 Upper 0": [
+   18,
+   12
+  ],
+  "Row R05 Upper 1": [
+   6,
+   5
+  ],
+  "Row R05 Upper 2": [
+   18,
+   14
+  ],
+  "Row R05 Upper 3": [
+   6,
+   6
+  ],
+  "Row R06 Upper 0": [
+   22,
+   14
+  ],
+  "Row R06 Upper 1": [
+   6,
+   6
+  ],
+  "Row R06 Upper 2": [
+   22,
+   12
+  ],
+  "Row R06 Upper 3": [
+   6,
+   5
+  ],
+  "Row R07 Upper 0": [
+   24,
+   15
+  ],
+  "Row R07 Upper 1": [
+   36,
+   20
+  ],
+  "Row R07 Upper 2": [
+   24,
+   14
+  ],
+  "Row R07 Upper 3": [
+   36,
+   20
+  ],
+  "Row R08 Upper 0": [
+   20,
+   17
+  ],
+  "Row R08 Upper 1": [
+   8,
+   7
+  ],
+  "Row R08 Upper 2": [
+   20,
+   14
+  ],
+  "Row R08 Upper 3": [
+   8,
+   7
+  ],
+  "Row R09 Upper 0": [
+   10,
+   9
+  ],
+  "Row R09 Upper 1": [
+   14,
+   13
+  ],
+  "Row R09 Upper 2": [
+   10,
+   9
+  ],
+  "Row R09 Upper 3": [
+   14,
+   11
+  ],
+  "Row R10 Upper 0": [
+   8,
+   6
+  ],
+  "Row R10 Upper 1": [
+   14,
+   11
+  ],
+  "Row R10 Upper 2": [
+   8,
+   7
+  ],
+  "Row R10 Upper 3": [
+   14,
+   10
+  ],
+  "Row R11 Upper 0": [
+   18,
+   14
+  ],
+  "Row R11 Upper 1": [
+   6,
+   6
+  ],
+  "Row R11 Upper 2": [
+   18,
+   12
+  ],
+  "Row R11 Upper 3": [
+   6,
+   6
+  ],
+  "Row R12 Upper 0": [
+   28,
+   16
+  ],
+  "Row R12 Upper 1": [
+   44,
+   20
+  ],
+  "Row R12 Upper 2": [
+   28,
+   16
+  ],
+  "Row R12 Upper 3": [
+   44,
+   22
+  ],
+  "Row R13 Upper 0": [
+   14,
+   12
+  ],
+  "Row R13 Upper 1": [
+   22,
+   11
+  ],
+  "Row R13 Upper 2": [
+   14,
+   13
+  ],
+  "Row R13 Upper 3": [
+   22,
+   14
+  ],
+  "Row R14 Upper 0": [
+   10,
+   9
+  ],
+  "Row R14 Upper 1": [
+   16,
+   12
+  ],
+  "Row R14 Upper 2": [
+   10,
+   10
+  ],
+  "Row R14 Upper 3": [
+   16,
+   12
+  ],
+  "Row R15 Upper 0": [
+   12,
+   11
+  ],
+  "Row R15 Upper 1": [
+   20,
+   16
+  ],
+  "Row R15 Upper 2": [
+   12,
+   10
+  ],
+  "Row R15 Upper 3": [
+   20,
+   15
+  ]
+ },
+ "windowFaces": 1212,
+ "windowObjects": {
+  "home": 60
+ },
+ "edgeCircuits": {},
+ "shops": {
+  "R01": {
+   "clock": "P24 Clock R01",
+   "base": [
+    -67.0,
+    -80.0,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "Row R01 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R01 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R01 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R01 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R01 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Return bins",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R01 Label_local",
+     "Outside",
+     false
+    ],
+    [
+     "24 R01 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R01 R01_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R01 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R01 Row Interior LED",
+    "24 R01 Row Night valance",
+    "24 R01 Row Fascia opal"
+   ],
+   "feet": [
+    "R01 shutter 00"
+   ]
+  },
+  "R02": {
+   "clock": "P24 Clock R02",
+   "base": [
+    15.0,
+    -80.0,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "Row R02 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R02 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R02 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R02 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R02 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R02 Label_bake",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R02 R02_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R02 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R02 R02_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R02 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R02 Row Interior LED",
+    "24 R02 Row Fascia opal",
+    "24 R02 Row Night valance"
+   ],
+   "feet": [
+    "R02 shutter 00"
+   ]
+  },
+  "R03": {
+   "clock": "P24 Clock R03",
+   "base": [
+    46.0,
+    -80.0,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "Row R03 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R03 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R03 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R03 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R03 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Repair tyres",
+     "Outside",
+     false
+    ],
+    [
+     "24 R03 repair tag",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R03 Label_repair",
+     "Outside",
+     false
+    ],
+    [
+     "24 R03 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R03 R03_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R03 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R03 Row Interior LED",
+    "24 R03 Row Night valance",
+    "24 R03 Row Fascia opal"
+   ],
+   "feet": [
+    "R03 shutter 00"
+   ]
+  },
+  "R04": {
+   "clock": "P24 Clock R04",
+   "base": [
+    -65.0,
+    -53.5,
+    0.0
+   ],
+   "lights": [
+    [
+     "Row R04 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R04 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R04 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R04 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R04 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Return shelf",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R04 Label_hold",
+     "Outside",
+     false
+    ],
+    [
+     "24 R04 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R04 R04_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R04 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R04 Row Interior LED",
+    "24 R04 Row Fascia opal",
+    "24 R04 Row Night valance"
+   ],
+   "feet": [
+    "R04 shutter 00"
+   ]
+  },
+  "R05": {
+   "clock": "P24 Clock R05",
+   "base": [
+    -45.0,
+    -30.0,
+    1.5707963267948966
+   ],
+   "lights": [
+    [
+     "Row R05 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R05 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R05 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R05 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R05 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign.001",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R05 Label_pickup",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R05 R05_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R05 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R05 R05_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R05 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R05 Row Interior LED",
+    "24 R05 Row Night valance",
+    "24 R05 Row Fascia opal"
+   ],
+   "feet": [
+    "R05 shutter 00"
+   ]
+  },
+  "R06": {
+   "clock": "P24 Clock R06",
+   "base": [
+    -64.0,
+    -0.5,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "Row R06 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R06 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R06 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R06 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R06 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign.002",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R06 Label_cut",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R06 R06_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R06 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R06 R06_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R06 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R06 Row Interior LED",
+    "24 R06 Row Fascia opal",
+    "24 R06 Row Night valance"
+   ],
+   "feet": [
+    "R06 shutter 00"
+   ]
+  },
+  "R07": {
+   "clock": "P24 Clock R07",
+   "base": [
+    61.5,
+    -45.0,
+    1.5707963267948966
+   ],
+   "lights": [
+    [
+     "Row R07 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R07 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R07 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R07 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R07 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Return bins.001",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R07 Label_local",
+     "Outside",
+     false
+    ],
+    [
+     "24 R07 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R07 R07_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R07 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R07 Row Interior LED",
+    "24 R07 Row Night valance",
+    "24 R07 Row Fascia opal"
+   ],
+   "feet": [
+    "R07 shutter 00"
+   ]
+  },
+  "R08": {
+   "clock": "P24 Clock R08",
+   "base": [
+    36.0,
+    -15.0,
+    0.0
+   ],
+   "lights": [
+    [
+     "Row R08 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R08 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R08 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R08 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R08 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign.003",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R08 Label_bake",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R08 R08_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R08 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R08 R08_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R08 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R08 Row Interior LED",
+    "24 R08 Row Fascia opal",
+    "24 R08 Row Night valance"
+   ],
+   "feet": [
+    "R08 shutter 00"
+   ]
+  },
+  "R09": {
+   "clock": "P24 Clock R09",
+   "base": [
+    57.0,
+    -2.0,
+    3.141592653589793
+   ],
+   "lights": [
+    [
+     "Row R09 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R09 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R09 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R09 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R09 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign.004",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R09 Label_offer",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R09 R09_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R09 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R09 R09_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R09 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R09 Row Interior LED",
+    "24 R09 Row Night valance",
+    "24 R09 Row Fascia opal"
+   ],
+   "feet": [
+    "R09 shutter 00"
+   ]
+  },
+  "R10": {
+   "clock": "P24 Clock R10",
+   "base": [
+    57.0,
+    14.0,
+    0.0
+   ],
+   "lights": [
+    [
+     "Row R10 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R10 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R10 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R10 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R10 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Return shelf.001",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R10 Label_labels",
+     "Outside",
+     false
+    ],
+    [
+     "24 R10 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R10 R10_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R10 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R10 Row Interior LED",
+    "24 R10 Row Fascia opal",
+    "24 R10 Row Night valance"
+   ],
+   "feet": [
+    "R10 shutter 00"
+   ]
+  },
+  "R11": {
+   "clock": "P24 Clock R11",
+   "base": [
+    -17.0,
+    31.0,
+    1.5707963267948966
+   ],
+   "lights": [
+    [
+     "Row R11 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R11 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R11 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R11 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R11 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "24 R11 hanging board",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R11 Label_pickup",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R11 R11_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R11 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R11 R11_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R11 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R11 Row Interior LED",
+    "24 R11 Row Night valance",
+    "24 R11 Row Fascia opal"
+   ],
+   "feet": [
+    "R11 shutter 00"
+   ]
+  },
+  "R12": {
+   "clock": "P24 Clock R12",
+   "base": [
+    89.0,
+    -9.0,
+    -1.5707963267948966
+   ],
+   "lights": [
+    [
+     "Row R12 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R12 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R12 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R12 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R12 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Repair tyres.001",
+     "Outside",
+     false
+    ],
+    [
+     "24 R12 repair tag",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R12 Label_repair",
+     "Outside",
+     false
+    ],
+    [
+     "24 R12 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R12 R12_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R12 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R12 Row Interior LED",
+    "24 R12 Row Fascia opal",
+    "24 R12 Row Night valance"
+   ],
+   "feet": [
+    "R12 shutter 00"
+   ]
+  },
+  "R13": {
+   "clock": "P24 Clock R13",
+   "base": [
+    90.0,
+    22.0,
+    -1.5707963267948966
+   ],
+   "lights": [
+    [
+     "Row R13 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R13 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R13 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R13 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R13 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign.005",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R13 Label_offer",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R13 R13_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R13 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R13 R13_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R13 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R13 Row Interior LED",
+    "24 R13 Row Night valance",
+    "24 R13 Row Fascia opal"
+   ],
+   "feet": [
+    "R13 shutter 00"
+   ]
+  },
+  "R14": {
+   "clock": "P24 Clock R14",
+   "base": [
+    -105.0,
+    -48.0,
+    1.5707963267948966
+   ],
+   "lights": [
+    [
+     "Row R14 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R14 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R14 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R14 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R14 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign.006",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R14 Label_cut",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R14 R14_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R14 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R14 R14_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R14 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R14 Row Interior LED",
+    "24 R14 Row Fascia opal",
+    "24 R14 Row Night valance"
+   ],
+   "feet": [
+    "R14 shutter 00"
+   ]
+  },
+  "R15": {
+   "clock": "P24 Clock R15",
+   "base": [
+    -104.5,
+    40.0,
+    1.5707963267948966
+   ],
+   "lights": [
+    [
+     "Row R15 Ceiling",
+     "Task"
+    ],
+    [
+     "Row R15 Ceiling.001",
+     "Task"
+    ],
+    [
+     "Row R15 Ceiling.002",
+     "Task"
+    ],
+    [
+     "Row R15 Ceiling.003",
+     "Task"
+    ],
+    [
+     "Row R15 Valance",
+     "Sign"
+    ]
+   ],
+   "visible": [
+    [
+     "Swing sign.007",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R15 Label_bake",
+     "Outside",
+     false
+    ],
+    [
+     "P24 R15 R15_Hours",
+     "Outside",
+     false
+    ],
+    [
+     "24 R15 backplate",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R15 R15_Closed",
+     "Plate",
+     false
+    ],
+    [
+     "P24 R15 Label_last",
+     "Last",
+     false
+    ]
+   ],
+   "materials": [
+    "24 R15 Row Interior LED",
+    "24 R15 Row Night valance",
+    "24 R15 Row Fascia opal"
+   ],
+   "feet": [
+    "R15 shutter 00"
+   ]
+  }
+ }
+}

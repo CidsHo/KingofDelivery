@@ -1,0 +1,573 @@
+{
+ "block": "Gardens",
+ "trees": [
+  [
+   "P14 Gardens Canopy.045",
+   "SM_P24_Tree Vase 3",
+   17.59,
+   -46.0,
+   8.029,
+   2.0725
+  ],
+  [
+   "P14 Gardens Canopy.049",
+   "SM_P24_Tree Cascade 3",
+   38.07,
+   -46.0,
+   11.748,
+   3.1843
+  ],
+  [
+   "P14 Gardens Canopy.046",
+   "SM_P24_Tree Cascade 1",
+   17.59,
+   -40.57,
+   9.829,
+   4.0228
+  ],
+  [
+   "P14 Gardens Canopy.050",
+   "SM_P24_Tree Vase 1",
+   38.07,
+   -40.57,
+   10.834,
+   0.7511
+  ],
+  [
+   "P14 Gardens Canopy.047",
+   "SM_P24_Tree Broad 1",
+   17.59,
+   -35.29,
+   9.662,
+   2.1813
+  ],
+  [
+   "P14 Gardens Canopy.051",
+   "SM_P24_Tree Broad 3",
+   38.07,
+   -35.29,
+   7.957,
+   4.399
+  ],
+  [
+   "P14 Gardens Canopy.048",
+   "SM_P24_Tree Wind 0",
+   17.59,
+   -30.74,
+   8.268,
+   5.2295
+  ],
+  [
+   "P14 Gardens Canopy.052",
+   "SM_P24_Tree Vase 0",
+   38.07,
+   -30.74,
+   7.737,
+   0.7784
+  ],
+  [
+   "P14 Gardens Canopy.053",
+   "SM_P24_Tree Broad 0",
+   17.36,
+   -24.06,
+   10.859,
+   1.4819
+  ],
+  [
+   "P14 Gardens Canopy.055",
+   "SM_P24_Tree Vase 3",
+   25.68,
+   -21.65,
+   9.413,
+   3.561
+  ],
+  [
+   "P14 Gardens Canopy.056",
+   "SM_P24_Tree Pillar 2",
+   31.04,
+   -21.65,
+   10.281,
+   3.2091
+  ],
+  [
+   "P14 Gardens Canopy.057",
+   "SM_P24_Tree Vase 1",
+   36.41,
+   -21.65,
+   7.677,
+   4.1975
+  ],
+  [
+   "P14 Gardens Canopy.068",
+   "SM_P24_Tree Wind 3",
+   -40.11,
+   -15.48,
+   10.204,
+   5.3532
+  ],
+  [
+   "P14 Gardens Canopy.054",
+   "SM_P24_Tree Wind 1",
+   17.36,
+   -18.22,
+   9.15,
+   5.4975
+  ],
+  [
+   "P14 Gardens Canopy.058",
+   "SM_P24_Tree Pillar 0",
+   18.06,
+   -8.0,
+   9.682,
+   2.0334
+  ],
+  [
+   "P14 Gardens Canopy",
+   "SM_P24_Tree Cascade 2",
+   -72.87,
+   2.96,
+   10.912,
+   5.4157
+  ],
+  [
+   "P14 Gardens Canopy.007",
+   "SM_P24_Tree Wind 3",
+   -33.54,
+   2.79,
+   9.31,
+   5.6701
+  ],
+  [
+   "P14 Gardens Canopy.059",
+   "SM_P24_Tree Wind 1",
+   18.06,
+   -2.85,
+   8.25,
+   5.4516
+  ],
+  [
+   "P14 Gardens Canopy.060",
+   "SM_P24_Tree Broad 3",
+   27.77,
+   -1.61,
+   9.179,
+   4.1493
+  ],
+  [
+   "P14 Gardens Canopy.061",
+   "SM_P24_Tree Cascade 0",
+   32.71,
+   -1.61,
+   7.033,
+   4.2439
+  ],
+  [
+   "P14 Gardens Canopy.062",
+   "SM_P24_Tree Vase 2",
+   37.65,
+   -1.61,
+   10.809,
+   1.5078
+  ],
+  [
+   "P14 Gardens Canopy.063",
+   "SM_P24_Tree Pillar 3",
+   42.59,
+   -1.61,
+   9.447,
+   0.7205
+  ],
+  [
+   "P14 Gardens Canopy.001",
+   "SM_P24_Tree Cascade 2",
+   -68.39,
+   3.48,
+   8.917,
+   1.2766
+  ],
+  [
+   "P14 Gardens Canopy.006",
+   "SM_P24_Tree Broad 0",
+   -38.02,
+   3.17,
+   11.169,
+   -0.2878
+  ],
+  [
+   "P14 Gardens Canopy.008",
+   "SM_P24_Tree Cascade 1",
+   -29.06,
+   3.59,
+   9.806,
+   4.9074
+  ],
+  [
+   "P14 Gardens Canopy.009",
+   "SM_P24_Tree Broad 3",
+   -24.58,
+   3.4,
+   9.955,
+   1.5344
+  ],
+  [
+   "P14 Gardens Canopy.010",
+   "SM_P24_Tree Vase 0",
+   -17.6,
+   3.37,
+   6.827,
+   5.8289
+  ],
+  [
+   "P14 Gardens Canopy.019",
+   "SM_P24_Tree Wind 1",
+   11.4,
+   3.69,
+   7.499,
+   3.8794
+  ],
+  [
+   "P14 Gardens Canopy.020",
+   "SM_P24_Tree Broad 0",
+   15.88,
+   3.34,
+   8.654,
+   1.0989
+  ],
+  [
+   "P14 Gardens Canopy.021",
+   "SM_P24_Tree Broad 2",
+   20.36,
+   3.42,
+   10.496,
+   4.0326
+  ],
+  [
+   "P14 Gardens Canopy.022",
+   "SM_P24_Tree Wind 0",
+   35.86,
+   3.99,
+   8.919,
+   6.1712
+  ],
+  [
+   "P14 Gardens Canopy.023",
+   "SM_P24_Tree Cascade 1",
+   40.34,
+   3.92,
+   9.596,
+   2.9197
+  ],
+  [
+   "P14 Gardens Canopy.069",
+   "SM_P24_Tree Broad 3",
+   49.82,
+   6.61,
+   9.11,
+   5.2204
+  ],
+  [
+   "P14 Gardens Canopy.070",
+   "SM_P24_Tree Pillar 3",
+   53.92,
+   6.61,
+   7.672,
+   2.3624
+  ],
+  [
+   "P14 Gardens Canopy.071",
+   "SM_P24_Tree Broad 1",
+   58.03,
+   6.61,
+   9.596,
+   2.5019
+  ],
+  [
+   "P14 Gardens Canopy.002",
+   "SM_P24_Tree Wind 2",
+   -72.11,
+   12.28,
+   9.066,
+   5.6428
+  ],
+  [
+   "P14 Gardens Canopy.003",
+   "SM_P24_Tree Vase 3",
+   -67.63,
+   11.52,
+   10.941,
+   5.2666
+  ],
+  [
+   "P14 Gardens Canopy.004",
+   "SM_P24_Tree Cascade 0",
+   -49.0,
+   11.5,
+   8.468,
+   6.3461
+  ],
+  [
+   "P14 Gardens Canopy.005",
+   "SM_P24_Tree Cascade 2",
+   -40.72,
+   11.83,
+   8.957,
+   1.1214
+  ],
+  [
+   "P14 Gardens Canopy.011",
+   "SM_P24_Tree Vase 0",
+   -30.33,
+   11.96,
+   7.807,
+   0.0817
+  ],
+  [
+   "P14 Gardens Canopy.012",
+   "SM_P24_Tree Wind 2",
+   -26.23,
+   12.2,
+   10.208,
+   2.2284
+  ],
+  [
+   "P14 Gardens Canopy.013",
+   "SM_P24_Tree Wind 0",
+   -22.13,
+   11.53,
+   8.048,
+   3.8093
+  ],
+  [
+   "P14 Gardens Canopy.014",
+   "SM_P24_Tree Pillar 1",
+   -18.03,
+   11.15,
+   9.483,
+   4.0031
+  ],
+  [
+   "P14 Gardens Canopy.015",
+   "SM_P24_Tree Vase 0",
+   -7.88,
+   11.57,
+   9.348,
+   3.4579
+  ],
+  [
+   "P14 Gardens Canopy.016",
+   "SM_P24_Tree Vase 2",
+   -3.4,
+   11.13,
+   8.03,
+   0.7912
+  ],
+  [
+   "P14 Gardens Canopy.017",
+   "SM_P24_Tree Broad 0",
+   1.08,
+   11.88,
+   11.019,
+   6.4867
+  ],
+  [
+   "P14 Gardens Canopy.018",
+   "SM_P24_Tree Pillar 2",
+   5.56,
+   11.02,
+   10.257,
+   0.8
+  ],
+  [
+   "P14 Gardens Canopy.024",
+   "SM_P24_Tree Broad 3",
+   42.37,
+   11.38,
+   9.713,
+   2.5313
+  ],
+  [
+   "P14 Gardens Canopy.035",
+   "SM_P24_Tree Broad 2",
+   -39.41,
+   20.0,
+   8.155,
+   -0.1934
+  ],
+  [
+   "P14 Gardens Canopy.040",
+   "SM_P24_Tree Vase 1",
+   -29.99,
+   19.1,
+   8.066,
+   0.9279
+  ],
+  [
+   "P14 Gardens Canopy.034",
+   "SM_P24_Tree Broad 1",
+   -7.37,
+   18.51,
+   8.701,
+   5.4115
+  ],
+  [
+   "P14 Gardens Canopy.033",
+   "SM_P24_Tree Broad 3",
+   6.61,
+   20.3,
+   8.627,
+   3.0626
+  ],
+  [
+   "P14 Gardens Canopy.036",
+   "SM_P24_Tree Wind 3",
+   -39.41,
+   25.0,
+   7.556,
+   1.2042
+  ],
+  [
+   "P14 Gardens Canopy.041",
+   "SM_P24_Tree Broad 0",
+   -29.99,
+   24.33,
+   7.695,
+   5.7714
+  ],
+  [
+   "P14 Gardens Canopy.025",
+   "SM_P24_Tree Vase 2",
+   -12.23,
+   23.0,
+   10.418,
+   4.3138
+  ],
+  [
+   "P14 Gardens Canopy.037",
+   "SM_P24_Tree Cascade 1",
+   -39.41,
+   30.45,
+   8.349,
+   6.1102
+  ],
+  [
+   "P14 Gardens Canopy.042",
+   "SM_P24_Tree Vase 1",
+   -29.99,
+   29.5,
+   9.169,
+   1.7519
+  ],
+  [
+   "P14 Gardens Canopy.026",
+   "SM_P24_Tree Broad 0",
+   -11.6,
+   29.0,
+   9.433,
+   0.5624
+  ],
+  [
+   "P14 Gardens Canopy.032",
+   "SM_P24_Tree Cascade 3",
+   8.17,
+   27.34,
+   12.238,
+   1.5434
+  ],
+  [
+   "P14 Gardens Canopy.038",
+   "SM_P24_Tree Broad 1",
+   -39.41,
+   35.83,
+   11.053,
+   3.0198
+  ],
+  [
+   "P14 Gardens Canopy.043",
+   "SM_P24_Tree Vase 1",
+   -29.99,
+   36.31,
+   10.396,
+   2.7968
+  ],
+  [
+   "P14 Gardens Canopy.027",
+   "SM_P24_Tree Broad 3",
+   -11.6,
+   35.0,
+   10.238,
+   2.6521
+  ],
+  [
+   "P14 Gardens Canopy.031",
+   "SM_P24_Tree Wind 1",
+   7.56,
+   34.55,
+   10.716,
+   1.533
+  ],
+  [
+   "P14 Gardens Canopy.039",
+   "SM_P24_Tree Wind 0",
+   -39.41,
+   40.0,
+   10.085,
+   5.0485
+  ],
+  [
+   "P14 Gardens Canopy.044",
+   "SM_P24_Tree Broad 1",
+   -29.99,
+   40.0,
+   7.279,
+   0.7968
+  ],
+  [
+   "P14 Gardens Canopy.028",
+   "SM_P24_Tree Cascade 2",
+   -8.55,
+   39.85,
+   9.942,
+   3.0872
+  ],
+  [
+   "P14 Gardens Canopy.029",
+   "SM_P24_Tree Vase 1",
+   -2.46,
+   41.0,
+   11.607,
+   1.9781
+  ],
+  [
+   "P14 Gardens Canopy.030",
+   "SM_P24_Tree Pillar 0",
+   3.72,
+   40.32,
+   10.031,
+   1.2892
+  ],
+  [
+   "P14 Gardens Canopy.072",
+   "SM_P24_Tree Pillar 1",
+   -38.16,
+   46.09,
+   7.856,
+   1.8254
+  ],
+  [
+   "P14 Gardens Canopy.073",
+   "SM_P24_Tree Cascade 1",
+   -31.95,
+   46.09,
+   9.734,
+   3.4756
+  ],
+  [
+   "P14 Gardens Canopy.074",
+   "SM_P24_Tree Broad 1",
+   -25.74,
+   46.09,
+   10.306,
+   2.9089
+  ]
+ ]
+}

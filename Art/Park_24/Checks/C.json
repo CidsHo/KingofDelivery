@@ -1,0 +1,62 @@
+{
+ "block": "C",
+ "windowMeshes": {
+  "C Inactive level 2": [
+   38,
+   17
+  ],
+  "C Inactive level 3": [
+   39,
+   20
+  ],
+  "C Inactive level 4": [
+   38,
+   17
+  ],
+  "C Inactive level 5": [
+   36,
+   18
+  ],
+  "C Inactive level 6": [
+   41,
+   20
+  ],
+  "C Inactive level 7": [
+   42,
+   21
+  ],
+  "C Inactive level 8": [
+   37,
+   19
+  ],
+  "C Inactive level 10": [
+   39,
+   20
+  ],
+  "C Inactive level 11": [
+   38,
+   18
+  ],
+  "C Inactive level 12": [
+   37,
+   20
+  ],
+  "C Inactive level 13": [
+   38,
+   20
+  ],
+  "C Inactive level 14": [
+   37,
+   18
+  ],
+  "C Inactive level 15": [
+   38,
+   20
+  ]
+ },
+ "windowFaces": 498,
+ "windowObjects": {
+  "office": 13
+ },
+ "edgeCircuits": {}
+}

@@ -1,0 +1,19 @@
+{
+ "tests": [
+  {
+   "width": 1440,
+   "height": 930,
+   "shots": 23,
+   "groups": 7,
+   "scheduleChecks": 8
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "shots": 23,
+   "groups": 7,
+   "scheduleChecks": 8
+  }
+ ],
+ "errors": []
+}

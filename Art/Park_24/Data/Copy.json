@@ -1,0 +1,19 @@
+{
+ "Cafe":["松间咖啡","PINE COFFEE","燕麦拿铁","OAT LATTE","每日烘焙","BAKED DAILY","8b3424","efad65","07:30 – 20:30"],
+ "Garden":["花木集","FLOWER MARKET","时令花束","IN BLOOM","鲜切花","CUT FLOWERS","174f3b","e88979","09:00 – 20:00"],
+ "Fresh":["果蔬铺","GREENGROCER","当季鲜果","FRESH PICKS","今日到货","FARM TO TABLE","ae401e","f3c63b","07:30 – 21:00"],
+ "Ride":["单车服务","BIKE SERVICE","骑行补给","RIDE ON","快修服务","QUICK REPAIRS","174568","ffa423","08:00 – 21:00"],
+ "Read":["街角书屋","READING ROOM","公园书市","BOOK FAIR","本月选书","NEW TITLES","772f27","e3ac50","10:00 – 21:30"],
+ "Desk":["商务服务","BUSINESS SERVICES","园区服务","AT YOUR SERVICE","打印装订","PRINT & BIND","204351","71c5b5","08:30 – 19:00"],
+ "Parcel":["邻里驿站","PARCEL SERVICE","自助取件","PICKUP","收寄服务","DROP OFF","275c5b","efba43","08:00 – 22:00"],
+ "Trail":["云庭花园","YUNTING GARDENS","花园漫步","GARDEN WALKS","公共绿地","OPEN GARDEN","125047","96c886","06:00 – 22:00"],
+ "Sport":["社区球场","NEIGHBOURHOOD COURT","社区篮球","PLAY TOGETHER","开放时间","OPEN HOURS","173e54","f78842","08:00 – 21:00"],
+ "Water":["云科中心","YUNKE BUSINESS PARK","水庭步道","WATER GARDEN","办公入口","OFFICES","254250","66bdaf","W01   W02   W03"],
+ "Metro":["云庭广场","YUNTING PLAZA","漫游云庭","DISCOVER","地铁换乘","METRO TRANSFER","27475e","ff8546","01    02    03"],
+ "Menus":[["美式咖啡","Americano","18"],["拿铁","Latte","24"],["燕麦拿铁","Oat latte","26"],["手冲","Filter coffee","28"],["黄油可颂","Croissant","12"],["切片蛋糕","Cake","22"]],
+ "Slip":["已打包","READY","自取","PICK UP","咖啡豆","ROASTED BEANS"],
+ "Door":["入口","ENTRY","访客登记","VISITORS","门禁","ACCESS"],
+ "Bus":["云庭公交","YUNTING BUS","站点信息","STOPS","沿线换乘","CONNECTIONS"],
+ "Dock":["卸货区","LOADING","保持畅通","KEEP CLEAR","当心车辆","CAUTION"],
+ "Direction":["出口","EXIT","园区","CAMPUS","自行车","CYCLES"]
+}
